@@ -167,6 +167,52 @@ test('services index helps operators choose and scope a first workflow without m
   assert.match(servicesIndex, /href=\{`\/services\/\$\{service\.slug\}`\}/);
 });
 
+test('contact first fold adapts the compact reference while preserving the complete consultation workflow', () => {
+  assert.match(contact, /className="contact-first-fold"/);
+  assert.match(contact, /Tell us where the ecommerce queue is getting stuck\./);
+  assert.match(contact, /className="contact-tags"/);
+  assert.match(contact, /className="contact-call-card"/);
+  assert.match(contact, /What the first call covers/);
+  for (const approved of ['The recurring work and present owner', 'Storefront, marketplace, helpdesk, and inventory systems', 'Policy, payment, inventory, and escalation boundaries']) {
+    assert.match(contact, new RegExp(approved));
+  }
+  assert.match(contact, /<LeadForm source="contact-page-consultation" \/>/);
+  assert.match(contact, /Do not include passwords, payment details, customer records, or other sensitive data\./);
+  const firstFoldEnd = contact.indexOf('</section>', contact.indexOf('<section className="contact-first-fold">'));
+  const reviewsBand = contact.indexOf('contact-reviews-band');
+  const parentBrand = contact.indexOf('parent-brand-section');
+  const processSection = contact.indexOf('process-section');
+  assert.ok(firstFoldEnd < parentBrand && parentBrand < reviewsBand && reviewsBand < processSection, 'reviews must move intact below the preserved team-proof section');
+  const firstFoldSource = contact.slice(contact.indexOf('<section className="contact-first-fold">'), firstFoldEnd);
+  assert.doesNotMatch(firstFoldSource, /ReviewsMarquee/);
+  assert.match(contact, /<ReviewsMarquee reviews=\{reviewData\.records\} \/>/);
+  assert.match(contact, /Verified review excerpts from the/);
+
+  assert.match(contactOptimizationCss, /\.contact-page \.contact-first-fold\s*\{[^}]*grid-template-columns:\s*minmax\(0,\s*\.78fr\)\s*minmax\(560px,\s*1\.22fr\)/s);
+  assert.match(contactOptimizationCss, /\.contact-page \.contact-form-card\s*\{[^}]*border-radius:\s*18px/s);
+  assert.match(contactOptimizationCss, /\.contact-page \.phone-field-group\s*\{[^}]*grid-template-columns:/s);
+  assert.match(contactOptimizationCss, /@media\s*\(min-width:\s*1051px\)\s*and\s*\(max-height:\s*820px\)[\s\S]*\.contact-page \.contact-first-fold\s*\{[^}]*padding:\s*1\.1rem 3vw 1\.3rem/s);
+  assert.match(contactOptimizationCss, /@media\s*\(min-width:\s*1051px\)\s*and\s*\(max-height:\s*820px\)[\s\S]*\.contact-page \.contact-form-card \.lead-form\s*\{[^}]*grid-template-columns:\s*repeat\(2,\s*minmax\(0,\s*1fr\)\)/s);
+  assert.match(contactOptimizationCss, /@media\s*\(min-width:\s*1051px\)\s*and\s*\(max-height:\s*820px\)[\s\S]*\.contact-page \.contact-form-card \.lead-form \.form-wide\s*\{[^}]*grid-column:\s*1\s*\/\s*-1/s);
+  assert.match(contactOptimizationCss, /@media\s*\(min-width:\s*1051px\)\s*and\s*\(max-height:\s*820px\)[\s\S]*\.contact-page \.contact-form-card \.lead-form input,[\s\S]*min-height:\s*36px/s);
+  assert.match(contactOptimizationCss, /@media\s*\(min-width:\s*1051px\)\s*and\s*\(max-height:\s*820px\)[\s\S]*\.contact-page \.contact-form-card \.lead-form textarea\s*\{[^}]*min-height:\s*68px/s);
+  assert.match(contactOptimizationCss, /@media\s*\(max-width:\s*1050px\)[\s\S]*\.contact-page \.contact-first-fold\s*\{[^}]*grid-template-columns:\s*1fr/s);
+  assert.match(contactOptimizationCss, /@media\s*\(max-width:\s*700px\)[\s\S]*\.contact-page \.phone-field-group\s*\{[^}]*grid-template-columns:\s*1fr/s);
+  assert.match(contactOptimizationCss, /@media\s*\(max-width:\s*700px\)[\s\S]*\.contact-page \.contact-form-card \.lead-form\s*\{[^}]*grid-template-columns:\s*1fr/s);
+
+  for (const name of ['first_name', 'last_name', 'email', 'phone_country', 'phone', 'company', 'company_website', 'company_size', 'positions_to_fill', 'referral_source', 'message', 'source', 'website_url']) {
+    assert.match(leadForm, new RegExp(`name=["']${name}["']`), `missing preserved form field ${name}`);
+  }
+  assert.match(leadForm, /className="phone-field-group"/);
+  assert.match(leadForm, /className="form-wide">\s*How Did You Hear About Us/);
+  assert.match(leadForm, /className="form-wide">\s*Message/);
+  assert.match(leadForm, /className="button primary form-wide"/);
+  assert.match(leadForm, /fetch\(['"]\/api\/submit-lead['"],\s*\{\s*method:\s*['"]POST['"],\s*body:\s*data/);
+  assert.match(leadForm, /if\s*\(!response\.ok\s*\|\|\s*!result\.ok\)/);
+  assert.match(leadForm, /router\.push\(['"]\/thank-you['"]\)/);
+  assert.match(leadRoute, /const safePayload = \{ source, first_name: firstName, last_name: lastName, email, company, company_website: companyWebsite, company_size: companySize, positions_to_fill: positions, referral_source: referral, phone_country:/);
+});
+
 test('contact layout keeps the first fields high and centers the complete responsive FAQ', () => {
   assert.match(contactCss, /align-items:flex-start/);
   assert.match(contactCss, /\.contact-intro h1\{[^}]*clamp\(2\.7rem/);

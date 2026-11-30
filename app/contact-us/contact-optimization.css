@@ -1,3 +1,306 @@
+/* Reference-inspired Contact first fold: compact brief beside a dense consultation form. */
+.contact-page .contact-first-fold {
+  width: 100%;
+  max-width: none;
+  min-height: auto;
+  grid-template-columns: minmax(0, .78fr) minmax(560px, 1.22fr);
+  gap: clamp(2.5rem, 4vw, 5rem);
+  align-items: start;
+  padding: clamp(2.75rem, 5vw, 5rem) max(4vw, calc((100vw - 1440px) / 2 + 2rem));
+  background-color: #f4f7fd;
+  background-image:
+    linear-gradient(rgba(47, 107, 255, .045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(47, 107, 255, .045) 1px, transparent 1px),
+    radial-gradient(circle at 92% 12%, rgba(47, 107, 255, .13), transparent 28%);
+  background-size: 52px 52px, 52px 52px, auto;
+}
+
+.contact-page .contact-intro {
+  padding-top: .25rem;
+}
+
+.contact-page .contact-intro > .eyebrow {
+  color: var(--blue);
+}
+
+.contact-page .contact-intro h1 {
+  max-width: 680px;
+  font-size: clamp(3rem, 5vw, 5.4rem);
+  line-height: .98;
+}
+
+.contact-page .contact-lead {
+  max-width: 650px;
+  margin: 1.2rem 0;
+  font-size: 1rem;
+  line-height: 1.65;
+}
+
+.contact-page .contact-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  margin: 1.15rem 0 1.5rem;
+}
+
+.contact-page .contact-tags span {
+  padding: .32rem .65rem;
+  border: 1px solid #c8d3e6;
+  border-radius: 5px;
+  background: rgba(255, 255, 255, .72);
+  color: #526174;
+  font-size: .7rem;
+  letter-spacing: .035em;
+}
+
+.contact-page .contact-call-card {
+  max-width: 650px;
+  padding: 1rem 1.15rem;
+  border: 1px solid #d4ddea;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, .82);
+  box-shadow: 0 12px 34px rgba(23, 33, 61, .055);
+}
+
+.contact-page .contact-call-card > .eyebrow {
+  margin-bottom: .45rem;
+  color: var(--blue);
+}
+
+.contact-page .contact-call-card dl {
+  margin: 0;
+}
+
+.contact-page .contact-call-card dl > div {
+  display: grid;
+  grid-template-columns: minmax(90px, .32fr) minmax(0, 1fr);
+  gap: 1rem;
+  padding: .58rem 0;
+  border-top: 1px solid #dce3ee;
+}
+
+.contact-page .contact-call-card dt {
+  font-weight: 800;
+  font-size: .78rem;
+}
+
+.contact-page .contact-call-card dd {
+  margin: 0;
+  color: #68758b;
+  font-size: .76rem;
+}
+
+.contact-page .contact-form-card {
+  align-self: start;
+  padding: clamp(1.1rem, 2vw, 1.65rem);
+  border: 1px solid #becbe0;
+  border-radius: 18px;
+  box-shadow: 0 24px 60px rgba(23, 33, 61, .12);
+}
+
+.contact-page .contact-form-card > .eyebrow {
+  margin-bottom: .3rem;
+  color: var(--blue);
+}
+
+.contact-page .contact-form-card h2 {
+  font-size: clamp(1.65rem, 2.3vw, 2.35rem);
+  letter-spacing: -.035em;
+}
+
+.contact-page .contact-form-card > p:not(.eyebrow) {
+  margin: .45rem 0 .75rem;
+  color: #59647b;
+  font-size: .8rem;
+  line-height: 1.45;
+}
+
+.contact-page .contact-form-card .lead-form {
+  margin-top: .7rem;
+  gap: .55rem .75rem;
+}
+
+.contact-page .email-field-group,
+.contact-page .phone-field-group {
+  min-width: 0;
+}
+
+.contact-page .email-field-group {
+  display: grid;
+  align-content: start;
+  gap: .2rem;
+}
+
+.contact-page .phone-field-group {
+  display: grid;
+  grid-template-columns: minmax(88px, .38fr) minmax(0, 1fr);
+  gap: .55rem;
+}
+
+.contact-page .contact-form-card .lead-form label {
+  gap: .2rem;
+  font-size: .7rem;
+}
+
+.contact-page .contact-form-card .lead-form input,
+.contact-page .contact-form-card .lead-form select,
+.contact-page .contact-form-card .lead-form textarea {
+  min-height: 40px;
+  padding: .52rem .65rem;
+  border-color: #becbe0;
+  border-radius: 6px;
+  font-size: .78rem;
+}
+
+.contact-page .contact-form-card .lead-form textarea {
+  min-height: 84px;
+}
+
+.contact-page .contact-form-card .form-help {
+  margin: -.38rem 0 0;
+  font-size: .66rem;
+}
+
+.contact-page .contact-form-card .button {
+  min-height: 44px;
+  justify-content: center;
+  border-radius: 6px;
+}
+
+.contact-page .contact-reviews-band {
+  padding: clamp(2.5rem, 5vw, 4.5rem) 5vw;
+  background: #fff;
+}
+
+.contact-page .contact-reviews-inner {
+  width: min(1320px, 100%);
+  margin-inline: auto;
+}
+
+.contact-page .contact-reviews-band .reviews-viewport {
+  margin-top: 1rem;
+}
+
+@media (min-width: 1051px) and (max-height: 820px) {
+  .contact-page .contact-first-fold {
+    gap: 2rem;
+    padding: 1.1rem 3vw 1.3rem;
+  }
+
+  .contact-page .contact-intro h1 {
+    font-size: clamp(3rem, 4.3vw, 4.5rem);
+  }
+
+  .contact-page .contact-lead {
+    margin: .65rem 0;
+    font-size: .92rem;
+    line-height: 1.45;
+  }
+
+  .contact-page .contact-tags {
+    margin: .7rem 0 .85rem;
+  }
+
+  .contact-page .contact-call-card {
+    padding: .8rem 1rem;
+  }
+
+  .contact-page .contact-call-card dl > div {
+    padding: .42rem 0;
+  }
+
+  .contact-page .contact-form-card {
+    padding: .85rem 1rem;
+  }
+
+  .contact-page .contact-form-card h2 {
+    font-size: 1.65rem;
+  }
+
+  .contact-page .contact-form-card > p:not(.eyebrow) {
+    margin: .35rem 0;
+    font-size: .72rem;
+    line-height: 1.3;
+  }
+
+  .contact-page .contact-form-card .lead-form {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin-top: .55rem;
+    gap: .4rem .55rem;
+  }
+
+  .contact-page .contact-form-card .lead-form .form-wide {
+    grid-column: 1 / -1;
+  }
+
+  .contact-page .contact-form-card .lead-form .form-help {
+    display: block;
+  }
+
+  .contact-page .contact-form-card .lead-form input,
+  .contact-page .contact-form-card .lead-form select,
+  .contact-page .contact-form-card .lead-form textarea {
+    min-height: 36px;
+    padding: .4rem .5rem;
+  }
+
+  .contact-page .contact-form-card .lead-form textarea {
+    min-height: 68px;
+  }
+
+  .contact-page .contact-form-card .button {
+    min-height: 40px;
+  }
+}
+
+@media (max-width: 1050px) {
+  .contact-page .contact-first-fold {
+    grid-template-columns: 1fr;
+    gap: 2.25rem;
+    padding: 3rem 5vw 3.5rem;
+  }
+
+  .contact-page .contact-intro,
+  .contact-page .contact-form-card {
+    width: min(760px, 100%);
+    margin-inline: auto;
+  }
+}
+
+@media (max-width: 700px) {
+  .contact-page .contact-first-fold {
+    gap: 1.75rem;
+    padding: 2.25rem 5vw 2.75rem;
+    background-size: 36px 36px, 36px 36px, auto;
+  }
+
+  .contact-page .contact-intro h1 {
+    font-size: clamp(2.65rem, 13vw, 3.8rem);
+  }
+
+  .contact-page .contact-call-card dl > div {
+    grid-template-columns: 1fr;
+    gap: .2rem;
+  }
+
+  .contact-page .phone-field-group {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-page .contact-form-card {
+    padding: 1rem;
+    border-radius: 14px;
+  }
+
+  .contact-page .contact-form-card .lead-form {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-page .contact-form-card .lead-form > * {
+    grid-column: 1;
+  }
+}
+
 .contact-page .contact-section {
   padding-top: clamp(4rem, 6.5vw, 6.5rem);
   padding-bottom: clamp(4rem, 6.5vw, 6.5rem);
