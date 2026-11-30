@@ -175,7 +175,9 @@ test('contact layout keeps the first fields high and centers the complete respon
   assert.ok(contactCss.lastIndexOf('@media(min-width:1051px) and (max-height:820px)') > contactCss.lastIndexOf('.contact-intro h1{font-size:clamp(2.7rem'), 'short desktop override must follow defaults');
   assert.match(contact, /className="faq-grid"/);
   assert.equal(countMatches(contact, /<details>/g), 4);
-  assert.match(contactOptimizationCss, /\.contact-page \.faq-section > \.contact-container\s*\{[^}]*display:\s*block[^}]*width:\s*min\(1180px,\s*100%\)[^}]*margin-inline:\s*auto/s);
+  assert.match(contact, /className="contact-section faq-section"><div className="faq-container">/);
+  assert.doesNotMatch(contact, /className="contact-section faq-section"><div className="contact-container">/);
+  assert.match(contactOptimizationCss, /\.contact-page \.faq-container\s*\{[^}]*width:\s*min\(1180px,\s*100%\)[^}]*margin-inline:\s*auto/s);
   assert.match(contactOptimizationCss, /\.contact-page \.faq-heading\s*\{[^}]*text-align:\s*center/s);
   assert.match(contactOptimizationCss, /\.contact-page \.faq-grid\s*\{[^}]*grid-template-columns:\s*repeat\(2,\s*minmax\(0,\s*1fr\)\)[^}]*text-align:\s*left/s);
   assert.match(contactOptimizationCss, /@media\s*\(max-width:\s*700px\)[\s\S]*\.contact-page \.faq-grid\s*\{[^}]*grid-template-columns:\s*1fr/s);

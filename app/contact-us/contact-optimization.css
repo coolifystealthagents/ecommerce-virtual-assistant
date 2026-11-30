@@ -3,13 +3,12 @@
   padding-bottom: clamp(4rem, 6.5vw, 6.5rem);
 }
 
-/* Keep the final FAQ centered as one section instead of inheriting the legacy split grid. */
+/* Keep the final FAQ independent from the legacy split-grid contact container. */
 .contact-page .faq-section {
   padding-inline: clamp(1rem, 5vw, 5rem);
 }
 
-.contact-page .faq-section > .contact-container {
-  display: block;
+.contact-page .faq-container {
   width: min(1180px, 100%);
   margin-inline: auto;
 }
