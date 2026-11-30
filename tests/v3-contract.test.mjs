@@ -13,6 +13,7 @@ const primaryNav = read('components/PrimaryNav.tsx');
 const layout = read('app/layout.tsx');
 const contact = read('app/contact-us/page.tsx');
 const contactCss = read('app/contact-us/contact.css');
+const contactOptimizationCss = read('app/contact-us/contact-optimization.css');
 const services = readOptional('lib/service-content.ts');
 const servicePage = read('app/services/[slug]/page.tsx');
 const blogPage = read('app/blog/[slug]/page.tsx');
@@ -166,7 +167,7 @@ test('services index helps operators choose and scope a first workflow without m
   assert.match(servicesIndex, /href=\{`\/services\/\$\{service\.slug\}`\}/);
 });
 
-test('contact layout keeps the first fields high and the FAQ in a padded responsive container', () => {
+test('contact layout keeps the first fields high and centers the complete responsive FAQ', () => {
   assert.match(contactCss, /align-items:flex-start/);
   assert.match(contactCss, /\.contact-intro h1\{[^}]*clamp\(2\.7rem/);
   assert.match(contactCss, /\.contact-page \.faq-section\{[^}]*padding-inline:/);
@@ -174,6 +175,10 @@ test('contact layout keeps the first fields high and the FAQ in a padded respons
   assert.ok(contactCss.lastIndexOf('@media(min-width:1051px) and (max-height:820px)') > contactCss.lastIndexOf('.contact-intro h1{font-size:clamp(2.7rem'), 'short desktop override must follow defaults');
   assert.match(contact, /className="faq-grid"/);
   assert.equal(countMatches(contact, /<details>/g), 4);
+  assert.match(contactOptimizationCss, /\.contact-page \.faq-section > \.contact-container\s*\{[^}]*display:\s*block[^}]*width:\s*min\(1180px,\s*100%\)[^}]*margin-inline:\s*auto/s);
+  assert.match(contactOptimizationCss, /\.contact-page \.faq-heading\s*\{[^}]*text-align:\s*center/s);
+  assert.match(contactOptimizationCss, /\.contact-page \.faq-grid\s*\{[^}]*grid-template-columns:\s*repeat\(2,\s*minmax\(0,\s*1fr\)\)[^}]*text-align:\s*left/s);
+  assert.match(contactOptimizationCss, /@media\s*\(max-width:\s*700px\)[\s\S]*\.contact-page \.faq-grid\s*\{[^}]*grid-template-columns:\s*1fr/s);
 });
 
 test('all editorial detail renderers use a complete article shell', () => {

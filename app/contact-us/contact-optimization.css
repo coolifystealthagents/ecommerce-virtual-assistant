@@ -2,3 +2,38 @@
   padding-top: clamp(4rem, 6.5vw, 6.5rem);
   padding-bottom: clamp(4rem, 6.5vw, 6.5rem);
 }
+
+/* Keep the final FAQ centered as one section instead of inheriting the legacy split grid. */
+.contact-page .faq-section {
+  padding-inline: clamp(1rem, 5vw, 5rem);
+}
+
+.contact-page .faq-section > .contact-container {
+  display: block;
+  width: min(1180px, 100%);
+  margin-inline: auto;
+}
+
+.contact-page .faq-heading {
+  max-width: 760px;
+  margin: 0 auto clamp(1.5rem, 4vw, 3rem);
+  text-align: center;
+}
+
+.contact-page .faq-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: clamp(1.5rem, 5vw, 4rem);
+  width: 100%;
+  text-align: left;
+}
+
+.contact-page .faq-grid details {
+  min-width: 0;
+}
+
+@media (max-width: 700px) {
+  .contact-page .faq-grid {
+    grid-template-columns: 1fr;
+  }
+}
