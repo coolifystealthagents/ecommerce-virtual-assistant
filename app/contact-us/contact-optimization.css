@@ -5,6 +5,7 @@
 
 /* Keep the final FAQ independent from the legacy split-grid contact container. */
 .contact-page .faq-section {
+  display: block;
   padding-inline: clamp(1rem, 5vw, 5rem);
 }
 

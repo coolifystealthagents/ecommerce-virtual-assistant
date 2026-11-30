@@ -171,6 +171,7 @@ test('contact layout keeps the first fields high and centers the complete respon
   assert.match(contactCss, /align-items:flex-start/);
   assert.match(contactCss, /\.contact-intro h1\{[^}]*clamp\(2\.7rem/);
   assert.match(contactCss, /\.contact-page \.faq-section\{[^}]*padding-inline:/);
+  assert.match(contactOptimizationCss, /\.contact-page \.faq-section\s*\{[^}]*display:\s*block;/s);
   assert.match(contactCss, /\.faq-grid/);
   assert.ok(contactCss.lastIndexOf('@media(min-width:1051px) and (max-height:820px)') > contactCss.lastIndexOf('.contact-intro h1{font-size:clamp(2.7rem'), 'short desktop override must follow defaults');
   assert.match(contact, /className="faq-grid"/);
