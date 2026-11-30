@@ -24,6 +24,7 @@ const trackingRoute = read('app/ingest/track/route.ts');
 const fallback = read('lib/lead-fallback-mattermost.ts');
 const thankYou = read('app/thank-you/page.tsx');
 const servicesIndex = read('app/services/page.tsx');
+const servicePhoto = readOptional('components/ServicePhoto.tsx');
 const privacy = read('app/privacy/page.tsx');
 const about = read('app/about/page.tsx');
 const nextConfig = read('next.config.mjs');
@@ -113,6 +114,46 @@ test('homepage and services index use six distinct role-matched photographs with
   for (const phrase of ['updating product listings', 'reviewing an order exception', 'processing a customer return', 'monitoring marketplace activity', 'handling customer inquiries', 'checking warehouse inventory']) {
     assert.match(marketing, new RegExp(phrase, 'i'));
   }
+});
+
+test('services index and detail family use six distinct workplace photographs with stable responsive crops', () => {
+  const expectedPhotos = [
+    '/images/services/photography/product-listing-support.jpg',
+    '/images/services/photography/order-management-support.jpg',
+    '/images/services/photography/returns-support.jpg',
+    '/images/services/photography/marketplace-support.jpg',
+    '/images/services/photography/customer-support.jpg',
+    '/images/services/photography/inventory-administration.jpg',
+  ];
+  const registeredPhotos = [...services.matchAll(/["']hero["']\s*:\s*["']([^"']+)["']/g)].map((match) => match[1]);
+  assert.deepEqual(registeredPhotos, expectedPhotos);
+  assert.equal(new Set(registeredPhotos).size, 6);
+  for (const path of registeredPhotos) {
+    assert.ok(existsSync(new URL(`../public${path}`, import.meta.url)), `missing ${path}`);
+    assert.match(path, /\.jpg$/);
+    for (const width of [640, 1200, 1600]) {
+      const variant = path.replace(/\.jpg$/, `-${width}.webp`);
+      assert.ok(existsSync(new URL(`../public${variant}`, import.meta.url)), `missing ${variant}`);
+    }
+  }
+  for (const phrase of ['product sample', 'shipment records', 'opened return package', 'sales-channel operations', 'customer inquiry', 'handheld scanner']) {
+    assert.match(services, new RegExp(phrase, 'i'));
+  }
+  assert.match(servicePage, /photo-media service-detail-photo/);
+  assert.match(servicePage, /service-photo-\$\{service\.slug\}/);
+  assert.match(servicePage, /<ServicePhoto/);
+  assert.match(servicePage, /sizes="\(max-width: 900px\) 100vw, 48vw"/);
+  assert.doesNotMatch(servicePage, /split-hero-media artwork-media/);
+  assert.match(servicesIndex, /<ServicePhoto/);
+  assert.match(servicePhoto, /<picture/);
+  assert.match(servicePhoto, /640w/);
+  assert.match(servicePhoto, /1200w/);
+  assert.match(servicePhoto, /1600w/);
+  assert.match(servicePhoto, /srcSet/);
+  assert.match(servicePhoto, /sizes=\{sizes\}/);
+  assert.match(globals, /\.service-card-visual>div\{[^}]*aspect-ratio:16\/9/);
+  assert.match(globals, /\.service-card-visual>div img\{[^}]*object-fit:cover/);
+  assert.match(globals, /\.service-detail-photo\{[^}]*aspect-ratio:/);
 });
 
 test('services index helps operators choose and scope a first workflow without moving decision rights', () => {

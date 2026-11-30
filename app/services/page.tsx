@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
 import { ArrowIcon } from '@/components/Icons';
+import { ServicePhoto } from '@/components/ServicePhoto';
 import { serviceContent } from '@/lib/service-content';
 
 export const metadata: Metadata = { title: 'Ecommerce virtual assistant services', description: 'Explore focused support roles for catalog, orders, returns, marketplaces, customer care, and inventory.', alternates: { canonical: '/services' } };
@@ -30,7 +31,7 @@ export default function ServicesPage() {
 
     <section id="service-collection" className="section service-collection">
       <div className="section-heading"><p className="eyebrow">Six focused roles</p><h2>Compare the work your team needs to delegate.</h2><p>Choose a service to review its working inputs, operating sequence, evidence, quality controls, and decisions that remain with your organization.</p></div>
-      <div className="service-grid">{serviceContent.map((service) => <Link className="service-card service-card-visual" href={`/services/${service.slug}`} key={service.slug}><div><Image src={service.hero} alt={service.heroAlt} fill sizes="(max-width: 700px) 100vw, (max-width: 1100px) 50vw, 33vw" /></div><h2>{service.name}</h2><p>{service.short}</p><span className="text-link">View workflow, controls, and boundaries <ArrowIcon /></span></Link>)}</div>
+      <div className="service-grid">{serviceContent.map((service) => <Link className="service-card service-card-visual" href={`/services/${service.slug}`} key={service.slug}><div className={`service-card-media service-photo-${service.slug}`}><ServicePhoto src={service.hero} alt={service.heroAlt} sizes="(max-width: 700px) 100vw, (max-width: 1100px) 50vw, 33vw" /></div><h2>{service.name}</h2><p>{service.short}</p><span className="text-link">View workflow, controls, and boundaries <ArrowIcon /></span></Link>)}</div>
     </section>
 
     <section className="section scope-guide" aria-labelledby="scope-heading">
