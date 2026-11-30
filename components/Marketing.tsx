@@ -8,7 +8,19 @@ import { EditorialCard } from './EditorialCard';
 
 const CTA = ({ id, children, light = false }: { id: string; children: React.ReactNode; light?: boolean }) => <Link id={id} className={`button ${light ? 'light' : 'primary'}`} href="/contact-us">{children} <ArrowIcon /></Link>;
 
-function ServiceCards() { return <div className="service-grid home-service-grid">{serviceContent.map((service) => <Link className="service-card home-service-card" href={`/services/${service.slug}`} key={service.slug}><div className="home-service-media"><Image src={service.hero} alt="" fill sizes="(max-width: 700px) 100vw, (max-width: 1100px) 50vw, 33vw" /></div><div className="home-service-copy"><span className="service-kicker">Specialist support</span><h3>{service.name}</h3><p>{service.short}</p><span className="text-link">See the workflow and boundaries <ArrowIcon /></span></div></Link>)}</div>; }
+const servicePhotos: Record<string, { src: string; photoAlt: string }> = {
+  'product-listing-support': { src: '/images/services/photos/product-listing.jpg', photoAlt: 'Ecommerce specialist updating product listings from approved visual references' },
+  'order-management': { src: '/images/services/photos/order-management.jpg', photoAlt: 'Operations specialist reviewing an order exception by scanning a package label' },
+  'returns-support': { src: '/images/services/photos/returns-support.jpg', photoAlt: 'Store operations specialist processing a customer return at a packing table' },
+  'marketplace-support': { src: '/images/services/photos/marketplace-support.jpg', photoAlt: 'Ecommerce specialist monitoring marketplace activity on a laptop' },
+  'customer-support': { src: '/images/services/photos/customer-support.jpg', photoAlt: 'Customer support specialist handling customer inquiries at a desktop workstation' },
+  'inventory-admin': { src: '/images/services/photos/inventory-admin.jpg', photoAlt: 'Warehouse team checking warehouse inventory beside stocked shelving' },
+};
+
+function ServiceCards() { return <div className="service-grid home-service-grid">{serviceContent.map((service) => {
+  const photo = servicePhotos[service.slug] ?? { src: service.hero, photoAlt: service.heroAlt };
+  return <Link className="service-card home-service-card" href={`/services/${service.slug}`} key={service.slug}><div className="home-service-media"><Image src={photo.src} alt={photo.photoAlt} fill sizes="(max-width: 700px) 100vw, (max-width: 1100px) 50vw, 33vw" /></div><div className="home-service-copy"><span className="service-kicker">Specialist support</span><h3>{service.name}</h3><p>{service.short}</p><span className="text-link">See the workflow and boundaries <ArrowIcon /></span></div></Link>;
+})}</div>; }
 
 export function HomePage() {
   const latest = blogPosts.slice(0, 3);

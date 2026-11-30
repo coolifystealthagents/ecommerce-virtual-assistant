@@ -11,6 +11,7 @@ const whatsNext = read('app/thanks-whats-next/page.tsx');
 const embed = read('components/OnceHubEmbed.tsx');
 const layout = read('app/layout.tsx');
 const config = read('next.config.mjs');
+const conversionCss = read('app/conversion.module.css');
 
 const names = [...form.matchAll(/name=["']([^"']+)["']/g)].map((match) => match[1]);
 
@@ -41,6 +42,10 @@ test('thank-you is directly accessible and uses the supported OnceHub embed with
   assert.match(embed, />Open the scheduler in a new tab</);
   assert.doesNotMatch(embed, /setTimeout|booking.*complete|router\.push|window\.location/);
   assert.doesNotMatch(thankYou, /You are booked|booking confirmed/i);
+  assert.match(thankYou, /scheduler-heading/);
+  assert.match(conversionCss, /\.schedulerHero/);
+  assert.match(conversionCss, /overflow-x:hidden/);
+  assert.match(conversionCss, /\.schedulerSection\{[^}]*padding:/);
 });
 
 test('booking completion page is neutral on direct navigation and contains no conversion side effects', () => {

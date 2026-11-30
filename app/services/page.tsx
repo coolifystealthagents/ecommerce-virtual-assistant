@@ -6,11 +6,52 @@ import { serviceContent } from '@/lib/service-content';
 
 export const metadata: Metadata = { title: 'Ecommerce virtual assistant services', description: 'Explore focused support roles for catalog, orders, returns, marketplaces, customer care, and inventory.', alternates: { canonical: '/services' } };
 
-export default function ServicesPage() { return <div className="services-index">
-  <header className="split-hero"><div><p className="eyebrow">Commerce operations services</p><h1>One role. One queue. Clear ownership.</h1><p>Build remote support around the recurring work your store already understands, then define inputs, evidence, decision rights, and review before volume grows.</p><div className="hero-actions"><Link className="button primary" href="/contact-us">Plan a role <ArrowIcon /></Link><a className="quiet-link" href="#service-collection">Explore all services</a></div></div><div className="split-hero-media photo-media services-photo"><Image src="/images/commerce/services-order-operations.webp" alt="Ecommerce operator checking order records beside packages and a laptop" fill preload sizes="(max-width: 900px) 100vw, 48vw" /></div></header>
-  <section className="section services-intro"><p className="eyebrow">Designed for controlled delegation</p><div><h2>Capacity without blurred authority.</h2><p>Each service starts with a defined source, an observable output, and a named escalation owner. Assistants prepare, coordinate, document, and follow through. Your team retains policy, pricing, payment, inventory, compliance, and material customer decisions.</p></div></section>
-  <section id="service-collection" className="section service-collection"><div className="section-heading"><p className="eyebrow">Six bounded operating roles</p><h2>Follow the work to a specific destination.</h2><p>Each service has its own inputs, deliverables, controls, scenarios, and escalation boundary. Use the detail page to compare the role with the queue your team actually runs.</p></div><div className="service-grid">{serviceContent.map((service) => <Link className="service-card service-card-visual" href={`/services/${service.slug}`} key={service.slug}><div><Image src={service.hero} alt="" fill sizes="(max-width: 700px) 100vw, (max-width: 1100px) 50vw, 33vw" /></div><h2>{service.name}</h2><p>{service.short}</p><span className="text-link">View workflow, controls, and boundaries <ArrowIcon /></span></Link>)}</div></section>
-  <section className="section operating-model services-operating-model"><div className="model-copy"><p className="eyebrow">How the handoff runs</p><h2>A practical operating loop, not a loose task list.</h2><p>The role begins with the source, follows a documented routine, produces evidence for review, and stops at a named decision boundary.</p></div><div className="operations-board"><div><span>Scope</span><strong>Name the queue</strong><p>Choose a recurring workflow with a known owner, source system, and completion standard.</p></div><div><span>Handoff</span><strong>Prepare access and rules</strong><p>Set least-privilege permissions, approved templates, working instructions, and escalation contacts.</p></div><div><span>Operate</span><strong>Process and document</strong><p>Move routine records forward, preserve source context, and surface exceptions in the agreed format.</p></div><div><span>Review</span><strong>Inspect before expanding</strong><p>Evaluate accuracy, timeliness, notes, and escalation quality before adding another queue.</p></div></div></section>
-  <section className="section service-decision-band"><div><p className="eyebrow">A good first service</p><h2>Choose by evidence and ownership.</h2></div><div className="decision-list"><p><strong>Start here:</strong> the inputs are stable, the routine path is documented, and a manager can inspect the output.</p><p><strong>Prepare first:</strong> sources conflict, the policy is unwritten, or exceptions have no qualified owner.</p><p><strong>Keep with your team:</strong> pricing, payments, policy, legal judgment, product claims, inventory commitments, and material customer outcomes.</p></div></section>
-  <section className="quality-band section"><div><p className="eyebrow">A useful starting point</p><h2>Choose the workflow you can review.</h2></div><div><p>Bring the queue, current systems, and accountable owner. We will help turn them into a focused role brief with clear handoffs and decision limits.</p><Link className="button light" href="/contact-us">Talk through the first handoff <ArrowIcon /></Link></div></section>
-</div>; }
+export default function ServicesPage() {
+  return <div className="services-index">
+    <header className="split-hero">
+      <div>
+        <p className="eyebrow">Commerce operations services</p>
+        <h1>One role. One queue. Clear ownership.</h1>
+        <p>Build remote support around the recurring work your store already understands, then define inputs, evidence, decision rights, and review before volume grows.</p>
+        <div className="hero-actions"><Link className="button primary" href="/contact-us">Plan a role <ArrowIcon /></Link><a className="quiet-link" href="#service-collection">Explore all services</a></div>
+      </div>
+      <div className="split-hero-media photo-media services-photo"><Image src="/images/commerce/services-order-operations.webp" alt="Ecommerce operator checking order records beside packages and a laptop" fill preload sizes="(max-width: 900px) 100vw, 48vw" /></div>
+    </header>
+
+    <section className="section services-intro">
+      <p className="eyebrow">Designed for controlled delegation</p>
+      <div><h2>Choose work by queue, not by a vague job title.</h2><p>Each service gives a store operator a practical starting point: a recurring source, an observable output, a review standard, and a named escalation owner. Assistants can prepare, coordinate, document, and follow through while your team retains commercial and policy authority.</p></div>
+    </section>
+
+    <section className="section service-examples" aria-labelledby="recurring-work-heading">
+      <div className="section-heading"><p className="eyebrow">Service overview</p><h2 id="recurring-work-heading">What recurring work looks like.</h2><p>Use these examples to identify the queue that is already consuming operator time. The full service page explains inputs, controls, deliverables, and boundaries.</p></div>
+      <div className="scenario-grid">{serviceContent.map((service) => <article key={service.slug}><p className="service-kicker">{service.name}</p><h3>{service.scenarios[0].title}</h3><p>{service.scenarios[0].body}</p><Link className="text-link" href={`/services/${service.slug}`}>Review this service <ArrowIcon /></Link></article>)}</div>
+    </section>
+
+    <section id="service-collection" className="section service-collection">
+      <div className="section-heading"><p className="eyebrow">Six focused roles</p><h2>Compare the work your team needs to delegate.</h2><p>Choose a service to review its working inputs, operating sequence, evidence, quality controls, and decisions that remain with your organization.</p></div>
+      <div className="service-grid">{serviceContent.map((service) => <Link className="service-card service-card-visual" href={`/services/${service.slug}`} key={service.slug}><div><Image src={service.hero} alt={service.heroAlt} fill sizes="(max-width: 700px) 100vw, (max-width: 1100px) 50vw, 33vw" /></div><h2>{service.name}</h2><p>{service.short}</p><span className="text-link">View workflow, controls, and boundaries <ArrowIcon /></span></Link>)}</div>
+    </section>
+
+    <section className="section scope-guide" aria-labelledby="scope-heading">
+      <div className="section-heading"><p className="eyebrow">A controlled first handoff</p><h2 id="scope-heading">Scope the first workflow.</h2><p>A narrow, representative queue makes training and review more useful than a broad list of unrelated tasks.</p></div>
+      <div className="operations-board">
+        <div><span>1. Queue</span><strong>Name one recurring workflow</strong><p>Choose a queue with a known current owner, enough volume to observe, and a clear reason for delegation.</p></div>
+        <div><span>2. Inputs</span><strong>Approve the sources</strong><p>List the systems, records, templates, and policy versions the assistant may use. State which source wins when records conflict.</p></div>
+        <div><span>3. Output</span><strong>Define complete work</strong><p>Specify the required fields, evidence, timing, and status that let a reviewer determine whether the work is done.</p></div>
+        <div><span>4. Escalation</span><strong>Name the decision owner</strong><p>Document the stop conditions, how quickly exceptions must move, and who makes the decision.</p></div>
+        <div><span>5. Review</span><strong>Inspect a bounded batch</strong><p>Sample routine work and exceptions against a short rubric before increasing permissions, volume, or channel coverage.</p></div>
+      </div>
+    </section>
+
+    <section className="section boundary-band service-decisions">
+      <div><p className="eyebrow">Decisions stay accountable</p><h2>Your store team keeps commercial authority.</h2></div>
+      <div className="boundary-columns">
+        <div><h3>Assistant prepares</h3><ul><li>Approved records and routine updates</li><li>Complete context for exceptions</li><li>Follow-up queues and status evidence</li><li>Template-based customer communication</li></ul></div>
+        <div><h3>Store team decides</h3><ul><li>Price changes and promotional terms</li><li>Refund approvals and policy exceptions</li><li>Inventory commitments and write-offs</li><li>Payment, compliance, safety, and formal appeals</li></ul></div>
+      </div>
+    </section>
+
+    <section className="closing services-closing"><p className="eyebrow">Start with the queue you can review</p><h2>Turn recurring work into a focused, controlled role.</h2><p>Bring the workflow, current owner, systems, and known exceptions. We will help frame the first practical handoff.</p><Link className="button light" href="/contact-us">Book a free consultation <ArrowIcon /></Link></section>
+  </div>;
+}

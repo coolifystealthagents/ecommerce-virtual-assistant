@@ -23,6 +23,7 @@ const acrLeadDelivery = read('lib/acr-lead-delivery.ts');
 const trackingRoute = read('app/ingest/track/route.ts');
 const fallback = read('lib/lead-fallback-mattermost.ts');
 const thankYou = read('app/thank-you/page.tsx');
+const servicesIndex = read('app/services/page.tsx');
 const privacy = read('app/privacy/page.tsx');
 const about = read('app/about/page.tsx');
 const nextConfig = read('next.config.mjs');
@@ -98,6 +99,40 @@ test('every service has route-specific long-form content and a distinct hero', (
   assert.match(servicePage, /Related services/);
   assert.match(servicePage, /Quality controls/);
   assert.match(servicePage, /What remains with your team/);
+});
+
+test('homepage and services index use six distinct role-matched photographs with useful alternatives', () => {
+  const marketing = read('components/Marketing.tsx');
+  const photoPaths = [...marketing.matchAll(/\/images\/services\/photos\/[^'"}]+\.jpg/g)];
+  assert.equal(photoPaths.length, 6);
+  assert.equal(new Set(photoPaths.map((match) => match[0])).size, 6);
+  assert.equal(countMatches(marketing, /photo\.photoAlt/g), 1);
+  assert.match(marketing, /servicePhotos\[service\.slug\] \?\?/);
+  assert.match(marketing, /href=\{`\/services\/\$\{service\.slug\}`\}/);
+  for (const path of photoPaths.map((match) => match[0])) assert.ok(existsSync(new URL(`../public${path}`, import.meta.url)), `missing ${path}`);
+  for (const phrase of ['updating product listings', 'reviewing an order exception', 'processing a customer return', 'monitoring marketplace activity', 'handling customer inquiries', 'checking warehouse inventory']) {
+    assert.match(marketing, new RegExp(phrase, 'i'));
+  }
+});
+
+test('services index helps operators choose and scope a first workflow without moving decision rights', () => {
+  assert.match(servicesIndex, /What recurring work looks like/);
+  assert.match(servicesIndex, /Scope the first workflow/);
+  assert.match(servicesIndex, /Price changes/);
+  assert.match(servicesIndex, /Refund approvals/);
+  assert.match(servicesIndex, /service\.scenarios\[0\]/);
+  assert.match(servicesIndex, /Book a free consultation/);
+  assert.match(servicesIndex, /href=\{`\/services\/\$\{service\.slug\}`\}/);
+});
+
+test('contact layout keeps the first fields high and the FAQ in a padded responsive container', () => {
+  assert.match(contactCss, /align-items:flex-start/);
+  assert.match(contactCss, /\.contact-intro h1\{[^}]*clamp\(2\.7rem/);
+  assert.match(contactCss, /\.contact-page \.faq-section\{[^}]*padding-inline:/);
+  assert.match(contactCss, /\.faq-grid/);
+  assert.ok(contactCss.lastIndexOf('@media(min-width:1051px) and (max-height:820px)') > contactCss.lastIndexOf('.contact-intro h1{font-size:clamp(2.7rem'), 'short desktop override must follow defaults');
+  assert.match(contact, /className="faq-grid"/);
+  assert.equal(countMatches(contact, /<details>/g), 4);
 });
 
 test('all editorial detail renderers use a complete article shell', () => {
