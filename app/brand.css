@@ -1,0 +1,33 @@
+@font-face {
+  font-family: 'bricolage-grotesque';
+  src: url('/specialist-studio/type/bricolage-grotesque.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'dm-sans';
+  src: url('/specialist-studio/type/dm-sans.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+:root { --brand-reading:'dm-sans',Arial,sans-serif; --brand-heading:'bricolage-grotesque',Arial,sans-serif; }
+body { --body:var(--brand-reading)!important; --display:var(--brand-heading)!important; font-family:var(--brand-reading)!important }
+body :is(p,li,dt,dd,label,a,button,input,select,textarea,summary,figcaption,small,th,td,blockquote) { font-family:var(--brand-reading)!important }
+body :is(h1,h2,h3,h4,h5,h6),body :is(h1,h2,h3,h4,h5,h6) :is(a,span,em,strong) { font-family:var(--brand-heading)!important }
+body :is(h1,h2,h3) {text-wrap:balance}
+body main h1 {letter-spacing:-.045em!important}
+body main :is(.section,.contact-section,.mortgage-section,.service-system) {padding-block:clamp(32px,4.25vw,64px)}
+body main :is(.closing,.mortgage-closing) {padding-block:clamp(42px,5vw,76px);min-height:0}
+body main .workflow-example,body main .selection-guide {margin-block:clamp(26px,3.5vw,54px)}
+
+/* An ecommerce lookbook lets the product photography carry each entry. */
+.home.design-commerce .home-service-grid,.service-collection .service-grid{gap:clamp(14px,2.3vw,32px)}
+.home.design-commerce .home-service-card,.service-collection .service-card-visual{border:0;border-radius:0;background:transparent;box-shadow:none}
+.home.design-commerce .home-service-media,.service-collection .service-card-media{border-radius:20px 20px 3px 3px;overflow:hidden}
+.home.design-commerce .home-service-copy{padding:1rem .15rem}
+.service-collection .service-card-media img{width:100%;height:100%;object-fit:cover}
+@media(min-width:900px){
+ .home.design-commerce .home-service-grid,.service-collection .service-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
