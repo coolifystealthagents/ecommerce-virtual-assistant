@@ -28,6 +28,11 @@ export default function ServicesPage() {
       <div className="section-heading"><p className="eyebrow">Service overview</p><h2 id="recurring-work-heading">What recurring work looks like.</h2><p>Use these examples to identify the queue that is already consuming operator time. The full service page explains inputs, controls, deliverables, and boundaries.</p></div>
       <div className="scenario-grid">{serviceContent.map((service) => <article key={service.slug}><p className="service-kicker">{service.name}</p><h3>{service.scenarios[0].title}</h3><p>{service.scenarios[0].body}</p><Link className="text-link" href={`/services/${service.slug}`}>Review this service <ArrowIcon /></Link></article>)}</div>
     </section>
+    <section className="selection-guide" aria-label="Track the order to its next owner">
+      <h2>Track the order to its next owner</h2>
+      <div><h3>Before dispatch</h3><p>A wrong size on the storefront belongs to listing support. A correct listing with a mismatched order belongs to order management.</p></div>
+      <div><h3>After delivery</h3><p>Return support tracks the parcel and authorization. Inventory administration updates the variant once your warehouse approves the adjustment.</p></div>
+    </section>
 
     <section id="service-collection" className="section service-collection">
       <div className="section-heading"><p className="eyebrow">Six focused roles</p><h2>Compare the work your team needs to delegate.</h2><p>Choose a service to review its working inputs, operating sequence, evidence, quality controls, and decisions that remain with your organization.</p></div>
