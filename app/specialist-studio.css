@@ -7,7 +7,7 @@
 .workflow-example .example-stages { list-style:none; padding:0; margin:0; display:grid; gap:0; }
 .example-stages strong,.example-stages dt { display:block; font-weight:700; font-size:1.04rem; }
 .example-stages p,.example-stages dd { color:inherit; line-height:1.5; font-size:1rem; margin:6px 0 0; }
-@media(prefers-reduced-motion:no-preference){ a:has(img):hover img {filter:saturate(1.08)} }
+@media(prefers-reduced-motion:no-preference){ main a:has(img):hover img {filter:saturate(1.08)} }
 
 .home .home-service-grid,.service-collection .service-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:24px}.home .home-service-card,.service-collection .service-card{border-radius:20px;overflow:hidden;background:#fffaf6;border:1px solid #e9cbb9;box-shadow:none}.service-collection .service-card h3,.home-service-grid h3{letter-spacing:-.035em}
  .home.design-commerce .hero{background:#ffe3cf;display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);padding:clamp(20px,4vw,68px);gap:3vw;min-height:0}.home.design-commerce .hero-copy{padding:clamp(12px,2vw,32px);align-self:center}.home.design-commerce .hero h1{font:800 clamp(3rem,5.7vw,6.4rem)/.98 system-ui,sans-serif;letter-spacing:-.065em;color:#352029}.home.design-commerce .hero h1 em{color:#a43b32;font-style:normal}.home.design-commerce .hero-visual{clip-path:none;transform:none;border-radius:clamp(18px,4vw,60px) 12px;overflow:hidden;min-height:300px;aspect-ratio:1.38;box-shadow:none}.home.design-commerce .hero-label{background:#392029;color:#fff}.home.design-commerce .hero-visual img{clip-path:none}.home.design-commerce .hero .button.primary{background:#592d49;color:white}.home.design-commerce .commerce-ribbon{background:#4a2737;color:white}
@@ -22,3 +22,9 @@
 }
 
 .selection-guide{width:min(90%,1360px);margin:clamp(32px,5vw,78px) auto;display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:clamp(18px,3vw,52px);border-top:4px solid #ad4935;padding-top:26px}.selection-guide h2{font-size:clamp(1.7rem,3vw,2.9rem);line-height:1.08;letter-spacing:-.035em;margin:0}.selection-guide h3{margin:0 0 8px;font-size:1.15rem}.selection-guide p{line-height:1.6;margin:0}@media(max-width:760px){.selection-guide{grid-template-columns:1fr}}
+
+
+.split-hero.service-hero {background:#ffeadc;border-bottom:1px solid #ddbdaf}
+.split-hero.service-hero h1 {font:780 clamp(2.5rem,5.2vw,5.2rem)/1 system-ui,sans-serif;letter-spacing:-.055em;color:#482336}
+.split-hero.service-hero .service-detail-photo {clip-path:none;border-radius:42px 8px;overflow:hidden}
+.service-hero .hero-actions .button.primary {background:#592d49;color:white}
