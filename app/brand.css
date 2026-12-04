@@ -31,3 +31,8 @@ body main .workflow-example,body main .selection-guide {margin-block:clamp(26px,
 @media(min-width:900px){
  .home.design-commerce .home-service-grid,.service-collection .service-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
 }
+.home.design-commerce .hero {height:auto;max-height:none}
+.home.design-commerce .hero-copy h1 {max-width:100%;font-size:clamp(2.65rem,4.6vw,4.75rem);line-height:1.04}
+@media(min-width:761px){
+  .home.design-commerce .hero .hero-visual {height:auto;max-height:none;min-height:0;aspect-ratio:1.25}
+}
