@@ -1,3 +1,4 @@
+import { ownerHandoffs } from '../owner-handoffs';
 import { handoffExamples } from "./handoff-examples";
 import './role-guide.css';
 import type { Metadata } from 'next';
@@ -18,6 +19,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
   const { slug } = await params;
   const service = detailedServiceBySlug(slug);
   if (!service) notFound();
+  const handoff = ownerHandoffs[slug];
   const related = serviceContent.filter((item) => item.slug !== service.slug).slice(0, 3);
   const schema = { '@context': 'https://schema.org', '@type': 'Service', name: service.name, description: service.short, provider: { '@type': 'Organization', name: site.name, url: `https://${site.domain}` }, areaServed: 'Worldwide', url: `https://${site.domain}/services/${service.slug}` };
 
@@ -45,7 +47,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
       </dl>
     </div>
     <nav aria-label="Service sections" className="rg-menu"><div className="rg-wrap">
-      <a href="#overview">Overview</a><a href="#scope">Scope</a><a href="#workflow">Workflow</a><a href="#controls">Controls</a>{example && <a href="#example">Example handoff</a>}<a href="#faq">Questions</a><a href="#related">Related</a>
+      <a href="#overview">Overview</a><a href="#scope">Scope</a><a href="#workflow">Workflow</a><a href="#controls">Controls</a>{handoff && <a href="#owner-handoff">Owner handoff</a>}{example && <a href="#example">Example handoff</a>}<a href="#faq">Questions</a><a href="#related">Related</a>
     </div></nav>
     <section id="overview" className="rg-wrap rg-band rg-lead">
       <div className="rg-head"><p className="rg-cap">Role fit</p><h2>Where the store needs support</h2></div><div><p><strong>{service.audience}</strong></p>{service.problem.map(item => <p key={item}>{item}</p>)}</div>
@@ -86,6 +88,9 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
         </div>
       </section>
     </>}
+    {handoff && <section id="owner-handoff" className="rg-wrap rg-band rg-lead">
+      <div className="rg-head"><h2>{handoff[0]}</h2></div><p>{handoff[1]}</p>
+    </section>}
     <section id="faq" className="rg-wrap rg-band rg-lead">
       <div className="rg-head"><p className="rg-cap">Frequently asked questions</p><h2>Before you get started</h2></div><div className="rg-questions">{service.faqs.map(item => <details key={item.q}><summary>{item.q}</summary><p>{item.a}</p></details>)}</div>
     </section>

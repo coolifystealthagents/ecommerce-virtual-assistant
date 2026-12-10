@@ -1,0 +1,9 @@
+.commerce-directory-jumps { display: flex; flex-wrap: wrap; gap: .8rem 1.3rem; margin-block: 1rem 2rem; }
+.commerce-directory-jumps a { color: inherit; text-decoration: underline; text-underline-offset: .22em; }
+.commerce-directory-stage { display: grid; grid-template-columns: minmax(11rem, 1fr) minmax(0, 3fr); gap: clamp(1rem, 4vw, 3rem); padding-block: 1.3rem; border-top: 1px solid currentColor; }
+.commerce-directory-stage > h3 { font-size: clamp(1.4rem, 2.6vw, 2.3rem); margin: 0; }
+.commerce-directory-stage .service-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: 1rem; }
+.commerce-directory-stage .service-card h4 { font-size: clamp(1.1rem, 2vw, 1.45rem); margin-block: .65rem; }
+.role-guide #faq .rg-head { text-align: center; }
+.role-guide #faq .rg-questions { width: min(100%, 51rem); margin-inline: auto; }
+@media (max-width: 720px) { .commerce-directory-stage { grid-template-columns: minmax(0, 1fr); } }
