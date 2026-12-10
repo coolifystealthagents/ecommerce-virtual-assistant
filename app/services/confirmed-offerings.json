@@ -1,0 +1,408 @@
+{
+  "etsy-shop-virtual-assistant": {
+    "title": "Etsy Shop Management Virtual Assistant Support",
+    "group": "catalog",
+    "workflow": [
+      "Listing updates and renewals",
+      "Buyer and order message handling",
+      "Shop maintenance logging and reporting"
+    ],
+    "example": "One Etsy listing needs updated personalization instructions while current orders use the former wording. Draft the revised listing and retain the dated copy for the order owner.",
+    "deliverable": "An Etsy maintenance log with draft listing changes, order messages and owner approvals.",
+    "owner": "The merchant approves titles, price, availability and publication. Support prepares consistent records and flags quality or policy questions.",
+    "photo": "/confirmed-services/etsy-shop-virtual-assistant.jpg",
+    "alt": "An anonymous workstation between appointments"
+  },
+  "shopify-inventory-management": {
+    "title": "Inventory Management and Updates for Shopify",
+    "group": "inventory",
+    "workflow": [
+      "Stock level audits",
+      "Product quantity updates",
+      "Low-stock alerts"
+    ],
+    "example": "Shopify shows stock online while the warehouse system lists the variant on hold. Compare the refresh times and send the conflict to the inventory owner before updating stock.",
+    "deliverable": "A Shopify stock reconciliation sheet with variant, location and correction status.",
+    "owner": "The merchant and warehouse owners approve inventory corrections, capacity commitments and marketplace policy responses.",
+    "photo": "/confirmed-services/shopify-inventory-management.jpg",
+    "alt": "Someone retrieving an item from its normal storage"
+  },
+  "order-tracking-upload-va": {
+    "title": "Shipment Confirmation & Tracking Virtual Assistant",
+    "group": "orders",
+    "workflow": [
+      "Tracking number upload before ship-by dates",
+      "Shipment confirmation checks",
+      "Delayed and lost package follow-up"
+    ],
+    "example": "A batch tracking upload rejects one carrier code. Keep the successful rows intact, isolate the rejected record and identify who can confirm the correct carrier value.",
+    "deliverable": "A tracking-upload log with accepted, rejected and delayed shipment rows.",
+    "owner": "The store or fulfillment owner approves order changes, merchant commitments and policy exceptions. Support prepares records and coordinates the agreed workflow.",
+    "photo": "/confirmed-services/order-tracking-upload-va.jpg",
+    "alt": "A field note or paper worklist being updated"
+  },
+  "order-exception-handling-va": {
+    "title": "Order Exception Management Virtual Assistant",
+    "group": "orders",
+    "workflow": [
+      "Delay and lost-package handling",
+      "Order-status (where is my order) responses",
+      "Exception escalation and resolution tracking"
+    ],
+    "example": "An order lacks the apartment number and is due for dispatch. Record the hold, obtain confirmation using approved language and route the address verification before releasing it.",
+    "deliverable": "An exception register with status, evidence and a named close-out owner.",
+    "owner": "The store or fulfillment owner approves order changes, merchant commitments and policy exceptions. Support prepares records and coordinates the agreed workflow.",
+    "photo": "/confirmed-services/order-exception-handling-va.jpg",
+    "alt": "An informal walk-through in the working space"
+  },
+  "marketplace-order-metrics-va": {
+    "title": "Marketplace Order Metrics Support Virtual Assistant",
+    "group": "inventory",
+    "workflow": [
+      "Marketplace order and ship-by monitoring",
+      "Order defect and late-shipment metric tracking",
+      "Marketplace exception handling"
+    ],
+    "example": "A marketplace report labels a carrier acceptance late while the warehouse recorded a timely handoff. Retain both timestamps and mark the discrepancy for the marketplace manager.",
+    "deliverable": "A marketplace order-metrics summary with source dates and affected orders.",
+    "owner": "The merchant and warehouse owners approve inventory corrections, capacity commitments and marketplace policy responses.",
+    "photo": "/confirmed-services/marketplace-order-metrics-va.jpg",
+    "alt": "A practical bottleneck being resolved"
+  },
+  "backorder-customer-notification-virtual-assistant": {
+    "title": "Backorder Customer Notification Support",
+    "group": "orders",
+    "workflow": [
+      "Backorder customer and SKU tracking",
+      "Expected-date customer email notifications",
+      "Backorder contact log reporting"
+    ],
+    "example": "A supplier moves the expected date for a backordered variant. Verify the revised estimate and send the approved notification without promising a ship date that operations has not confirmed.",
+    "deliverable": "A backorder notice log with SKU, expected date, contact history and status.",
+    "owner": "The store or fulfillment owner approves order changes, merchant commitments and policy exceptions. Support prepares records and coordinates the agreed workflow.",
+    "photo": "/confirmed-services/backorder-customer-notification-virtual-assistant.jpg",
+    "alt": "Finishing the last open item before leaving"
+  },
+  "return-receiving-and-inspection-records": {
+    "title": "Returns Receiving & Inspection Record Keeping",
+    "group": "returns",
+    "workflow": [
+      "Receiving confirmation from warehouse or 3PL",
+      "Inspection outcome logging",
+      "Missing parcel follow-up with 3PL"
+    ],
+    "example": "A parcel arrives with the correct return reference but an item missing from its bundle. Log the receipt and supporting warehouse notes before the returns owner decides the disposition.",
+    "deliverable": "A return receiving and inspection tracker with item condition and exception evidence.",
+    "owner": "The store or payment owner decides refund, warranty and recall actions. Staff track records and execute only approved customer messaging.",
+    "photo": "/confirmed-services/return-receiving-and-inspection-records.jpg",
+    "alt": "A quiet moment immediately after the task"
+  },
+  "return-rate-reporting-by-sku": {
+    "title": "Return Rate & Reason Reporting by SKU",
+    "group": "inventory",
+    "workflow": [
+      "Return reason categorization",
+      "SKU-level return rate reports",
+      "Recurring problem product flags"
+    ],
+    "example": "A weekly SKU report groups several product variants under one item. Separate the variant rows so the merchant can compare reasons for returns with the correct denominator.",
+    "deliverable": "A SKU-level returns report with reason codes, counts and population notes.",
+    "owner": "The merchant and warehouse owners approve inventory corrections, capacity commitments and marketplace policy responses.",
+    "photo": "/confirmed-services/return-rate-reporting-by-sku.jpg",
+    "alt": "Preparing the next day’s materials"
+  },
+  "refund-and-exchange-processing": {
+    "title": "Refund, Exchange & Store Credit Processing VA",
+    "group": "returns",
+    "workflow": [
+      "Refund eligibility checks",
+      "Exchange and store credit handling",
+      "Approval limits and escalation rules"
+    ],
+    "example": "A customer requests a different size after a return was approved for refund. Preserve the original authorization and ask the policy owner to approve the changed outcome.",
+    "deliverable": "A refund and exchange register with authorization, status and reviewer decision.",
+    "owner": "The store or payment owner decides refund, warranty and recall actions. Staff track records and execute only approved customer messaging.",
+    "photo": "/confirmed-services/refund-and-exchange-processing.jpg",
+    "alt": "One person reviewing a routine correction"
+  },
+  "rma-return-processing": {
+    "title": "RMA & Returns Intake and Processing Virtual Assistant",
+    "group": "returns",
+    "workflow": [
+      "Intake and policy validation",
+      "RMA number and label issuance",
+      "Return tracking to warehouse or 3PL"
+    ],
+    "example": "A request opens twice for the same order line. Associate both messages with one reviewed case so the store does not send duplicate return labels.",
+    "deliverable": "An RMA log with policy checks, label status and handoff evidence.",
+    "owner": "The store or payment owner decides refund, warranty and recall actions. Staff track records and execute only approved customer messaging.",
+    "photo": "/confirmed-services/rma-return-processing.jpg",
+    "alt": "Sorting completed and outstanding work"
+  },
+  "warranty-claim-files": {
+    "title": "Warranty Claim File Preparation Virtual Assistant",
+    "group": "returns",
+    "workflow": [
+      "Warranty claim documentation",
+      "Supplier or manufacturer claim submission",
+      "Claim status follow-up"
+    ],
+    "example": "A customer sends photos but omits the purchase record. Assemble the existing evidence and request the records required under the merchant’s approved warranty process.",
+    "deliverable": "A source-linked warranty case packet with status and outstanding proof.",
+    "owner": "The store or payment owner decides refund, warranty and recall actions. Staff track records and execute only approved customer messaging.",
+    "photo": "/confirmed-services/warranty-claim-files.jpg",
+    "alt": "Preparing an item for handoff"
+  },
+  "ebay-listing-creation": {
+    "title": "eBay Product Listing Services",
+    "group": "catalog",
+    "workflow": [
+      "Listing creation scope",
+      "SEO keyword research approach",
+      "Sample listing audit or checklist"
+    ],
+    "example": "An eBay draft is missing a required item specific even though the supplier file contains it. Record the source value and prepare the draft for merchant review.",
+    "deliverable": "An eBay listing draft with item-specific checks and publication approval.",
+    "owner": "The merchant approves titles, price, availability and publication. Support prepares consistent records and flags quality or policy questions.",
+    "photo": "/confirmed-services/ebay-listing-creation.jpg",
+    "alt": "Receiving the first work item of a shift"
+  },
+  "ebay-inventory-management": {
+    "title": "eBay Inventory Management Support",
+    "group": "inventory",
+    "workflow": [
+      "Inventory tracking workflow",
+      "Low-stock alert process",
+      "Tools and reporting provided"
+    ],
+    "example": "A low-stock alert shows conflicting available quantities across two warehouses. Capture both counts and the reservations before proposing a quantity change.",
+    "deliverable": "An eBay inventory view with stock, reservations and unresolved counts.",
+    "owner": "The merchant and warehouse owners approve inventory corrections, capacity commitments and marketplace policy responses.",
+    "photo": "/confirmed-services/ebay-inventory-management.jpg",
+    "alt": "A check before sending something out"
+  },
+  "ebay-order-processing": {
+    "title": "eBay Order Processing Support",
+    "group": "orders",
+    "workflow": [
+      "Order processing workflow",
+      "Fulfilment notifications",
+      "Issue handling process"
+    ],
+    "example": "An eBay order is paid but has a flagged address. Keep it in the exception queue and send the store owner the relevant references before changing fulfillment status.",
+    "deliverable": "An eBay order tracker with dispatch status, holds and last verified source.",
+    "owner": "The store or fulfillment owner approves order changes, merchant commitments and policy exceptions. Support prepares records and coordinates the agreed workflow.",
+    "photo": "/confirmed-services/ebay-order-processing.jpg",
+    "alt": "Following up on one missing piece"
+  },
+  "ebay-order-tracking": {
+    "title": "Adding Tracking to eBay Orders",
+    "group": "orders",
+    "workflow": [
+      "Tracking upload workflow",
+      "Delivery issue monitoring",
+      "Reporting on delayed or failed deliveries"
+    ],
+    "example": "A scanned parcel shows movement with an invalid tracking link in the order. Verify the carrier and identifier and route correction under the store’s access rules.",
+    "deliverable": "A tracking status sheet with posted references and delivery exceptions.",
+    "owner": "The store or fulfillment owner approves order changes, merchant commitments and policy exceptions. Support prepares records and coordinates the agreed workflow.",
+    "photo": "/confirmed-services/ebay-order-tracking.jpg",
+    "alt": "Looking up a reference before making a decision"
+  },
+  "bigcommerce-product-listing": {
+    "title": "BigCommerce Product Listing Services",
+    "group": "catalog",
+    "workflow": [
+      "V2 and V3 platform uploads",
+      "Bulk product data entry",
+      "Post-upload accuracy review"
+    ],
+    "example": "A BigCommerce import rejects a variant whose option name differs from the existing product. Compare the import schema and prepare a corrected row in the review file.",
+    "deliverable": "A BigCommerce import worksheet with validation results and owner sign-off.",
+    "owner": "The merchant approves titles, price, availability and publication. Support prepares consistent records and flags quality or policy questions.",
+    "photo": "/confirmed-services/bigcommerce-product-listing.jpg",
+    "alt": "A brief question between two colleagues"
+  },
+  "product-data-entry-services": {
+    "title": "Ecommerce Product Data Entry Services",
+    "group": "catalog",
+    "workflow": [
+      "Catalog Fields We Enter and Update (titles, SKUs, attributes, pricing, images)",
+      "Our Entry and Quality-Check Workflow",
+      "Turnaround Times and Batch Handling"
+    ],
+    "example": "A supplier spreadsheet puts a weight in the package-size column. Flag the inconsistency and return a source-linked correction instead of guessing the value.",
+    "deliverable": "A product data worksheet with validated fields and missing-source notes.",
+    "owner": "The merchant approves titles, price, availability and publication. Support prepares consistent records and flags quality or policy questions.",
+    "photo": "/confirmed-services/product-data-entry-services.jpg",
+    "alt": "The person responsible taking a call"
+  },
+  "order-queue-management-virtual-assistant": {
+    "title": "Order Queue Management Virtual Assistant for Ecommerce Stores",
+    "group": "orders",
+    "workflow": [
+      "Queue Monitoring and Aging Buckets",
+      "Order Clearing and Escalation of Blocked Orders",
+      "Per-Shift Reporting and Handoff Notes"
+    ],
+    "example": "Several aging orders are on hold for different reasons. Sort the open items by blocker and owner before the next shift takes over.",
+    "deliverable": "An order-queue snapshot with aging, assigned owner and action status.",
+    "owner": "The store or fulfillment owner approves order changes, merchant commitments and policy exceptions. Support prepares records and coordinates the agreed workflow.",
+    "photo": "/confirmed-services/order-queue-management-virtual-assistant.jpg",
+    "alt": "A detail of the actual tools in use"
+  },
+  "marketplace-account-health-monitoring": {
+    "title": "Marketplace Account Health and Compliance Monitoring",
+    "group": "inventory",
+    "workflow": [
+      "Policy Compliance Checks",
+      "Account Health Alerts",
+      "Issue Resolution Workflow"
+    ],
+    "example": "A marketplace flags an unresolved policy notice. Record the issue, source link and deadline and route the response decision to the account owner.",
+    "deliverable": "An account-health watchlist with priority, owner and closure evidence.",
+    "owner": "The merchant and warehouse owners approve inventory corrections, capacity commitments and marketplace policy responses.",
+    "photo": "/confirmed-services/marketplace-account-health-monitoring.jpg",
+    "alt": "Checking a discrepancy against a second source"
+  },
+  "returns-logistics-coordination": {
+    "title": "Returns Support: RMA Intake, Reverse Shipping Tracking and Receipt Reconciliation",
+    "group": "returns",
+    "workflow": [
+      "RMA request intake and return-label coordination",
+      "Reverse shipment tracking through to warehouse receipt confirmation",
+      "Return reconciliation against orders, refunds and inventory records"
+    ],
+    "example": "A customer’s return is marked delivered by the carrier but has no warehouse receipt. Link the tracking evidence and keep the claim open for warehouse review.",
+    "deliverable": "A returns logistics register connecting RMA, carrier scans and warehouse confirmation.",
+    "owner": "The store or payment owner decides refund, warranty and recall actions. Staff track records and execute only approved customer messaging.",
+    "photo": "/confirmed-services/returns-logistics-coordination.jpg",
+    "alt": "A colleague explaining one small detail"
+  },
+  "chargeback-evidence-preparation": {
+    "title": "Chargeback Evidence Preparation Support",
+    "group": "returns",
+    "workflow": [
+      "Evidence gathering from order and shipping records",
+      "Dispute response packaging",
+      "Deadline tracking"
+    ],
+    "example": "A payment dispute references a split shipment. Gather dispatch and delivery records for each parcel and prepare a factual timeline for the merchant’s response reviewer.",
+    "deliverable": "A chargeback evidence packet with order, tracking, messages and deadline notes.",
+    "owner": "The store or payment owner decides refund, warranty and recall actions. Staff track records and execute only approved customer messaging.",
+    "photo": "/images/services/photos/customer-support.jpg",
+    "alt": "Retail operations specialist working with ecommerce records"
+  },
+  "cross-channel-order-synchronization-virtual-assistant": {
+    "title": "Cross-Channel Order Synchronization Virtual Assistant Support",
+    "group": "orders",
+    "workflow": [
+      "Multi-channel order queue monitoring and status matching",
+      "Order reconciliation across storefront, marketplace and fulfillment records",
+      "Inventory and customer notification tracking for synced orders"
+    ],
+    "example": "The marketplace lists an order that is missing from the central order system. Log both source timestamps and escalate the mismatch before duplicate fulfillment occurs.",
+    "deliverable": "A cross-channel order reconciliation record showing missing and duplicate candidates.",
+    "owner": "The store or fulfillment owner approves order changes, merchant commitments and policy exceptions. Support prepares records and coordinates the agreed workflow.",
+    "photo": "/specialist-studio/catalog/order-management.webp",
+    "alt": "Retail operations specialist working with ecommerce records"
+  },
+  "outsourced-inventory-count-reconciliation-services-for-online-retailers": {
+    "title": "Inventory and Order Reconciliation Support for Online Retailers",
+    "group": "inventory",
+    "workflow": [
+      "Inventory count reconciliation against sales channel data",
+      "Order and payout matching across marketplaces",
+      "Discrepancy reporting and monthly close support"
+    ],
+    "example": "The physical count is lower than the recorded available balance. Check reservations and recent receipts first, then document the residual variance for warehouse approval.",
+    "deliverable": "An inventory count reconciliation with variance explanations and open approvals.",
+    "owner": "The merchant and warehouse owners approve inventory corrections, capacity commitments and marketplace policy responses.",
+    "photo": "/images/services/photos/inventory-admin.jpg",
+    "alt": "Retail operations specialist working with ecommerce records"
+  },
+  "catalog-management-services": {
+    "title": "Ecommerce Catalog Management Services",
+    "group": "catalog",
+    "workflow": [
+      "Catalog organization and categorization",
+      "Product attribute standardization",
+      "Ongoing catalog updates"
+    ],
+    "example": "A catalog upload merges two attributes that should be separate. Record the requested schema, stage a correction and ask the merchant to approve it before publishing.",
+    "deliverable": "A cleaned catalog file with approved attributes, exceptions and import results.",
+    "owner": "The merchant approves titles, price, availability and publication. Support prepares consistent records and flags quality or policy questions.",
+    "photo": "/images/services/photos/product-listing.jpg",
+    "alt": "Retail operations specialist working with ecommerce records"
+  },
+  "3pl-warehouse-coordination-va": {
+    "title": "3PL & Warehouse Coordination Virtual Assistant",
+    "group": "inventory",
+    "workflow": [
+      "Releasing orders before the cut-off",
+      "Chasing unpicked or delayed orders with the 3PL",
+      "Supplier and warehouse communication"
+    ],
+    "example": "A warehouse ticket and the store order refer to different parcel IDs. Ask the warehouse for its confirmed shipment record before the merchant updates the customer.",
+    "deliverable": "A 3PL exception register with parcel evidence, escalation owner and resolution status.",
+    "owner": "The merchant and warehouse owners approve inventory corrections, capacity commitments and marketplace policy responses.",
+    "photo": "/specialist-studio/catalog/inventory-admin.webp",
+    "alt": "Retail operations specialist working with ecommerce records"
+  },
+  "product-warranty-tracking-virtual-assistant": {
+    "title": "Warranty and Returns Virtual Assistant",
+    "group": "returns",
+    "workflow": [
+      "Returns authorization and RMA processing",
+      "Warranty claim intake and status tracking",
+      "Refund and chargeback evidence preparation"
+    ],
+    "example": "A claim is approved but the replacement warehouse order is still pending. Record both statuses and ask the assigned owner to resolve the shipment before closing the case.",
+    "deliverable": "A warranty status tracker with approved outcome, fulfillment and follow-up.",
+    "owner": "The store or payment owner decides refund, warranty and recall actions. Staff track records and execute only approved customer messaging.",
+    "photo": "/specialist-studio/catalog/returns-support.webp",
+    "alt": "Retail operations specialist working with ecommerce records"
+  },
+  "ecommerce-product-recall-coordination-virtual-assistant": {
+    "title": "Ecommerce Recall Coordination Support: Order Identification, Customer Notification Tracking & Action Logs",
+    "group": "returns",
+    "workflow": [
+      "Affected Order Identification and Reconciliation",
+      "Customer Notification Tracking and Follow-Up",
+      "Recall Action Log and Status Reporting"
+    ],
+    "example": "The merchant supplies an approved recall list, but one order lacks the lot number. Preserve the uncertainty, give the safety owner the source references and use only authorized notifications.",
+    "deliverable": "A recall administration record with affected orders, notice status and unresolved identifiers.",
+    "owner": "The store or payment owner decides refund, warranty and recall actions. Staff track records and execute only approved customer messaging.",
+    "photo": "/images/services/photos/order-management.jpg",
+    "alt": "Retail operations specialist working with ecommerce records"
+  },
+  "ecommerce-subscription-cancellation-processing": {
+    "title": "Ecommerce Subscription Cancellation Processing Support",
+    "group": "returns",
+    "workflow": [
+      "Cancellation Request Queue Handling and Verification",
+      "Cancellation Confirmation Email Drafting and Tracking",
+      "Refund Record Reconciliation and Reporting"
+    ],
+    "example": "A cancellation request arrives after a renewal was charged. Record both dates and send the refund question to the authorized reviewer before confirming the approved cancellation.",
+    "deliverable": "A subscription cancellation register with request, confirmation and refund review status.",
+    "owner": "The store or payment owner decides refund, warranty and recall actions. Staff track records and execute only approved customer messaging.",
+    "photo": "/specialist-studio/catalog/customer-support.webp",
+    "alt": "Retail operations specialist working with ecommerce records"
+  },
+  "marketplace-listing-management": {
+    "title": "Marketplace Listing and Catalog Management Services",
+    "group": "catalog",
+    "workflow": [
+      "Listing Creation and Updates",
+      "Catalog Data Accuracy",
+      "Marketplace-Specific Optimization"
+    ],
+    "example": "The same variant uses different attributes on two marketplaces. Compare the merchant’s master source and stage the channel-specific changes for review.",
+    "deliverable": "A channel listing maintenance worksheet with item-level validation and status.",
+    "owner": "The merchant approves titles, price, availability and publication. Support prepares consistent records and flags quality or policy questions.",
+    "photo": "/specialist-studio/catalog/product-listing-support.webp",
+    "alt": "Retail operations specialist working with ecommerce records"
+  }
+}

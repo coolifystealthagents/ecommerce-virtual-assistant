@@ -1,3 +1,4 @@
+import { ConfirmedDirectory } from './confirmed-offerings';
 import './directory.css';
 import type { Metadata } from 'next';
 import Image from 'next/image';
@@ -77,6 +78,7 @@ export default function ServicesPage() {
 
     </section>
 
+    <ConfirmedDirectory />
     <section className="section scope-guide" aria-labelledby="scope-heading">
       <div className="section-heading"><p className="eyebrow">A controlled first handoff</p><h2 id="scope-heading">Scope the first workflow.</h2><p>A narrow, representative queue makes training and review more useful than a broad list of unrelated tasks.</p></div>
       <div className="operations-board">

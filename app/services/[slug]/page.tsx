@@ -1,3 +1,4 @@
+import { confirmedOfferings, ConfirmedOffering } from '../confirmed-offerings';
 import { ownerHandoffs } from '../owner-handoffs';
 import { handoffExamples } from "./handoff-examples";
 import './role-guide.css';
@@ -8,15 +9,19 @@ import { ServicePhoto } from '@/components/ServicePhoto';
 import { detailedServiceBySlug, serviceContent } from '@/lib/service-content';
 import { site } from '@/lib/site';
 
-export function generateStaticParams() { return serviceContent.map(({ slug }) => ({ slug })); }
+export function generateStaticParams() { return [...serviceContent.map(({ slug }) => slug), ...Object.keys(confirmedOfferings)].map((slug) => ({ slug })); }
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
+  const offering = confirmedOfferings[slug];
+  if (offering) return { title: offering.title, description: offering.deliverable, alternates: { canonical: `/services/${slug}` }, openGraph: { images: [{ url: offering.photo, alt: offering.alt }] } };
   const service = detailedServiceBySlug(slug);
   return service ? { title: service.name, description: service.short, alternates: { canonical: `/services/${slug}` }, openGraph: { images: [service.hero] } } : {};
 }
 
 export default async function ServicePage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
+  const offering = confirmedOfferings[slug];
+  if (offering) return <ConfirmedOffering offering={offering} />;
   const service = detailedServiceBySlug(slug);
   if (!service) notFound();
   const handoff = ownerHandoffs[slug];
