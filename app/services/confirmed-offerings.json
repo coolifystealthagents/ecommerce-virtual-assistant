@@ -922,7 +922,8 @@
           "question": "Can the assistant start with one store or a limited queue?",
           "answer": "Yes. A limited queue makes it easier to confirm which records and actions belong to the assignment, how approvals work and which exceptions should stay with the merchant."
         }
-      ]
+      ],
+      "heading": "Ecommerce Returns Logistics Coordination"
     }
   },
   "chargeback-evidence-preparation": {
@@ -1244,7 +1245,8 @@
           "question": "Can the assistant start with one store or a limited queue?",
           "answer": "Yes. A limited queue makes it easier to confirm which records and actions belong to the assignment, how approvals work and which exceptions should stay with the merchant."
         }
-      ]
+      ],
+      "heading": "Ecommerce Product Recall Coordination"
     }
   },
   "ecommerce-subscription-cancellation-processing": {
