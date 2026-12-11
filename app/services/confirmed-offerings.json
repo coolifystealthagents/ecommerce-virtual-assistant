@@ -179,7 +179,42 @@
     "deliverable": "An eBay inventory view with stock, reservations and unresolved counts.",
     "owner": "The merchant and warehouse owners approve inventory corrections, capacity commitments and marketplace policy responses.",
     "photo": "/confirmed-services/ebay-inventory-management.jpg",
-    "alt": "A check before sending something out"
+    "alt": "A check before sending something out",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Agree where available inventory comes from",
+          "paragraphs": [
+            "Identify the inventory system that owns quantities and eBay listings included in scope. Map listing IDs, SKUs, variants, and pack sizes to source records. Decide how to account for reserved units, damaged or quarantined stock, and inventory used by other channels. Keep the listing update permission with the authorized store owner.",
+            "Set a cadence for comparing the marketplace quantity with the approved inventory source. Agree which differences can be updated under written rules and which need review. Group low stock, oversold risk, mapping gaps, and stale source feeds separately so the inventory lead can prioritize work."
+          ]
+        },
+        {
+          "heading": "Reconcile quantities before releasing a listing update",
+          "paragraphs": [
+            "Check recent sales, cancellations, and approved returns. Verify the effective quantity and time of the source export before changing a listing. Preserve the previous value, proposed value and reason in the worklist. Sample updated listings and variations after a change to make sure the marketplace reflects the authorized source.",
+            "Record the suspected cause and next owner when counts differ. A shared-stock issue needs a different follow-up from a bundle conversion or missing SKU. If current stock is uncertain, follow the store’s hold and escalation rules rather than entering a number that cannot be traced."
+          ]
+        },
+        {
+          "heading": "Example of a bundle with the wrong unit count",
+          "paragraphs": [
+            "An accessory is stocked in single units but sold on eBay as a multi-pack. A listing export unexpectedly shows the single-unit balance as available packs. The assistant records both quantities and the packaging rule, holds the proposed change, and routes it to the inventory owner. After approval, verify the quantity shown on the listing and attach the review record.",
+            "The handoff can include a SKU-to-listing map, reconciliation log, low-stock alerts, and open differences with their impact and owner. A store manager can review the same source period and check how much stock is committed before changing the channel allocation."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Does the assistant choose how stock is allocated?",
+          "answer": "The inventory owner approves channel quantities, buffers, and replenishment. The assistant applies documented rules and flags gaps or unusual activity."
+        },
+        {
+          "question": "What goes into a low-stock alert?",
+          "answer": "Include the listing and SKU, effective quantity, accepted threshold, record timestamp, and owner. Distinguish a confirmed shortage from a stale or missing inventory feed."
+        }
+      ]
+    }
   },
   "ebay-order-processing": {
     "title": "eBay Order Processing Support",
@@ -263,7 +298,42 @@
     "deliverable": "An account-health watchlist with priority, owner and closure evidence.",
     "owner": "The merchant and warehouse owners approve inventory corrections, capacity commitments and marketplace policy responses.",
     "photo": "/confirmed-services/marketplace-account-health-monitoring.jpg",
-    "alt": "Checking a discrepancy against a second source"
+    "alt": "Checking a discrepancy against a second source",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Decide what the owner needs to see promptly",
+          "paragraphs": [
+            "Identify the marketplaces, seller accounts, and notices the team may review. Define which conditions require an immediate owner handoff and which belong in a regular status report. Include the marketplace’s own message, the affected listing or order, and the date and time of the evidence.",
+            "Keep dashboard indicators separate from actual account notices. A late shipment metric may update after a warehouse correction, while a listing notice may require a response by a stated deadline. Record the exact source and status so the store owner can review the facts and decide what needs action."
+          ]
+        },
+        {
+          "heading": "Capture an issue from notice to owner decision",
+          "paragraphs": [
+            "Log the marketplace, notice ID, reason, affected records, response deadline where shown, and current owner. Collect permitted evidence such as tracking history, approved listing details, order events, or carrier discrepancies. Ask the owner to approve any response, appeal, or consequential listing change under the client’s rules.",
+            "Track waiting, submitted, and resolved statuses against marketplace evidence. Reopen an issue when new facts arrive. Show recurring reasons and source periods in the summary so the owner can identify operational patterns across queues without mixing distinct marketplace definitions."
+          ]
+        },
+        {
+          "heading": "Example of a shipment issue after tracking is uploaded",
+          "paragraphs": [
+            "A marketplace notice shows a late shipment while the store system marks it fulfilled. The assistant compares label creation with the first carrier scan and keeps the two timestamps separate. The store owner receives the order, stated issue, evidence links, deadline, and open question so they can determine whether the problem belongs with the warehouse, carrier, listing settings, or the marketplace.",
+            "A typical handoff includes the current account status, open notices by priority, related evidence, due dates, and the next reviewer. The store owner decides remediation, response wording, and settings changes."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Who prepares a response or appeal?",
+          "answer": "The assistant can organize evidence and prepare an owner-reviewed draft under the documented scope. The authorized seller account owner approves any submission and interpretations of platform policies."
+        },
+        {
+          "question": "Can account health metrics be compared across platforms?",
+          "answer": "Report each platform’s source, time period, and metric definition. Compare like-for-like values only after the store owner agrees the mapping."
+        }
+      ]
+    }
   },
   "returns-logistics-coordination": {
     "title": "Returns Support: RMA Intake, Reverse Shipping Tracking and Receipt Reconciliation",
