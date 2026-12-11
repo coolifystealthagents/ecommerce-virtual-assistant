@@ -11,7 +11,39 @@
     "deliverable": "An Etsy maintenance log with draft listing changes, order messages and owner approvals.",
     "owner": "The merchant approves titles, price, availability and publication. Support prepares consistent records and flags quality or policy questions.",
     "photo": "/confirmed-services/etsy-shop-virtual-assistant.jpg",
-    "alt": "An anonymous workstation between appointments"
+    "alt": "An anonymous workstation between appointments",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Define the shop records and acceptance rules",
+          "paragraphs": [
+            "Agree who controls Etsy listings, drafts, buyer communications and shop policies. Gather seller-approved product references and update dates before changing records.",
+            "Begin with one store or marketplace and compare a few routine cases with one held case. Document which tool controls the product, order, inventory or payment state. Agree a source identifier, when each tool refreshes and how approved changes reach other systems without losing the earlier history.",
+            "Create draft updates against stable product and variant identifiers. Compare each channel's visible fields with the approved product record before the merchant publishes any change."
+          ]
+        },
+        {
+          "heading": "Give the merchant an auditable queue",
+          "paragraphs": [
+            "Return draft changes, buyer-message status and anything requiring merchant approval before publication.",
+            "The merchant should be able to compare a working record with the source transaction or SKU and understand what has been verified. Capture status separately for each affected channel and identify exactly what still needs approval. Use an exception register instead of closing items that are waiting for a carrier, reviewer or external marketplace response."
+          ]
+        },
+        {
+          "heading": "Handle a realistic channel or order exception",
+          "paragraphs": [
+            "A buyer asks about a personalization option shown in an older listing. Verify which listing version the order used before giving the approved response.",
+            "Leave enough context that a teammate can act at the next shift without rechecking the entire history. Note the last reliable event, approved message or reversible preparation completed and the next owner. If a request touches money, published terms or multiple systems, follow the merchant's approved route before applying the change."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the assistant start with one store or a limited queue?",
+          "answer": "Yes. A limited queue makes it easier to confirm which records and actions belong to the assignment, how approvals work and which exceptions should stay with the merchant."
+        }
+      ]
+    }
   },
   "shopify-inventory-management": {
     "title": "Inventory Management and Updates for Shopify",
@@ -25,7 +57,39 @@
     "deliverable": "A Shopify stock reconciliation sheet with variant, location and correction status.",
     "owner": "The merchant and warehouse owners approve inventory corrections, capacity commitments and marketplace policy responses.",
     "photo": "/confirmed-services/shopify-inventory-management.jpg",
-    "alt": "Someone retrieving an item from its normal storage"
+    "alt": "Someone retrieving an item from its normal storage",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Define the shop records and acceptance rules",
+          "paragraphs": [
+            "Confirm SKU and location keys, stock source, set-aside rules and update permissions. Compare available and physical quantities before processing changes.",
+            "Begin with one store or marketplace and compare a few routine cases with one held case. Document which tool controls the product, order, inventory or payment state. Agree a source identifier, when each tool refreshes and how approved changes reach other systems without losing the earlier history.",
+            "Distinguish sellable units, physically counted units and stock committed to open orders. Record which system provides each figure and before making a proposed adjustment, check the reporting cutoff."
+          ]
+        },
+        {
+          "heading": "Give the merchant an auditable queue",
+          "paragraphs": [
+            "Return a location-level inventory snapshot, approved adjustments and open exceptions tied to SKU records.",
+            "The merchant should be able to compare a working record with the source transaction or SKU and understand what has been verified. Capture status separately for each affected channel and identify exactly what still needs approval. Use an exception register instead of closing items that are waiting for a carrier, reviewer or external marketplace response."
+          ]
+        },
+        {
+          "heading": "Handle a realistic channel or order exception",
+          "paragraphs": [
+            "Shopify shows an item available while the warehouse has reserved the last unit. Document the two states and route the discrepancy for review.",
+            "Leave enough context that a teammate can act at the next shift without rechecking the entire history. Note the last reliable event, approved message or reversible preparation completed and the next owner. If a request touches money, published terms or multiple systems, follow the merchant's approved route before applying the change."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the assistant start with one store or a limited queue?",
+          "answer": "Yes. A limited queue makes it easier to confirm which records and actions belong to the assignment, how approvals work and which exceptions should stay with the merchant."
+        }
+      ]
+    }
   },
   "order-tracking-upload-va": {
     "title": "Shipment Confirmation & Tracking Virtual Assistant",
@@ -39,7 +103,39 @@
     "deliverable": "A tracking-upload log with accepted, rejected and delayed shipment rows.",
     "owner": "The store or fulfillment owner approves order changes, merchant commitments and policy exceptions. Support prepares records and coordinates the agreed workflow.",
     "photo": "/confirmed-services/order-tracking-upload-va.jpg",
-    "alt": "A field note or paper worklist being updated"
+    "alt": "A field note or paper worklist being updated",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Define the shop records and acceptance rules",
+          "paragraphs": [
+            "Use the authorized order and shipment records, carrier names, package references and channel upload rules. Identify duplicates and partial shipments.",
+            "Begin with one store or marketplace and compare a few routine cases with one held case. Document which tool controls the product, order, inventory or payment state. Agree a source identifier, when each tool refreshes and how approved changes reach other systems without losing the earlier history.",
+            "Use order, line and shipment identifiers together when records cross systems. Partial fulfillment, unsuccessful payment and shipping holds are separate events that require different follow-up."
+          ]
+        },
+        {
+          "heading": "Give the merchant an auditable queue",
+          "paragraphs": [
+            "Return accepted uploads and rejected references by order line with source and timestamp.",
+            "The merchant should be able to compare a working record with the source transaction or SKU and understand what has been verified. Capture status separately for each affected channel and identify exactly what still needs approval. Use an exception register instead of closing items that are waiting for a carrier, reviewer or external marketplace response."
+          ]
+        },
+        {
+          "heading": "Handle a realistic channel or order exception",
+          "paragraphs": [
+            "A label reference is valid but belongs to the second package in a two-part order. Attach it only to the correct shipment and preserve the other status.",
+            "Leave enough context that a teammate can act at the next shift without rechecking the entire history. Note the last reliable event, approved message or reversible preparation completed and the next owner. If a request touches money, published terms or multiple systems, follow the merchant's approved route before applying the change."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the assistant start with one store or a limited queue?",
+          "answer": "Yes. A limited queue makes it easier to confirm which records and actions belong to the assignment, how approvals work and which exceptions should stay with the merchant."
+        }
+      ]
+    }
   },
   "order-exception-handling-va": {
     "title": "Order Exception Management Virtual Assistant",
@@ -53,7 +149,39 @@
     "deliverable": "An exception register with status, evidence and a named close-out owner.",
     "owner": "The store or fulfillment owner approves order changes, merchant commitments and policy exceptions. Support prepares records and coordinates the agreed workflow.",
     "photo": "/confirmed-services/order-exception-handling-va.jpg",
-    "alt": "An informal walk-through in the working space"
+    "alt": "An informal walk-through in the working space",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Define the shop records and acceptance rules",
+          "paragraphs": [
+            "Set categories for invalid addresses, unavailable items, payment holds and shipment delays. Define what the assistant can check and what the merchant must approve.",
+            "Begin with one store or marketplace and compare a few routine cases with one held case. Document which tool controls the product, order, inventory or payment state. Agree a source identifier, when each tool refreshes and how approved changes reach other systems without losing the earlier history.",
+            "Use order, line and shipment identifiers together when records cross systems. Partial fulfillment, unsuccessful payment and shipping holds are separate events that require different follow-up."
+          ]
+        },
+        {
+          "heading": "Give the merchant an auditable queue",
+          "paragraphs": [
+            "Return a queue of unresolved cases with evidence, last action and ownership.",
+            "The merchant should be able to compare a working record with the source transaction or SKU and understand what has been verified. Capture status separately for each affected channel and identify exactly what still needs approval. Use an exception register instead of closing items that are waiting for a carrier, reviewer or external marketplace response."
+          ]
+        },
+        {
+          "heading": "Handle a realistic channel or order exception",
+          "paragraphs": [
+            "An order shows both an address dispute and a payment hold. Keep the reasons and owners separate so clearing one does not release the order prematurely.",
+            "Leave enough context that a teammate can act at the next shift without rechecking the entire history. Note the last reliable event, approved message or reversible preparation completed and the next owner. If a request touches money, published terms or multiple systems, follow the merchant's approved route before applying the change."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the assistant start with one store or a limited queue?",
+          "answer": "Yes. A limited queue makes it easier to confirm which records and actions belong to the assignment, how approvals work and which exceptions should stay with the merchant."
+        }
+      ]
+    }
   },
   "marketplace-order-metrics-va": {
     "title": "Marketplace Order Metrics Support Virtual Assistant",
@@ -67,7 +195,39 @@
     "deliverable": "A marketplace order-metrics summary with source dates and affected orders.",
     "owner": "The merchant and warehouse owners approve inventory corrections, capacity commitments and marketplace policy responses.",
     "photo": "/confirmed-services/marketplace-order-metrics-va.jpg",
-    "alt": "A practical bottleneck being resolved"
+    "alt": "A practical bottleneck being resolved",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Define the shop records and acceptance rules",
+          "paragraphs": [
+            "Agree on marketplace filters, cutoff, time zone and definitions for placed, shipped and canceled orders. Keep refunds and delayed data refreshes identifiable.",
+            "Begin with one store or marketplace and compare a few routine cases with one held case. Document which tool controls the product, order, inventory or payment state. Agree a source identifier, when each tool refreshes and how approved changes reach other systems without losing the earlier history.",
+            "Distinguish sellable units, physically counted units and stock committed to open orders. Record which system provides each figure and before making a proposed adjustment, check the reporting cutoff."
+          ]
+        },
+        {
+          "heading": "Give the merchant an auditable queue",
+          "paragraphs": [
+            "Give the merchant a reproducible source summary and exceptions for validation before interpreting trends.",
+            "The merchant should be able to compare a working record with the source transaction or SKU and understand what has been verified. Capture status separately for each affected channel and identify exactly what still needs approval. Use an exception register instead of closing items that are waiting for a carrier, reviewer or external marketplace response."
+          ]
+        },
+        {
+          "heading": "Handle a realistic channel or order exception",
+          "paragraphs": [
+            "The shipping export counts one order twice because it has two packages. Report shipment count and order count separately and explain the difference.",
+            "Leave enough context that a teammate can act at the next shift without rechecking the entire history. Note the last reliable event, approved message or reversible preparation completed and the next owner. If a request touches money, published terms or multiple systems, follow the merchant's approved route before applying the change."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the assistant start with one store or a limited queue?",
+          "answer": "Yes. A limited queue makes it easier to confirm which records and actions belong to the assignment, how approvals work and which exceptions should stay with the merchant."
+        }
+      ]
+    }
   },
   "backorder-customer-notification-virtual-assistant": {
     "title": "Backorder Customer Notification Support",
@@ -81,7 +241,39 @@
     "deliverable": "A backorder notice log with SKU, expected date, contact history and status.",
     "owner": "The store or fulfillment owner approves order changes, merchant commitments and policy exceptions. Support prepares records and coordinates the agreed workflow.",
     "photo": "/confirmed-services/backorder-customer-notification-virtual-assistant.jpg",
-    "alt": "Finishing the last open item before leaving"
+    "alt": "Finishing the last open item before leaving",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Define the shop records and acceptance rules",
+          "paragraphs": [
+            "Collect the current backorder list, latest supplier or warehouse status and approved customer notice templates. Confirm who can authorize alternatives or revised dates.",
+            "Begin with one store or marketplace and compare a few routine cases with one held case. Document which tool controls the product, order, inventory or payment state. Agree a source identifier, when each tool refreshes and how approved changes reach other systems without losing the earlier history.",
+            "Use order, line and shipment identifiers together when records cross systems. Partial fulfillment, unsuccessful payment and shipping holds are separate events that require different follow-up."
+          ]
+        },
+        {
+          "heading": "Give the merchant an auditable queue",
+          "paragraphs": [
+            "Return notified orders and waiting cases with message version and remaining action.",
+            "The merchant should be able to compare a working record with the source transaction or SKU and understand what has been verified. Capture status separately for each affected channel and identify exactly what still needs approval. Use an exception register instead of closing items that are waiting for a carrier, reviewer or external marketplace response."
+          ]
+        },
+        {
+          "heading": "Handle a realistic channel or order exception",
+          "paragraphs": [
+            "A supplier provides an approximate ship week that is not confirmed. Use the approved wording for tentative timing and set a follow-up date.",
+            "Leave enough context that a teammate can act at the next shift without rechecking the entire history. Note the last reliable event, approved message or reversible preparation completed and the next owner. If a request touches money, published terms or multiple systems, follow the merchant's approved route before applying the change."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the assistant start with one store or a limited queue?",
+          "answer": "Yes. A limited queue makes it easier to confirm which records and actions belong to the assignment, how approvals work and which exceptions should stay with the merchant."
+        }
+      ]
+    }
   },
   "return-receiving-and-inspection-records": {
     "title": "Returns Receiving & Inspection Record Keeping",
@@ -95,7 +287,39 @@
     "deliverable": "A return receiving and inspection tracker with item condition and exception evidence.",
     "owner": "The store or payment owner decides refund, warranty and recall actions. Staff track records and execute only approved customer messaging.",
     "photo": "/confirmed-services/return-receiving-and-inspection-records.jpg",
-    "alt": "A quiet moment immediately after the task"
+    "alt": "A quiet moment immediately after the task",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Define the shop records and acceptance rules",
+          "paragraphs": [
+            "Use the merchant's RMA identifiers, SKU references, quantity and condition checklist. Link approved inspection evidence to item-level receipts.",
+            "Begin with one store or marketplace and compare a few routine cases with one held case. Document which tool controls the product, order, inventory or payment state. Agree a source identifier, when each tool refreshes and how approved changes reach other systems without losing the earlier history.",
+            "A return authorization, warehouse receipt, inspection and refund are different events. Update the correct state and use the merchant's authorization process for financial release or policy exceptions."
+          ]
+        },
+        {
+          "heading": "Give the merchant an auditable queue",
+          "paragraphs": [
+            "Return a receipt and inspection log with discrepancies, evidence and disposition owner.",
+            "The merchant should be able to compare a working record with the source transaction or SKU and understand what has been verified. Capture status separately for each affected channel and identify exactly what still needs approval. Use an exception register instead of closing items that are waiting for a carrier, reviewer or external marketplace response."
+          ]
+        },
+        {
+          "heading": "Handle a realistic channel or order exception",
+          "paragraphs": [
+            "The box contains the expected item and an accessory that was not listed on the return. Document both and refer the additional item for review.",
+            "Leave enough context that a teammate can act at the next shift without rechecking the entire history. Note the last reliable event, approved message or reversible preparation completed and the next owner. If a request touches money, published terms or multiple systems, follow the merchant's approved route before applying the change."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the assistant start with one store or a limited queue?",
+          "answer": "Yes. A limited queue makes it easier to confirm which records and actions belong to the assignment, how approvals work and which exceptions should stay with the merchant."
+        }
+      ]
+    }
   },
   "return-rate-reporting-by-sku": {
     "title": "Return Rate & Reason Reporting by SKU",
@@ -109,7 +333,39 @@
     "deliverable": "A SKU-level returns report with reason codes, counts and population notes.",
     "owner": "The merchant and warehouse owners approve inventory corrections, capacity commitments and marketplace policy responses.",
     "photo": "/confirmed-services/return-rate-reporting-by-sku.jpg",
-    "alt": "Preparing the next day’s materials"
+    "alt": "Preparing the next day’s materials",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Define the shop records and acceptance rules",
+          "paragraphs": [
+            "Agree which sales, returns and time window to compare, including cancellations, replacements and returns recorded after period close.",
+            "Begin with one store or marketplace and compare a few routine cases with one held case. Document which tool controls the product, order, inventory or payment state. Agree a source identifier, when each tool refreshes and how approved changes reach other systems without losing the earlier history.",
+            "Distinguish sellable units, physically counted units and stock committed to open orders. Record which system provides each figure and before making a proposed adjustment, check the reporting cutoff."
+          ]
+        },
+        {
+          "heading": "Give the merchant an auditable queue",
+          "paragraphs": [
+            "Return a per-SKU report with the measurement basis, source totals and unexplained differences.",
+            "The merchant should be able to compare a working record with the source transaction or SKU and understand what has been verified. Capture status separately for each affected channel and identify exactly what still needs approval. Use an exception register instead of closing items that are waiting for a carrier, reviewer or external marketplace response."
+          ]
+        },
+        {
+          "heading": "Handle a realistic channel or order exception",
+          "paragraphs": [
+            "A SKU has two names across channels after a catalog rename. Consolidate only when identifiers match and keep the mapping for review.",
+            "Leave enough context that a teammate can act at the next shift without rechecking the entire history. Note the last reliable event, approved message or reversible preparation completed and the next owner. If a request touches money, published terms or multiple systems, follow the merchant's approved route before applying the change."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the assistant start with one store or a limited queue?",
+          "answer": "Yes. A limited queue makes it easier to confirm which records and actions belong to the assignment, how approvals work and which exceptions should stay with the merchant."
+        }
+      ]
+    }
   },
   "refund-and-exchange-processing": {
     "title": "Refund, Exchange & Store Credit Processing VA",
@@ -123,7 +379,39 @@
     "deliverable": "A refund and exchange register with authorization, status and reviewer decision.",
     "owner": "The store or payment owner decides refund, warranty and recall actions. Staff track records and execute only approved customer messaging.",
     "photo": "/confirmed-services/refund-and-exchange-processing.jpg",
-    "alt": "One person reviewing a routine correction"
+    "alt": "One person reviewing a routine correction",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Define the shop records and acceptance rules",
+          "paragraphs": [
+            "Gather original order details, payment references, approved policy and return condition. Track credit, replacement and shipment status separately.",
+            "Begin with one store or marketplace and compare a few routine cases with one held case. Document which tool controls the product, order, inventory or payment state. Agree a source identifier, when each tool refreshes and how approved changes reach other systems without losing the earlier history.",
+            "A return authorization, warehouse receipt, inspection and refund are different events. Update the correct state and use the merchant's authorization process for financial release or policy exceptions."
+          ]
+        },
+        {
+          "heading": "Give the merchant an auditable queue",
+          "paragraphs": [
+            "Return a reconciled case record with authorization status and financial and replacement references.",
+            "The merchant should be able to compare a working record with the source transaction or SKU and understand what has been verified. Capture status separately for each affected channel and identify exactly what still needs approval. Use an exception register instead of closing items that are waiting for a carrier, reviewer or external marketplace response."
+          ]
+        },
+        {
+          "heading": "Handle a realistic channel or order exception",
+          "paragraphs": [
+            "A returned item was originally paid with more than one tender. Note the original breakdown and route eligibility to the approved refund owner.",
+            "Leave enough context that a teammate can act at the next shift without rechecking the entire history. Note the last reliable event, approved message or reversible preparation completed and the next owner. If a request touches money, published terms or multiple systems, follow the merchant's approved route before applying the change."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the assistant start with one store or a limited queue?",
+          "answer": "Yes. A limited queue makes it easier to confirm which records and actions belong to the assignment, how approvals work and which exceptions should stay with the merchant."
+        }
+      ]
+    }
   },
   "rma-return-processing": {
     "title": "RMA & Returns Intake and Processing Virtual Assistant",
@@ -137,7 +425,39 @@
     "deliverable": "An RMA log with policy checks, label status and handoff evidence.",
     "owner": "The store or payment owner decides refund, warranty and recall actions. Staff track records and execute only approved customer messaging.",
     "photo": "/confirmed-services/rma-return-processing.jpg",
-    "alt": "Sorting completed and outstanding work"
+    "alt": "Sorting completed and outstanding work",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Define the shop records and acceptance rules",
+          "paragraphs": [
+            "Use order and line-item references, approved return reasons and the merchant's authorization workflow. Define the path for returns received without an RMA.",
+            "Begin with one store or marketplace and compare a few routine cases with one held case. Document which tool controls the product, order, inventory or payment state. Agree a source identifier, when each tool refreshes and how approved changes reach other systems without losing the earlier history.",
+            "A return authorization, warehouse receipt, inspection and refund are different events. Update the correct state and use the merchant's authorization process for financial release or policy exceptions."
+          ]
+        },
+        {
+          "heading": "Give the merchant an auditable queue",
+          "paragraphs": [
+            "Return the RMA history and outstanding receipt, inspection or approval decisions.",
+            "The merchant should be able to compare a working record with the source transaction or SKU and understand what has been verified. Capture status separately for each affected channel and identify exactly what still needs approval. Use an exception register instead of closing items that are waiting for a carrier, reviewer or external marketplace response."
+          ]
+        },
+        {
+          "heading": "Handle a realistic channel or order exception",
+          "paragraphs": [
+            "A warehouse receives a package with a valid order number but no authorization. Log receipt and route the case before assigning a refund or inventory status.",
+            "Leave enough context that a teammate can act at the next shift without rechecking the entire history. Note the last reliable event, approved message or reversible preparation completed and the next owner. If a request touches money, published terms or multiple systems, follow the merchant's approved route before applying the change."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the assistant start with one store or a limited queue?",
+          "answer": "Yes. A limited queue makes it easier to confirm which records and actions belong to the assignment, how approvals work and which exceptions should stay with the merchant."
+        }
+      ]
+    }
   },
   "warranty-claim-files": {
     "title": "Warranty Claim File Preparation Virtual Assistant",
@@ -151,7 +471,39 @@
     "deliverable": "A source-linked warranty case packet with status and outstanding proof.",
     "owner": "The store or payment owner decides refund, warranty and recall actions. Staff track records and execute only approved customer messaging.",
     "photo": "/confirmed-services/warranty-claim-files.jpg",
-    "alt": "Preparing an item for handoff"
+    "alt": "Preparing an item for handoff",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Define the shop records and acceptance rules",
+          "paragraphs": [
+            "Capture purchase proof, product or serial identifiers, authorized policy documents and recorded issue history. Separate evidence collection from warranty determination.",
+            "Begin with one store or marketplace and compare a few routine cases with one held case. Document which tool controls the product, order, inventory or payment state. Agree a source identifier, when each tool refreshes and how approved changes reach other systems without losing the earlier history.",
+            "A return authorization, warehouse receipt, inspection and refund are different events. Update the correct state and use the merchant's authorization process for financial release or policy exceptions."
+          ]
+        },
+        {
+          "heading": "Give the merchant an auditable queue",
+          "paragraphs": [
+            "Give the reviewer an indexed file with missing evidence, relevant dates and previous decisions.",
+            "The merchant should be able to compare a working record with the source transaction or SKU and understand what has been verified. Capture status separately for each affected channel and identify exactly what still needs approval. Use an exception register instead of closing items that are waiting for a carrier, reviewer or external marketplace response."
+          ]
+        },
+        {
+          "heading": "Handle a realistic channel or order exception",
+          "paragraphs": [
+            "A serial number on a photo differs from the one on the original order. Preserve the evidence and ask the warranty owner to verify the claim record.",
+            "Leave enough context that a teammate can act at the next shift without rechecking the entire history. Note the last reliable event, approved message or reversible preparation completed and the next owner. If a request touches money, published terms or multiple systems, follow the merchant's approved route before applying the change."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the assistant start with one store or a limited queue?",
+          "answer": "Yes. A limited queue makes it easier to confirm which records and actions belong to the assignment, how approvals work and which exceptions should stay with the merchant."
+        }
+      ]
+    }
   },
   "ebay-listing-creation": {
     "title": "eBay Product Listing Services",
@@ -165,7 +517,39 @@
     "deliverable": "An eBay listing draft with item-specific checks and publication approval.",
     "owner": "The merchant approves titles, price, availability and publication. Support prepares consistent records and flags quality or policy questions.",
     "photo": "/confirmed-services/ebay-listing-creation.jpg",
-    "alt": "Receiving the first work item of a shift"
+    "alt": "Receiving the first work item of a shift",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Define the shop records and acceptance rules",
+          "paragraphs": [
+            "Use approved eBay categories, item specifics, condition descriptions, media and fulfillment settings. Verify variants against the merchant's product data.",
+            "Begin with one store or marketplace and compare a few routine cases with one held case. Document which tool controls the product, order, inventory or payment state. Agree a source identifier, when each tool refreshes and how approved changes reach other systems without losing the earlier history.",
+            "Create draft updates against stable product and variant identifiers. Compare each channel's visible fields with the approved product record before the merchant publishes any change."
+          ]
+        },
+        {
+          "heading": "Give the merchant an auditable queue",
+          "paragraphs": [
+            "Return a draft listing and review checklist with product references and any unresolved category or condition questions.",
+            "The merchant should be able to compare a working record with the source transaction or SKU and understand what has been verified. Capture status separately for each affected channel and identify exactly what still needs approval. Use an exception register instead of closing items that are waiting for a carrier, reviewer or external marketplace response."
+          ]
+        },
+        {
+          "heading": "Handle a realistic channel or order exception",
+          "paragraphs": [
+            "A draft uses a catalog description for a different model revision. Correct the source mapping before asking the merchant to approve publication.",
+            "Leave enough context that a teammate can act at the next shift without rechecking the entire history. Note the last reliable event, approved message or reversible preparation completed and the next owner. If a request touches money, published terms or multiple systems, follow the merchant's approved route before applying the change."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the assistant start with one store or a limited queue?",
+          "answer": "Yes. A limited queue makes it easier to confirm which records and actions belong to the assignment, how approvals work and which exceptions should stay with the merchant."
+        }
+      ]
+    }
   },
   "ebay-inventory-management": {
     "title": "eBay Inventory Management Support",
@@ -228,7 +612,39 @@
     "deliverable": "An eBay order tracker with dispatch status, holds and last verified source.",
     "owner": "The store or fulfillment owner approves order changes, merchant commitments and policy exceptions. Support prepares records and coordinates the agreed workflow.",
     "photo": "/confirmed-services/ebay-order-processing.jpg",
-    "alt": "Following up on one missing piece"
+    "alt": "Following up on one missing piece",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Define the shop records and acceptance rules",
+          "paragraphs": [
+            "Track order IDs, payment states, ship-by dates and shipping service from approved seller and warehouse records. Define hold rules before fulfillment.",
+            "Begin with one store or marketplace and compare a few routine cases with one held case. Document which tool controls the product, order, inventory or payment state. Agree a source identifier, when each tool refreshes and how approved changes reach other systems without losing the earlier history.",
+            "Use order, line and shipment identifiers together when records cross systems. Partial fulfillment, unsuccessful payment and shipping holds are separate events that require different follow-up."
+          ]
+        },
+        {
+          "heading": "Give the merchant an auditable queue",
+          "paragraphs": [
+            "Return reviewed order status, held items and fulfillment references for the seller.",
+            "The merchant should be able to compare a working record with the source transaction or SKU and understand what has been verified. Capture status separately for each affected channel and identify exactly what still needs approval. Use an exception register instead of closing items that are waiting for a carrier, reviewer or external marketplace response."
+          ]
+        },
+        {
+          "heading": "Handle a realistic channel or order exception",
+          "paragraphs": [
+            "A buyer requests a change after the order enters packing. Record the request and check whether the warehouse can still make the approved change.",
+            "Leave enough context that a teammate can act at the next shift without rechecking the entire history. Note the last reliable event, approved message or reversible preparation completed and the next owner. If a request touches money, published terms or multiple systems, follow the merchant's approved route before applying the change."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the assistant start with one store or a limited queue?",
+          "answer": "Yes. A limited queue makes it easier to confirm which records and actions belong to the assignment, how approvals work and which exceptions should stay with the merchant."
+        }
+      ]
+    }
   },
   "ebay-order-tracking": {
     "title": "Adding Tracking to eBay Orders",
@@ -242,7 +658,39 @@
     "deliverable": "A tracking status sheet with posted references and delivery exceptions.",
     "owner": "The store or fulfillment owner approves order changes, merchant commitments and policy exceptions. Support prepares records and coordinates the agreed workflow.",
     "photo": "/confirmed-services/ebay-order-tracking.jpg",
-    "alt": "Looking up a reference before making a decision"
+    "alt": "Looking up a reference before making a decision",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Define the shop records and acceptance rules",
+          "paragraphs": [
+            "Match eBay order numbers to carrier tracking, shipment date and expected service. Verify with the seller which references belong to multi-package orders.",
+            "Begin with one store or marketplace and compare a few routine cases with one held case. Document which tool controls the product, order, inventory or payment state. Agree a source identifier, when each tool refreshes and how approved changes reach other systems without losing the earlier history.",
+            "Use order, line and shipment identifiers together when records cross systems. Partial fulfillment, unsuccessful payment and shipping holds are separate events that require different follow-up."
+          ]
+        },
+        {
+          "heading": "Give the merchant an auditable queue",
+          "paragraphs": [
+            "Return the uploaded tracking and any orders rejected by the marketplace or awaiting verification.",
+            "The merchant should be able to compare a working record with the source transaction or SKU and understand what has been verified. Capture status separately for each affected channel and identify exactly what still needs approval. Use an exception register instead of closing items that are waiting for a carrier, reviewer or external marketplace response."
+          ]
+        },
+        {
+          "heading": "Handle a realistic channel or order exception",
+          "paragraphs": [
+            "A carrier changes a tracking number during a handoff. Confirm the replacement reference and preserve the earlier shipment history.",
+            "Leave enough context that a teammate can act at the next shift without rechecking the entire history. Note the last reliable event, approved message or reversible preparation completed and the next owner. If a request touches money, published terms or multiple systems, follow the merchant's approved route before applying the change."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the assistant start with one store or a limited queue?",
+          "answer": "Yes. A limited queue makes it easier to confirm which records and actions belong to the assignment, how approvals work and which exceptions should stay with the merchant."
+        }
+      ]
+    }
   },
   "bigcommerce-product-listing": {
     "title": "BigCommerce Product Listing Services",
@@ -256,7 +704,39 @@
     "deliverable": "A BigCommerce import worksheet with validation results and owner sign-off.",
     "owner": "The merchant approves titles, price, availability and publication. Support prepares consistent records and flags quality or policy questions.",
     "photo": "/confirmed-services/bigcommerce-product-listing.jpg",
-    "alt": "A brief question between two colleagues"
+    "alt": "A brief question between two colleagues",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Define the shop records and acceptance rules",
+          "paragraphs": [
+            "Collect product identifiers, categories, approved descriptions, prices, variant settings and media. Map the incoming fields to the merchant's BigCommerce setup.",
+            "Begin with one store or marketplace and compare a few routine cases with one held case. Document which tool controls the product, order, inventory or payment state. Agree a source identifier, when each tool refreshes and how approved changes reach other systems without losing the earlier history.",
+            "Create draft updates against stable product and variant identifiers. Compare each channel's visible fields with the approved product record before the merchant publishes any change."
+          ]
+        },
+        {
+          "heading": "Give the merchant an auditable queue",
+          "paragraphs": [
+            "Provide review-ready listings, changed fields and product-data exceptions before publication.",
+            "The merchant should be able to compare a working record with the source transaction or SKU and understand what has been verified. Capture status separately for each affected channel and identify exactly what still needs approval. Use an exception register instead of closing items that are waiting for a carrier, reviewer or external marketplace response."
+          ]
+        },
+        {
+          "heading": "Handle a realistic channel or order exception",
+          "paragraphs": [
+            "A product has separate size shipping weights, but the draft uses one default. Hold the variants until the weights are verified.",
+            "Leave enough context that a teammate can act at the next shift without rechecking the entire history. Note the last reliable event, approved message or reversible preparation completed and the next owner. If a request touches money, published terms or multiple systems, follow the merchant's approved route before applying the change."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the assistant start with one store or a limited queue?",
+          "answer": "Yes. A limited queue makes it easier to confirm which records and actions belong to the assignment, how approvals work and which exceptions should stay with the merchant."
+        }
+      ]
+    }
   },
   "product-data-entry-services": {
     "title": "Ecommerce Product Data Entry Services",
@@ -270,7 +750,39 @@
     "deliverable": "A product data worksheet with validated fields and missing-source notes.",
     "owner": "The merchant approves titles, price, availability and publication. Support prepares consistent records and flags quality or policy questions.",
     "photo": "/confirmed-services/product-data-entry-services.jpg",
-    "alt": "The person responsible taking a call"
+    "alt": "The person responsible taking a call",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Define the shop records and acceptance rules",
+          "paragraphs": [
+            "Confirm required fields, accepted file format, SKU identifiers and the authoritative source for each field. Decide how blanks and conflicting values should be handled.",
+            "Begin with one store or marketplace and compare a few routine cases with one held case. Document which tool controls the product, order, inventory or payment state. Agree a source identifier, when each tool refreshes and how approved changes reach other systems without losing the earlier history.",
+            "Create draft updates against stable product and variant identifiers. Compare each channel's visible fields with the approved product record before the merchant publishes any change."
+          ]
+        },
+        {
+          "heading": "Give the merchant an auditable queue",
+          "paragraphs": [
+            "Return the entered rows, rejected fields and source mapping so the merchant can confirm data quality.",
+            "The merchant should be able to compare a working record with the source transaction or SKU and understand what has been verified. Capture status separately for each affected channel and identify exactly what still needs approval. Use an exception register instead of closing items that are waiting for a carrier, reviewer or external marketplace response."
+          ]
+        },
+        {
+          "heading": "Handle a realistic channel or order exception",
+          "paragraphs": [
+            "A dimension is recorded in an unlabeled unit. Leave the field pending verification rather than converting or entering an assumed value.",
+            "Leave enough context that a teammate can act at the next shift without rechecking the entire history. Note the last reliable event, approved message or reversible preparation completed and the next owner. If a request touches money, published terms or multiple systems, follow the merchant's approved route before applying the change."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the assistant start with one store or a limited queue?",
+          "answer": "Yes. A limited queue makes it easier to confirm which records and actions belong to the assignment, how approvals work and which exceptions should stay with the merchant."
+        }
+      ]
+    }
   },
   "order-queue-management-virtual-assistant": {
     "title": "Order Queue Management Virtual Assistant for Ecommerce Stores",
@@ -284,7 +796,39 @@
     "deliverable": "An order-queue snapshot with aging, assigned owner and action status.",
     "owner": "The store or fulfillment owner approves order changes, merchant commitments and policy exceptions. Support prepares records and coordinates the agreed workflow.",
     "photo": "/confirmed-services/order-queue-management-virtual-assistant.jpg",
-    "alt": "A detail of the actual tools in use"
+    "alt": "A detail of the actual tools in use",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Define the shop records and acceptance rules",
+          "paragraphs": [
+            "Use approved store, marketplace and warehouse queues with a shared status crosswalk. Keep holds, ready orders and already-dispatched work distinguishable.",
+            "Begin with one store or marketplace and compare a few routine cases with one held case. Document which tool controls the product, order, inventory or payment state. Agree a source identifier, when each tool refreshes and how approved changes reach other systems without losing the earlier history.",
+            "Use order, line and shipment identifiers together when records cross systems. Partial fulfillment, unsuccessful payment and shipping holds are separate events that require different follow-up."
+          ]
+        },
+        {
+          "heading": "Give the merchant an auditable queue",
+          "paragraphs": [
+            "Return a queue snapshot tied to source IDs, with aged exceptions and next owners.",
+            "The merchant should be able to compare a working record with the source transaction or SKU and understand what has been verified. Capture status separately for each affected channel and identify exactly what still needs approval. Use an exception register instead of closing items that are waiting for a carrier, reviewer or external marketplace response."
+          ]
+        },
+        {
+          "heading": "Handle a realistic channel or order exception",
+          "paragraphs": [
+            "A canceled order is still marked ready in a downstream queue. Record both states and route the case to the warehouse owner before release.",
+            "Leave enough context that a teammate can act at the next shift without rechecking the entire history. Note the last reliable event, approved message or reversible preparation completed and the next owner. If a request touches money, published terms or multiple systems, follow the merchant's approved route before applying the change."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the assistant start with one store or a limited queue?",
+          "answer": "Yes. A limited queue makes it easier to confirm which records and actions belong to the assignment, how approvals work and which exceptions should stay with the merchant."
+        }
+      ]
+    }
   },
   "marketplace-account-health-monitoring": {
     "title": "Marketplace Account Health and Compliance Monitoring",
@@ -347,7 +891,39 @@
     "deliverable": "A returns logistics register connecting RMA, carrier scans and warehouse confirmation.",
     "owner": "The store or payment owner decides refund, warranty and recall actions. Staff track records and execute only approved customer messaging.",
     "photo": "/confirmed-services/returns-logistics-coordination.jpg",
-    "alt": "A colleague explaining one small detail"
+    "alt": "A colleague explaining one small detail",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Define the shop records and acceptance rules",
+          "paragraphs": [
+            "Identify carrier, parcel tracking, return destination and warehouse expected-receipt fields. Keep pick-up, delivery and warehouse receipt as separate events.",
+            "Begin with one store or marketplace and compare a few routine cases with one held case. Document which tool controls the product, order, inventory or payment state. Agree a source identifier, when each tool refreshes and how approved changes reach other systems without losing the earlier history.",
+            "A return authorization, warehouse receipt, inspection and refund are different events. Update the correct state and use the merchant's authorization process for financial release or policy exceptions."
+          ]
+        },
+        {
+          "heading": "Give the merchant an auditable queue",
+          "paragraphs": [
+            "Return a return movement log with verified receipt, open discrepancies and next owner.",
+            "The merchant should be able to compare a working record with the source transaction or SKU and understand what has been verified. Capture status separately for each affected channel and identify exactly what still needs approval. Use an exception register instead of closing items that are waiting for a carrier, reviewer or external marketplace response."
+          ]
+        },
+        {
+          "heading": "Handle a realistic channel or order exception",
+          "paragraphs": [
+            "A parcel is delivered to the return location but does not appear in warehouse intake. Attach the carrier evidence and request a receiving check.",
+            "Leave enough context that a teammate can act at the next shift without rechecking the entire history. Note the last reliable event, approved message or reversible preparation completed and the next owner. If a request touches money, published terms or multiple systems, follow the merchant's approved route before applying the change."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the assistant start with one store or a limited queue?",
+          "answer": "Yes. A limited queue makes it easier to confirm which records and actions belong to the assignment, how approvals work and which exceptions should stay with the merchant."
+        }
+      ]
+    }
   },
   "chargeback-evidence-preparation": {
     "title": "Chargeback Evidence Preparation Support",
@@ -361,7 +937,39 @@
     "deliverable": "A chargeback evidence packet with order, tracking, messages and deadline notes.",
     "owner": "The store or payment owner decides refund, warranty and recall actions. Staff track records and execute only approved customer messaging.",
     "photo": "/images/services/photos/customer-support.jpg",
-    "alt": "Retail operations specialist working with ecommerce records"
+    "alt": "Retail operations specialist working with ecommerce records",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Define the shop records and acceptance rules",
+          "paragraphs": [
+            "Use processor case reference, reason, deadline and the merchant's authorized evidence sources. Gather the smallest record set relevant to the dispute.",
+            "Begin with one store or marketplace and compare a few routine cases with one held case. Document which tool controls the product, order, inventory or payment state. Agree a source identifier, when each tool refreshes and how approved changes reach other systems without losing the earlier history.",
+            "A return authorization, warehouse receipt, inspection and refund are different events. Update the correct state and use the merchant's authorization process for financial release or policy exceptions."
+          ]
+        },
+        {
+          "heading": "Give the merchant an auditable queue",
+          "paragraphs": [
+            "Deliver an evidence index and review deadlines. The merchant's designated owner approves submission.",
+            "The merchant should be able to compare a working record with the source transaction or SKU and understand what has been verified. Capture status separately for each affected channel and identify exactly what still needs approval. Use an exception register instead of closing items that are waiting for a carrier, reviewer or external marketplace response."
+          ]
+        },
+        {
+          "heading": "Handle a realistic channel or order exception",
+          "paragraphs": [
+            "A buyer disputes authorization, but the first file only contains a shipping scan. Identify the missing context for the authorized dispute owner.",
+            "Leave enough context that a teammate can act at the next shift without rechecking the entire history. Note the last reliable event, approved message or reversible preparation completed and the next owner. If a request touches money, published terms or multiple systems, follow the merchant's approved route before applying the change."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the assistant start with one store or a limited queue?",
+          "answer": "Yes. A limited queue makes it easier to confirm which records and actions belong to the assignment, how approvals work and which exceptions should stay with the merchant."
+        }
+      ]
+    }
   },
   "cross-channel-order-synchronization-virtual-assistant": {
     "title": "Cross-Channel Order Synchronization Virtual Assistant Support",
@@ -375,7 +983,39 @@
     "deliverable": "A cross-channel order reconciliation record showing missing and duplicate candidates.",
     "owner": "The store or fulfillment owner approves order changes, merchant commitments and policy exceptions. Support prepares records and coordinates the agreed workflow.",
     "photo": "/specialist-studio/catalog/order-management.webp",
-    "alt": "Retail operations specialist working with ecommerce records"
+    "alt": "Retail operations specialist working with ecommerce records",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Define the shop records and acceptance rules",
+          "paragraphs": [
+            "Map store order, marketplace order and warehouse references, then agree rules for cancellations, refunds and split shipments.",
+            "Begin with one store or marketplace and compare a few routine cases with one held case. Document which tool controls the product, order, inventory or payment state. Agree a source identifier, when each tool refreshes and how approved changes reach other systems without losing the earlier history.",
+            "Use order, line and shipment identifiers together when records cross systems. Partial fulfillment, unsuccessful payment and shipping holds are separate events that require different follow-up."
+          ]
+        },
+        {
+          "heading": "Give the merchant an auditable queue",
+          "paragraphs": [
+            "Return matched and unmatched references, timing evidence and routed corrections.",
+            "The merchant should be able to compare a working record with the source transaction or SKU and understand what has been verified. Capture status separately for each affected channel and identify exactly what still needs approval. Use an exception register instead of closing items that are waiting for a carrier, reviewer or external marketplace response."
+          ]
+        },
+        {
+          "heading": "Handle a realistic channel or order exception",
+          "paragraphs": [
+            "A canceled marketplace order remains open after the store updates. Flag the synchronization gap and ask the owner which system should receive the correction.",
+            "Leave enough context that a teammate can act at the next shift without rechecking the entire history. Note the last reliable event, approved message or reversible preparation completed and the next owner. If a request touches money, published terms or multiple systems, follow the merchant's approved route before applying the change."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the assistant start with one store or a limited queue?",
+          "answer": "Yes. A limited queue makes it easier to confirm which records and actions belong to the assignment, how approvals work and which exceptions should stay with the merchant."
+        }
+      ]
+    }
   },
   "outsourced-inventory-count-reconciliation-services-for-online-retailers": {
     "title": "Inventory and Order Reconciliation Support for Online Retailers",
@@ -389,7 +1029,39 @@
     "deliverable": "An inventory count reconciliation with variance explanations and open approvals.",
     "owner": "The merchant and warehouse owners approve inventory corrections, capacity commitments and marketplace policy responses.",
     "photo": "/images/services/photos/inventory-admin.jpg",
-    "alt": "Retail operations specialist working with ecommerce records"
+    "alt": "Retail operations specialist working with ecommerce records",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Define the shop records and acceptance rules",
+          "paragraphs": [
+            "Set the count time, location and SKU identifiers. Record in-transit and occupied locations before comparing physical and system quantities.",
+            "Begin with one store or marketplace and compare a few routine cases with one held case. Document which tool controls the product, order, inventory or payment state. Agree a source identifier, when each tool refreshes and how approved changes reach other systems without losing the earlier history.",
+            "Distinguish sellable units, physically counted units and stock committed to open orders. Record which system provides each figure and before making a proposed adjustment, check the reporting cutoff."
+          ]
+        },
+        {
+          "heading": "Give the merchant an auditable queue",
+          "paragraphs": [
+            "Return count differences, explanations, supporting evidence and authorization status for adjustments.",
+            "The merchant should be able to compare a working record with the source transaction or SKU and understand what has been verified. Capture status separately for each affected channel and identify exactly what still needs approval. Use an exception register instead of closing items that are waiting for a carrier, reviewer or external marketplace response."
+          ]
+        },
+        {
+          "heading": "Handle a realistic channel or order exception",
+          "paragraphs": [
+            "A pallet moves between bins during the count. Preserve both location records and confirm the approved cutoff before proposing an adjustment.",
+            "Leave enough context that a teammate can act at the next shift without rechecking the entire history. Note the last reliable event, approved message or reversible preparation completed and the next owner. If a request touches money, published terms or multiple systems, follow the merchant's approved route before applying the change."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the assistant start with one store or a limited queue?",
+          "answer": "Yes. A limited queue makes it easier to confirm which records and actions belong to the assignment, how approvals work and which exceptions should stay with the merchant."
+        }
+      ]
+    }
   },
   "catalog-management-services": {
     "title": "Ecommerce Catalog Management Services",
@@ -403,7 +1075,39 @@
     "deliverable": "A cleaned catalog file with approved attributes, exceptions and import results.",
     "owner": "The merchant approves titles, price, availability and publication. Support prepares consistent records and flags quality or policy questions.",
     "photo": "/images/services/photos/product-listing.jpg",
-    "alt": "Retail operations specialist working with ecommerce records"
+    "alt": "Retail operations specialist working with ecommerce records",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Define the shop records and acceptance rules",
+          "paragraphs": [
+            "Agree a product identifier hierarchy, approved title and description sources, publication rules and channel differences. Review relationships between variants and product groups.",
+            "Begin with one store or marketplace and compare a few routine cases with one held case. Document which tool controls the product, order, inventory or payment state. Agree a source identifier, when each tool refreshes and how approved changes reach other systems without losing the earlier history.",
+            "Create draft updates against stable product and variant identifiers. Compare each channel's visible fields with the approved product record before the merchant publishes any change."
+          ]
+        },
+        {
+          "heading": "Give the merchant an auditable queue",
+          "paragraphs": [
+            "Return catalog updates and open issues with field-level source references for review.",
+            "The merchant should be able to compare a working record with the source transaction or SKU and understand what has been verified. Capture status separately for each affected channel and identify exactly what still needs approval. Use an exception register instead of closing items that are waiting for a carrier, reviewer or external marketplace response."
+          ]
+        },
+        {
+          "heading": "Handle a realistic channel or order exception",
+          "paragraphs": [
+            "A draft update changes the parent title but leaves variant names inconsistent. Flag affected items and ask merchandising to confirm the approved naming.",
+            "Leave enough context that a teammate can act at the next shift without rechecking the entire history. Note the last reliable event, approved message or reversible preparation completed and the next owner. If a request touches money, published terms or multiple systems, follow the merchant's approved route before applying the change."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the assistant start with one store or a limited queue?",
+          "answer": "Yes. A limited queue makes it easier to confirm which records and actions belong to the assignment, how approvals work and which exceptions should stay with the merchant."
+        }
+      ]
+    }
   },
   "3pl-warehouse-coordination-va": {
     "title": "3PL & Warehouse Coordination Virtual Assistant",
@@ -417,7 +1121,39 @@
     "deliverable": "A 3PL exception register with parcel evidence, escalation owner and resolution status.",
     "owner": "The merchant and warehouse owners approve inventory corrections, capacity commitments and marketplace policy responses.",
     "photo": "/specialist-studio/catalog/inventory-admin.webp",
-    "alt": "Retail operations specialist working with ecommerce records"
+    "alt": "Retail operations specialist working with ecommerce records",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Define the shop records and acceptance rules",
+          "paragraphs": [
+            "Use the approved warehouse contacts, inbound shipment or order IDs and expected milestones. Establish which delays or discrepancies merit escalation.",
+            "Begin with one store or marketplace and compare a few routine cases with one held case. Document which tool controls the product, order, inventory or payment state. Agree a source identifier, when each tool refreshes and how approved changes reach other systems without losing the earlier history.",
+            "Distinguish sellable units, physically counted units and stock committed to open orders. Record which system provides each figure and before making a proposed adjustment, check the reporting cutoff."
+          ]
+        },
+        {
+          "heading": "Give the merchant an auditable queue",
+          "paragraphs": [
+            "Return a tracked inbound and outbound status view with acknowledgments and assigned exceptions.",
+            "The merchant should be able to compare a working record with the source transaction or SKU and understand what has been verified. Capture status separately for each affected channel and identify exactly what still needs approval. Use an exception register instead of closing items that are waiting for a carrier, reviewer or external marketplace response."
+          ]
+        },
+        {
+          "heading": "Handle a realistic channel or order exception",
+          "paragraphs": [
+            "The 3PL reports correct shipment count but one line is short. Record the line details and route the difference to the appropriate warehouse owner.",
+            "Leave enough context that a teammate can act at the next shift without rechecking the entire history. Note the last reliable event, approved message or reversible preparation completed and the next owner. If a request touches money, published terms or multiple systems, follow the merchant's approved route before applying the change."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the assistant start with one store or a limited queue?",
+          "answer": "Yes. A limited queue makes it easier to confirm which records and actions belong to the assignment, how approvals work and which exceptions should stay with the merchant."
+        }
+      ]
+    }
   },
   "product-warranty-tracking-virtual-assistant": {
     "title": "Warranty and Returns Virtual Assistant",
@@ -431,7 +1167,39 @@
     "deliverable": "A warranty status tracker with approved outcome, fulfillment and follow-up.",
     "owner": "The store or payment owner decides refund, warranty and recall actions. Staff track records and execute only approved customer messaging.",
     "photo": "/specialist-studio/catalog/returns-support.webp",
-    "alt": "Retail operations specialist working with ecommerce records"
+    "alt": "Retail operations specialist working with ecommerce records",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Define the shop records and acceptance rules",
+          "paragraphs": [
+            "Capture product and order identifiers, approved warranty dates, claim state and merchant review ownership. Keep communications linked to the claim record.",
+            "Begin with one store or marketplace and compare a few routine cases with one held case. Document which tool controls the product, order, inventory or payment state. Agree a source identifier, when each tool refreshes and how approved changes reach other systems without losing the earlier history.",
+            "A return authorization, warehouse receipt, inspection and refund are different events. Update the correct state and use the merchant's authorization process for financial release or policy exceptions."
+          ]
+        },
+        {
+          "heading": "Give the merchant an auditable queue",
+          "paragraphs": [
+            "Return the warranty register, upcoming review dates and missing confirmations.",
+            "The merchant should be able to compare a working record with the source transaction or SKU and understand what has been verified. Capture status separately for each affected channel and identify exactly what still needs approval. Use an exception register instead of closing items that are waiting for a carrier, reviewer or external marketplace response."
+          ]
+        },
+        {
+          "heading": "Handle a realistic channel or order exception",
+          "paragraphs": [
+            "The purchase date in one system conflicts with an uploaded receipt. Attach both sources and ask the assigned owner to determine the valid date.",
+            "Leave enough context that a teammate can act at the next shift without rechecking the entire history. Note the last reliable event, approved message or reversible preparation completed and the next owner. If a request touches money, published terms or multiple systems, follow the merchant's approved route before applying the change."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the assistant start with one store or a limited queue?",
+          "answer": "Yes. A limited queue makes it easier to confirm which records and actions belong to the assignment, how approvals work and which exceptions should stay with the merchant."
+        }
+      ]
+    }
   },
   "ecommerce-product-recall-coordination-virtual-assistant": {
     "title": "Ecommerce Recall Coordination Support: Order Identification, Customer Notification Tracking & Action Logs",
@@ -445,7 +1213,39 @@
     "deliverable": "A recall administration record with affected orders, notice status and unresolved identifiers.",
     "owner": "The store or payment owner decides refund, warranty and recall actions. Staff track records and execute only approved customer messaging.",
     "photo": "/images/services/photos/order-management.jpg",
-    "alt": "Retail operations specialist working with ecommerce records"
+    "alt": "Retail operations specialist working with ecommerce records",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Define the shop records and acceptance rules",
+          "paragraphs": [
+            "Use the approved incident scope, affected product identifiers, authorized buyer lists and communications owners. Track status under the merchant's existing incident plan.",
+            "Begin with one store or marketplace and compare a few routine cases with one held case. Document which tool controls the product, order, inventory or payment state. Agree a source identifier, when each tool refreshes and how approved changes reach other systems without losing the earlier history.",
+            "A return authorization, warehouse receipt, inspection and refund are different events. Update the correct state and use the merchant's authorization process for financial release or policy exceptions."
+          ]
+        },
+        {
+          "heading": "Give the merchant an auditable queue",
+          "paragraphs": [
+            "Return traceable contact and return status for authorized reviewers. The responsible safety and legal owners determine actions and messages.",
+            "The merchant should be able to compare a working record with the source transaction or SKU and understand what has been verified. Capture status separately for each affected channel and identify exactly what still needs approval. Use an exception register instead of closing items that are waiting for a carrier, reviewer or external marketplace response."
+          ]
+        },
+        {
+          "heading": "Handle a realistic channel or order exception",
+          "paragraphs": [
+            "A product matches the SKU family but its lot is unclear. Keep the case marked uncertain and route identification to the designated recall team.",
+            "Leave enough context that a teammate can act at the next shift without rechecking the entire history. Note the last reliable event, approved message or reversible preparation completed and the next owner. If a request touches money, published terms or multiple systems, follow the merchant's approved route before applying the change."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the assistant start with one store or a limited queue?",
+          "answer": "Yes. A limited queue makes it easier to confirm which records and actions belong to the assignment, how approvals work and which exceptions should stay with the merchant."
+        }
+      ]
+    }
   },
   "ecommerce-subscription-cancellation-processing": {
     "title": "Ecommerce Subscription Cancellation Processing Support",
@@ -459,7 +1259,39 @@
     "deliverable": "A subscription cancellation register with request, confirmation and refund review status.",
     "owner": "The store or payment owner decides refund, warranty and recall actions. Staff track records and execute only approved customer messaging.",
     "photo": "/specialist-studio/catalog/customer-support.webp",
-    "alt": "Retail operations specialist working with ecommerce records"
+    "alt": "Retail operations specialist working with ecommerce records",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Define the shop records and acceptance rules",
+          "paragraphs": [
+            "Confirm current plan, billing date, approved cancellation process and the appropriate account verification. Keep cancellation effective date separate from refund requests.",
+            "Begin with one store or marketplace and compare a few routine cases with one held case. Document which tool controls the product, order, inventory or payment state. Agree a source identifier, when each tool refreshes and how approved changes reach other systems without losing the earlier history.",
+            "A return authorization, warehouse receipt, inspection and refund are different events. Update the correct state and use the merchant's authorization process for financial release or policy exceptions."
+          ]
+        },
+        {
+          "heading": "Give the merchant an auditable queue",
+          "paragraphs": [
+            "Return request time, effective status and approved communication with unresolved billing issues assigned.",
+            "The merchant should be able to compare a working record with the source transaction or SKU and understand what has been verified. Capture status separately for each affected channel and identify exactly what still needs approval. Use an exception register instead of closing items that are waiting for a carrier, reviewer or external marketplace response."
+          ]
+        },
+        {
+          "heading": "Handle a realistic channel or order exception",
+          "paragraphs": [
+            "The customer cancels after a renewal has begun processing. Record the confirmed timing and ask the policy owner to review any requested adjustment.",
+            "Leave enough context that a teammate can act at the next shift without rechecking the entire history. Note the last reliable event, approved message or reversible preparation completed and the next owner. If a request touches money, published terms or multiple systems, follow the merchant's approved route before applying the change."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the assistant start with one store or a limited queue?",
+          "answer": "Yes. A limited queue makes it easier to confirm which records and actions belong to the assignment, how approvals work and which exceptions should stay with the merchant."
+        }
+      ]
+    }
   },
   "marketplace-listing-management": {
     "title": "Marketplace Listing and Catalog Management Services",
@@ -473,6 +1305,38 @@
     "deliverable": "A channel listing maintenance worksheet with item-level validation and status.",
     "owner": "The merchant approves titles, price, availability and publication. Support prepares consistent records and flags quality or policy questions.",
     "photo": "/specialist-studio/catalog/product-listing-support.webp",
-    "alt": "Retail operations specialist working with ecommerce records"
+    "alt": "Retail operations specialist working with ecommerce records",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Define the shop records and acceptance rules",
+          "paragraphs": [
+            "Agree account access, approved versions and per-channel product, price and image fields. Maintain marketplace listing IDs alongside original SKU records.",
+            "Begin with one store or marketplace and compare a few routine cases with one held case. Document which tool controls the product, order, inventory or payment state. Agree a source identifier, when each tool refreshes and how approved changes reach other systems without losing the earlier history.",
+            "Create draft updates against stable product and variant identifiers. Compare each channel's visible fields with the approved product record before the merchant publishes any change."
+          ]
+        },
+        {
+          "heading": "Give the merchant an auditable queue",
+          "paragraphs": [
+            "Return change history, marketplace confirmations and open items needing seller approval.",
+            "The merchant should be able to compare a working record with the source transaction or SKU and understand what has been verified. Capture status separately for each affected channel and identify exactly what still needs approval. Use an exception register instead of closing items that are waiting for a carrier, reviewer or external marketplace response."
+          ]
+        },
+        {
+          "heading": "Handle a realistic channel or order exception",
+          "paragraphs": [
+            "A change appears published in one marketplace but pending in another. Track the two states separately and check the second channel's review feedback.",
+            "Leave enough context that a teammate can act at the next shift without rechecking the entire history. Note the last reliable event, approved message or reversible preparation completed and the next owner. If a request touches money, published terms or multiple systems, follow the merchant's approved route before applying the change."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Can the assistant start with one store or a limited queue?",
+          "answer": "Yes. A limited queue makes it easier to confirm which records and actions belong to the assignment, how approvals work and which exceptions should stay with the merchant."
+        }
+      ]
+    }
   }
 }
