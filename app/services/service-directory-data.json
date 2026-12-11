@@ -1,0 +1,202 @@
+[
+  {
+    "name": "Projects & operations",
+    "items": [
+      {
+        "path": "/services/3pl-warehouse-coordination-va",
+        "title": "3PL & Warehouse Coordination Virtual Assistant",
+        "image": "/specialist-studio/catalog/inventory-admin.webp"
+      },
+      {
+        "path": "/services/bigcommerce-product-listing",
+        "title": "BigCommerce Product Listing Services",
+        "image": "/confirmed-services/bigcommerce-product-listing.jpg"
+      },
+      {
+        "path": "/services/chargeback-evidence-preparation",
+        "title": "Chargeback Evidence Preparation Support",
+        "image": "/images/services/photos/customer-support.jpg"
+      },
+      {
+        "path": "/services/cross-channel-order-synchronization-virtual-assistant",
+        "title": "Cross-Channel Order Synchronization Virtual Assistant Support",
+        "image": "/specialist-studio/catalog/order-management.webp"
+      },
+      {
+        "path": "/services/ebay-inventory-management",
+        "title": "eBay Inventory Management Support",
+        "image": "/confirmed-services/ebay-inventory-management.jpg"
+      },
+      {
+        "path": "/services/ebay-order-processing",
+        "title": "eBay Order Processing Support",
+        "image": "/confirmed-services/ebay-order-processing.jpg"
+      },
+      {
+        "path": "/services/ebay-listing-creation",
+        "title": "eBay Product Listing Services",
+        "image": "/confirmed-services/ebay-listing-creation.jpg"
+      },
+      {
+        "path": "/services/etsy-shop-virtual-assistant",
+        "title": "Etsy Shop Management Virtual Assistant Support",
+        "image": "/confirmed-services/etsy-shop-virtual-assistant.jpg"
+      },
+      {
+        "path": "/services/inventory-admin",
+        "title": "Inventory Administration",
+        "image": "/images/services/photography/inventory-administration.jpg"
+      },
+      {
+        "path": "/services/shopify-inventory-management",
+        "title": "Inventory Management and Updates for Shopify",
+        "image": "/confirmed-services/shopify-inventory-management.jpg"
+      },
+      {
+        "path": "/services/marketplace-listing-management",
+        "title": "Marketplace Listing and Catalog Management Services",
+        "image": "/service-photography/marketplace-listing-management.webp"
+      },
+      {
+        "path": "/services/marketplace-support",
+        "title": "Marketplace Support",
+        "image": "/images/services/photography/marketplace-support.jpg"
+      },
+      {
+        "path": "/services/order-exception-handling-va",
+        "title": "Order Exception Management Virtual Assistant",
+        "image": "/confirmed-services/order-exception-handling-va.jpg"
+      },
+      {
+        "path": "/services/order-management",
+        "title": "Order Management Support",
+        "image": "/images/services/photography/order-management-support.jpg"
+      },
+      {
+        "path": "/services/product-listing-support",
+        "title": "Product Listing Support",
+        "image": "/images/services/photography/product-listing-support.jpg"
+      },
+      {
+        "path": "/services/returns-support",
+        "title": "Returns Support",
+        "image": "/images/services/photography/returns-support.jpg"
+      },
+      {
+        "path": "/services/rma-return-processing",
+        "title": "RMA & Returns Intake and Processing Virtual Assistant",
+        "image": "/confirmed-services/rma-return-processing.jpg"
+      },
+      {
+        "path": "/services/product-warranty-tracking-virtual-assistant",
+        "title": "Warranty and Returns Virtual Assistant",
+        "image": "/specialist-studio/catalog/returns-support.webp"
+      },
+      {
+        "path": "/services/warranty-claim-files",
+        "title": "Warranty Claim File Preparation Virtual Assistant",
+        "image": "/confirmed-services/warranty-claim-files.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Clients & communication",
+    "items": [
+      {
+        "path": "/services/backorder-customer-notification-virtual-assistant",
+        "title": "Backorder Customer Notification Support",
+        "image": "/confirmed-services/backorder-customer-notification-virtual-assistant.jpg"
+      },
+      {
+        "path": "/services/customer-support",
+        "title": "Ecommerce Customer Support",
+        "image": "/images/services/photography/customer-support.jpg"
+      },
+      {
+        "path": "/services/ecommerce-product-recall-coordination-virtual-assistant",
+        "title": "Ecommerce Product Recall Coordination",
+        "image": "/images/services/photos/order-management.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Systems & delivery",
+    "items": [
+      {
+        "path": "/services/catalog-management-services",
+        "title": "Ecommerce Catalog Management Services",
+        "image": "/images/services/photos/product-listing.jpg"
+      },
+      {
+        "path": "/services/returns-logistics-coordination",
+        "title": "Ecommerce Returns Logistics Coordination",
+        "image": "/confirmed-services/returns-logistics-coordination.jpg"
+      },
+      {
+        "path": "/services/ecommerce-subscription-cancellation-processing",
+        "title": "Ecommerce Subscription Cancellation Processing Support",
+        "image": "/specialist-studio/catalog/customer-support.webp"
+      },
+      {
+        "path": "/services/order-queue-management-virtual-assistant",
+        "title": "Order Queue Management Virtual Assistant for Ecommerce Stores",
+        "image": "/confirmed-services/order-queue-management-virtual-assistant.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Records & reporting",
+    "items": [
+      {
+        "path": "/services/ebay-order-tracking",
+        "title": "Adding Tracking to eBay Orders",
+        "image": "/confirmed-services/ebay-order-tracking.jpg"
+      },
+      {
+        "path": "/services/product-data-entry-services",
+        "title": "Ecommerce Product Data Entry Services",
+        "image": "/confirmed-services/product-data-entry-services.jpg"
+      },
+      {
+        "path": "/services/marketplace-account-health-monitoring",
+        "title": "Marketplace Account Health and Compliance Monitoring",
+        "image": "/confirmed-services/marketplace-account-health-monitoring.jpg"
+      },
+      {
+        "path": "/services/marketplace-order-metrics-va",
+        "title": "Marketplace Order Metrics Support Virtual Assistant",
+        "image": "/confirmed-services/marketplace-order-metrics-va.jpg"
+      },
+      {
+        "path": "/services/return-rate-reporting-by-sku",
+        "title": "Return Rate & Reason Reporting by SKU",
+        "image": "/confirmed-services/return-rate-reporting-by-sku.jpg"
+      },
+      {
+        "path": "/services/order-tracking-upload-va",
+        "title": "Shipment Confirmation & Tracking Virtual Assistant",
+        "image": "/confirmed-services/order-tracking-upload-va.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Finance & billing",
+    "items": [
+      {
+        "path": "/services/outsourced-inventory-count-reconciliation-services-for-online-retailers",
+        "title": "Inventory and Order Reconciliation Support for Online Retailers",
+        "image": "/images/services/photos/inventory-admin.jpg"
+      },
+      {
+        "path": "/services/refund-and-exchange-processing",
+        "title": "Refund, Exchange & Store Credit Processing VA",
+        "image": "/confirmed-services/refund-and-exchange-processing.jpg"
+      },
+      {
+        "path": "/services/return-receiving-and-inspection-records",
+        "title": "Returns Receiving & Inspection Record Keeping",
+        "image": "/confirmed-services/return-receiving-and-inspection-records.jpg"
+      }
+    ]
+  }
+]

@@ -1,3 +1,5 @@
+
+import UnifiedServicesDirectory from './UnifiedServicesDirectory';
 import { ConfirmedDirectory } from './confirmed-offerings';
 import './directory.css';
 import type { Metadata } from 'next';
@@ -62,23 +64,9 @@ export default function ServicesPage() {
       <div><h3>After delivery</h3><p>Return support tracks the parcel and authorization. Inventory administration updates the variant once your warehouse approves the adjustment.</p></div>
     </section>
 
-    <section id="service-collection" className="section service-collection">
-      <div className="section-heading"><p className="eyebrow">Six focused roles</p><h2>Compare the work your team needs to delegate.</h2><p>Choose a service to review its working inputs, operating sequence, evidence, quality controls, and decisions that remain with your organization.</p></div>
-      <nav className="commerce-directory-jumps" aria-label="Service categories">
-        {commerceGroups.map(([id, name]) => <a key={id} href={`#${id}`}>{name}</a>)}
-      </nav>
-      {commerceGroups.map(([id, name, slugs]) => <section className="commerce-directory-stage" key={id} id={id} aria-labelledby={`${id}-title`}>
-        <h3 id={`${id}-title`}>{name}</h3>
-        <div className="service-grid">{serviceContent.filter((service) => slugs.some((slug) => slug === service.slug)).map((service) =>
-          <Link className="service-card service-card-visual" href={`/services/${service.slug}`} key={service.slug}>
-            <div className={`service-card-media service-photo-${service.slug}`}><Image src={service.hero} alt="" width={900} height={600} sizes="(max-width: 700px) 100vw, 35vw" /></div>
-            <h4>{service.name}</h4><p>{service.short}</p><span className="text-link">View workflow and owner handoffs <ArrowIcon /></span>
-          </Link>)}</div>
-      </section>)}
+    <UnifiedServicesDirectory/>
 
-    </section>
-
-    <ConfirmedDirectory />
+    <></>
     <section className="section scope-guide" aria-labelledby="scope-heading">
       <div className="section-heading"><p className="eyebrow">A controlled first handoff</p><h2 id="scope-heading">Scope the first workflow.</h2><p>A narrow, representative queue makes training and review more useful than a broad list of unrelated tasks.</p></div>
       <div className="operations-board">
