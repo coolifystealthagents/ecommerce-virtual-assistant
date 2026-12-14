@@ -1,0 +1,56 @@
+{
+  "customer-support": {
+    "heading": "Carry a delivery case from first reply to final outcome",
+    "paragraphs": [
+      "A customer reports an order missing one item and follows up the next day. Check the order record, parcel assignments, and the previous reply before responding. Ask the fulfillment owner to confirm shipment status if the store record and carrier events disagree.",
+      "Keep the expected update time and case owner visible. Once an authorized decision is recorded, send the approved explanation and verify that the ticket reflects the outcome. Supervisors can sample the case for accuracy and whether the promised update was kept."
+    ],
+    "question": "What happens when a requested remedy needs approval?",
+    "answer": "Record the request and the relevant order evidence, then route it to the designated owner and communicate the next approved update."
+  },
+  "inventory-admin": {
+    "heading": "Find the source of a stock discrepancy across sales channels",
+    "paragraphs": [
+      "A variant appears available on the store while the warehouse reports no sellable units. Check the item mapping, location quantities, and last successful update. Record reservations or pending transfers that might explain the difference for the inventory owner.",
+      "Deliver a variance record with the affected variant and channels, source timestamps, and the decision still needed. After approved corrections, confirm how the item appears in the inventory system and the affected storefront. Carry any unconfirmed quantity into the next review."
+    ],
+    "question": "Which quantity goes into the exception record?",
+    "answer": "Show the source figures side by side with their locations and timestamps. Let the inventory owner confirm the sellable figure under the agreed rules."
+  },
+  "marketplace-support": {
+    "heading": "Protect a listing review from repeated submissions",
+    "paragraphs": [
+      "Marketplace support requests more evidence on an open listing case. Gather the latest listing version, case reference, and requested documents. Check whether the account owner has already sent a response before preparing another submission.",
+      "Keep the review timeline together with the marketplace’s stated deadline, the person approving the response, and the next check date. After an update, verify the actual listing status and record any further request for the account owner."
+    ],
+    "question": "How do you handle similar cases on two marketplaces?",
+    "answer": "Maintain the separate platform references and requirements, and link the cases internally if the same source information supports both."
+  },
+  "order-management": {
+    "heading": "Handle an edit when fulfillment has already started",
+    "paragraphs": [
+      "A customer requests a size change after one item on the order has been assigned to a shipment. Verify which lines are still editable and which have moved to fulfillment. Send the operations owner the request and the options allowed under the current order state.",
+      "Update the order and customer according to the approved decision, then check the line items and any linked shipment for consistency. Record the alternative agreed with the customer if the original edit cannot proceed. Keep an owner on any refund or replacement still pending."
+    ],
+    "question": "What should the next shift see on an unresolved order?",
+    "answer": "Show the current order and fulfillment status, latest customer promise, outstanding decision, and time of the next check."
+  },
+  "product-listing-support": {
+    "heading": "Review variant content before publishing a catalog update",
+    "paragraphs": [
+      "A product has new imagery and a size attribute needs correction across several variants. Check the approved source against the draft listing, associating each image and attribute with the correct variant. Share any ambiguous mapping with the merchandising owner.",
+      "The publication checklist covers title, attributes, images, options, and the appearance of the approved preview. After approval, sample the refreshed page on desktop and mobile and record the tested variants. Leave any marketplace-specific changes with their designated owner."
+    ],
+    "question": "Who approves a claim in the description?",
+    "answer": "The merchandising or content owner verifies the claim against approved source material and confirms the wording before publication."
+  },
+  "returns-support": {
+    "heading": "Track a return when the parcel contains only part of the request",
+    "paragraphs": [
+      "A multi-item return is received with one item still missing. Match the parcel and received item to the authorization, then ask the warehouse owner to confirm the condition record. Keep the balance open and follow the approved customer update process.",
+      "The returns queue should show each item’s received status and the decision pending with the authorized refund owner. After the disposition is recorded, verify that the store and customer case reflect the same outcome. Retain the references for later questions."
+    ],
+    "question": "How do you record a return sent without an authorization?",
+    "answer": "Record the parcel and permitted identifiers, then use the approved exception path to match it to an order before applying a disposition."
+  }
+}
