@@ -35,6 +35,13 @@
             "A buyer asks about a personalization option shown in an older listing. Verify which listing version the order used before giving the approved response.",
             "Leave enough context that a teammate can act at the next shift without rechecking the entire history. Note the last reliable event, approved message or reversible preparation completed and the next owner. If a request touches money, published terms or multiple systems, follow the merchant's approved route before applying the change."
           ]
+        },
+        {
+          "heading": "Verify a made-to-order listing’s fulfillment details",
+          "paragraphs": [
+            "A seller updates lead times for one product while another remains on its original schedule. Confirm which listings and variants the update covers before revising descriptions or buyer messages.",
+            "Give the shop owner a preview and the order questions still open. Verify the published timing after the merchant approves the change."
+          ]
         }
       ],
       "questions": [
@@ -80,6 +87,13 @@
           "paragraphs": [
             "Shopify shows an item available while the warehouse has reserved the last unit. Document the two states and route the discrepancy for review.",
             "Leave enough context that a teammate can act at the next shift without rechecking the entire history. Note the last reliable event, approved message or reversible preparation completed and the next owner. If a request touches money, published terms or multiple systems, follow the merchant's approved route before applying the change."
+          ]
+        },
+        {
+          "heading": "Check a location move against Shopify availability",
+          "paragraphs": [
+            "A transfer changes which Shopify location can fulfill a product. Confirm the approved inventory operation, transfer status and channel behavior before proposing a listing update.",
+            "Give the merchant the location-level report and affected variants. After approval, verify what the storefront and fulfillment teams see."
           ]
         }
       ],
@@ -127,6 +141,13 @@
             "A label reference is valid but belongs to the second package in a two-part order. Attach it only to the correct shipment and preserve the other status.",
             "Leave enough context that a teammate can act at the next shift without rechecking the entire history. Note the last reliable event, approved message or reversible preparation completed and the next owner. If a request touches money, published terms or multiple systems, follow the merchant's approved route before applying the change."
           ]
+        },
+        {
+          "heading": "Review tracking numbers before updating multiple orders",
+          "paragraphs": [
+            "A carrier export includes repeated tracking references for multi-parcel or combined orders. Confirm each reference against its approved order mapping before uploading.",
+            "Give the merchant the accepted upload count and exceptions needing manual follow-up. Verify selected orders show the correct carrier event and shipment."
+          ]
         }
       ],
       "questions": [
@@ -172,6 +193,13 @@
           "paragraphs": [
             "An order shows both an address dispute and a payment hold. Keep the reasons and owners separate so clearing one does not release the order prematurely.",
             "Leave enough context that a teammate can act at the next shift without rechecking the entire history. Note the last reliable event, approved message or reversible preparation completed and the next owner. If a request touches money, published terms or multiple systems, follow the merchant's approved route before applying the change."
+          ]
+        },
+        {
+          "heading": "Show which order line is still blocked",
+          "paragraphs": [
+            "One item can ship while another needs an address or inventory decision. Record the state and owner for each line before proposing an update to the whole order.",
+            "Give fulfillment the evidence and the customer’s next expected update time. Preserve any unconfirmed option until the merchant or assigned owner approves it."
           ]
         }
       ],
@@ -219,6 +247,13 @@
             "The shipping export counts one order twice because it has two packages. Report shipment count and order count separately and explain the difference.",
             "Leave enough context that a teammate can act at the next shift without rechecking the entire history. Note the last reliable event, approved message or reversible preparation completed and the next owner. If a request touches money, published terms or multiple systems, follow the merchant's approved route before applying the change."
           ]
+        },
+        {
+          "heading": "Explain a change in on-time tracking using comparable orders",
+          "paragraphs": [
+            "A marketplace report shows a shift after the data cutoff changes. Compare filters, expected shipping dates and tracking receipt times for the same set of orders.",
+            "Give the merchant the dated comparison and open cases behind the variance. Document the definition used so the next review compares equivalent periods."
+          ]
         }
       ],
       "questions": [
@@ -264,6 +299,13 @@
           "paragraphs": [
             "A supplier provides an approximate ship week that is not confirmed. Use the approved wording for tentative timing and set a follow-up date.",
             "Leave enough context that a teammate can act at the next shift without rechecking the entire history. Note the last reliable event, approved message or reversible preparation completed and the next owner. If a request touches money, published terms or multiple systems, follow the merchant's approved route before applying the change."
+          ]
+        },
+        {
+          "heading": "Tie each backorder update to a confirmed replenishment status",
+          "paragraphs": [
+            "An expected arrival shifts after customer notices were drafted. Check the owner-approved inventory update and identify which affected customers need a revised message.",
+            "Record the previous promise, approved new notice and follow-up time in the order cases. Route unconfirmed estimates to the store owner."
           ]
         }
       ],
@@ -311,6 +353,13 @@
             "The box contains the expected item and an accessory that was not listed on the return. Document both and refer the additional item for review.",
             "Leave enough context that a teammate can act at the next shift without rechecking the entire history. Note the last reliable event, approved message or reversible preparation completed and the next owner. If a request touches money, published terms or multiple systems, follow the merchant's approved route before applying the change."
           ]
+        },
+        {
+          "heading": "Link condition evidence to the received item",
+          "paragraphs": [
+            "A parcel contains one damaged item and one intact item under the same return. Record the condition and approved evidence on each item separately.",
+            "Give the returns owner the receipt, inspection status and outstanding disposition. Verify the authorized decision is reflected in the store’s return record."
+          ]
         }
       ],
       "questions": [
@@ -356,6 +405,13 @@
           "paragraphs": [
             "A SKU has two names across channels after a catalog rename. Consolidate only when identifiers match and keep the mapping for review.",
             "Leave enough context that a teammate can act at the next shift without rechecking the entire history. Note the last reliable event, approved message or reversible preparation completed and the next owner. If a request touches money, published terms or multiple systems, follow the merchant's approved route before applying the change."
+          ]
+        },
+        {
+          "heading": "Compare return reasons on consistent product groupings",
+          "paragraphs": [
+            "Two reports count variants under different parent products. Confirm which mapping and period the merchant wants before comparing rates and reasons.",
+            "Deliver the dated SKU report with denominators, source filters and reconciliation notes. Flag items with ambiguous reason codes or unmapped variants."
           ]
         }
       ],
@@ -403,6 +459,13 @@
             "A returned item was originally paid with more than one tender. Note the original breakdown and route eligibility to the approved refund owner.",
             "Leave enough context that a teammate can act at the next shift without rechecking the entire history. Note the last reliable event, approved message or reversible preparation completed and the next owner. If a request touches money, published terms or multiple systems, follow the merchant's approved route before applying the change."
           ]
+        },
+        {
+          "heading": "Track approved refund and exchange outcomes separately",
+          "paragraphs": [
+            "A customer returns two items and requests a refund for one and an exchange for the other. Create distinct case entries for the approved outcomes and link each one to its order line.",
+            "Return the status and authorized action for each item, with a follow-up date if fulfillment or finance still needs to act. Record the final customer update."
+          ]
         }
       ],
       "questions": [
@@ -448,6 +511,13 @@
           "paragraphs": [
             "A warehouse receives a package with a valid order number but no authorization. Log receipt and route the case before assigning a refund or inventory status.",
             "Leave enough context that a teammate can act at the next shift without rechecking the entire history. Note the last reliable event, approved message or reversible preparation completed and the next owner. If a request touches money, published terms or multiple systems, follow the merchant's approved route before applying the change."
+          ]
+        },
+        {
+          "heading": "Review an RMA that covers more than one parcel",
+          "paragraphs": [
+            "The merchant approves a return and issues separate labels for different parcels. Record the approved labels and the item groups linked to each one.",
+            "Return the receipt and condition status as each parcel arrives. Keep the overall authorization open until the responsible owner records the final disposition."
           ]
         }
       ],
@@ -495,6 +565,13 @@
             "A serial number on a photo differs from the one on the original order. Preserve the evidence and ask the warranty owner to verify the claim record.",
             "Leave enough context that a teammate can act at the next shift without rechecking the entire history. Note the last reliable event, approved message or reversible preparation completed and the next owner. If a request touches money, published terms or multiple systems, follow the merchant's approved route before applying the change."
           ]
+        },
+        {
+          "heading": "Give the reviewer a complete warranty evidence index",
+          "paragraphs": [
+            "A warranty claim includes proof of purchase and photographs, but the serial reference has yet to be confirmed. Record what was received and who can verify the remaining identifier.",
+            "Return the case index with source dates and approved review status. The merchant or designated warranty provider determines coverage and settlement."
+          ]
         }
       ],
       "questions": [
@@ -541,6 +618,13 @@
             "A draft uses a catalog description for a different model revision. Correct the source mapping before asking the merchant to approve publication.",
             "Leave enough context that a teammate can act at the next shift without rechecking the entire history. Note the last reliable event, approved message or reversible preparation completed and the next owner. If a request touches money, published terms or multiple systems, follow the merchant's approved route before applying the change."
           ]
+        },
+        {
+          "heading": "Review the draft against the approved product record",
+          "paragraphs": [
+            "A draft has the correct title but its item specifics refer to a different version. Check the approved catalog source and flag any description or attribute requiring merchant confirmation.",
+            "Return the preview, validated fields and open questions. After approval, sample the published product and record its listing identifier."
+          ]
         }
       ],
       "questions": [
@@ -585,6 +669,13 @@
           "paragraphs": [
             "An accessory is stocked in single units but sold on eBay as a multi-pack. A listing export unexpectedly shows the single-unit balance as available packs. The assistant records both quantities and the packaging rule, holds the proposed change, and routes it to the inventory owner. After approval, verify the quantity shown on the listing and attach the review record.",
             "The handoff can include a SKU-to-listing map, reconciliation log, low-stock alerts, and open differences with their impact and owner. A store manager can review the same source period and check how much stock is committed before changing the channel allocation."
+          ]
+        },
+        {
+          "heading": "Locate a listing variant that disagrees with available stock",
+          "paragraphs": [
+            "One eBay listing still appears available after a warehouse count changes. Confirm the item mapping, inventory source and last update before proposing a correction.",
+            "Give the channel owner the affected listings and current quantities by location. After approval, verify the quantity shown in the listing and identify any other system that needs matching."
           ]
         }
       ],
@@ -636,6 +727,13 @@
             "A buyer requests a change after the order enters packing. Record the request and check whether the warehouse can still make the approved change.",
             "Leave enough context that a teammate can act at the next shift without rechecking the entire history. Note the last reliable event, approved message or reversible preparation completed and the next owner. If a request touches money, published terms or multiple systems, follow the merchant's approved route before applying the change."
           ]
+        },
+        {
+          "heading": "Accept only the order edits that fit the current workflow",
+          "paragraphs": [
+            "A buyer messages the account with a change after an eBay order is released to fulfillment. Confirm the order and shipment state before passing the request to the appropriate owner.",
+            "Record the merchant-approved outcome and the reply sent. Keep any unapplied change visible until fulfillment confirms the next step."
+          ]
         }
       ],
       "questions": [
@@ -681,6 +779,13 @@
           "paragraphs": [
             "A carrier changes a tracking number during a handoff. Confirm the replacement reference and preserve the earlier shipment history.",
             "Leave enough context that a teammate can act at the next shift without rechecking the entire history. Note the last reliable event, approved message or reversible preparation completed and the next owner. If a request touches money, published terms or multiple systems, follow the merchant's approved route before applying the change."
+          ]
+        },
+        {
+          "heading": "Check parcel coverage before uploading tracking",
+          "paragraphs": [
+            "One order has several items but the label available relates to only part of it. Confirm the shipment-to-line mapping and approved carrier before adding the relevant tracking.",
+            "Return the uploaded reference and any item still waiting on fulfillment. Review the marketplace confirmation to ensure the status matches the actual shipments."
           ]
         }
       ],
@@ -728,6 +833,13 @@
             "A product has separate size shipping weights, but the draft uses one default. Hold the variants until the weights are verified.",
             "Leave enough context that a teammate can act at the next shift without rechecking the entire history. Note the last reliable event, approved message or reversible preparation completed and the next owner. If a request touches money, published terms or multiple systems, follow the merchant's approved route before applying the change."
           ]
+        },
+        {
+          "heading": "Review a variant’s details before publishing its update",
+          "paragraphs": [
+            "An approved change affects one BigCommerce variant and leaves the others unchanged. Use the product ID and variant reference to compare catalog fields and images in the preview.",
+            "Return the validated preview and raised questions to the merchant. Check the public product after publication for the intended content and option behavior."
+          ]
         }
       ],
       "questions": [
@@ -773,6 +885,13 @@
           "paragraphs": [
             "A dimension is recorded in an unlabeled unit. Leave the field pending verification rather than converting or entering an assumed value.",
             "Leave enough context that a teammate can act at the next shift without rechecking the entire history. Note the last reliable event, approved message or reversible preparation completed and the next owner. If a request touches money, published terms or multiple systems, follow the merchant's approved route before applying the change."
+          ]
+        },
+        {
+          "heading": "Validate identifiers before importing a product sheet",
+          "paragraphs": [
+            "A data-entry workbook repeats a SKU under two variants. Compare the approved source and flag uncertain rows instead of replacing a live record based on the duplicate value.",
+            "Return a staged file with counts, row-level errors and decisions still needed. After approval, sample the resulting products against the original workbook."
           ]
         }
       ],
@@ -820,6 +939,13 @@
             "A canceled order is still marked ready in a downstream queue. Record both states and route the case to the warehouse owner before release.",
             "Leave enough context that a teammate can act at the next shift without rechecking the entire history. Note the last reliable event, approved message or reversible preparation completed and the next owner. If a request touches money, published terms or multiple systems, follow the merchant's approved route before applying the change."
           ]
+        },
+        {
+          "heading": "Give the next shift an actionable order queue",
+          "paragraphs": [
+            "A large order list contains ready, held and waiting-for-approval entries. Reconcile the status with the fulfillment sources and flag items the next shift can advance immediately.",
+            "Return queue totals and the oldest open exceptions. Each held order should have a reason, responsible owner and next check."
+          ]
         }
       ],
       "questions": [
@@ -864,6 +990,13 @@
           "paragraphs": [
             "A marketplace notice shows a late shipment while the store system marks it fulfilled. The assistant compares label creation with the first carrier scan and keeps the two timestamps separate. The store owner receives the order, stated issue, evidence links, deadline, and open question so they can determine whether the problem belongs with the warehouse, carrier, listing settings, or the marketplace.",
             "A typical handoff includes the current account status, open notices by priority, related evidence, due dates, and the next reviewer. The store owner decides remediation, response wording, and settings changes."
+          ]
+        },
+        {
+          "heading": "Tie an account notice to its actual deadline",
+          "paragraphs": [
+            "A marketplace notice asks for updated evidence on one case. Capture its case ID, current deadline and approved document status before routing it to the account owner.",
+            "Return a monitoring log with the next action, owner and submission history. Marketplace communications and policy responses remain with the authorized merchant."
           ]
         }
       ],
@@ -915,6 +1048,13 @@
             "A parcel is delivered to the return location but does not appear in warehouse intake. Attach the carrier evidence and request a receiving check.",
             "Leave enough context that a teammate can act at the next shift without rechecking the entire history. Note the last reliable event, approved message or reversible preparation completed and the next owner. If a request touches money, published terms or multiple systems, follow the merchant's approved route before applying the change."
           ]
+        },
+        {
+          "heading": "Reconcile a carrier event with warehouse receipt",
+          "paragraphs": [
+            "A carrier marks a return delivered while warehouse intake still shows it as pending. Check the tracking reference, delivery time and authorized receiving location before escalating.",
+            "Return the discrepancy to the fulfillment owner and keep the customer’s next update visible. Record the warehouse acknowledgment when confirmed."
+          ]
         }
       ],
       "questions": [
@@ -962,6 +1102,13 @@
             "A buyer disputes authorization, but the first file only contains a shipping scan. Identify the missing context for the authorized dispute owner.",
             "Leave enough context that a teammate can act at the next shift without rechecking the entire history. Note the last reliable event, approved message or reversible preparation completed and the next owner. If a request touches money, published terms or multiple systems, follow the merchant's approved route before applying the change."
           ]
+        },
+        {
+          "heading": "Give the reviewer the evidence most relevant to the case",
+          "paragraphs": [
+            "A payment dispute references a delivery claim while the available notes cover a replacement item. Connect both to the original case and check which approved record supports the disputed shipment.",
+            "Return a packet with the dispute reason, transaction reference, evidence index and reply date. The authorized merchant team confirms what is submitted."
+          ]
         }
       ],
       "questions": [
@@ -1007,6 +1154,13 @@
           "paragraphs": [
             "A canceled marketplace order remains open after the store updates. Flag the synchronization gap and ask the owner which system should receive the correction.",
             "Leave enough context that a teammate can act at the next shift without rechecking the entire history. Note the last reliable event, approved message or reversible preparation completed and the next owner. If a request touches money, published terms or multiple systems, follow the merchant's approved route before applying the change."
+          ]
+        },
+        {
+          "heading": "Keep a channel exception from creating a second order",
+          "paragraphs": [
+            "A marketplace order is present in the storefront but absent from the fulfillment queue. Match marketplace and storefront identifiers before requesting any sync correction.",
+            "Return the missing event, source timestamps and assigned owner. Verify after resolution that the order was recognized once and has the correct fulfillment status."
           ]
         }
       ],
@@ -1054,6 +1208,13 @@
             "A pallet moves between bins during the count. Preserve both location records and confirm the approved cutoff before proposing an adjustment.",
             "Leave enough context that a teammate can act at the next shift without rechecking the entire history. Note the last reliable event, approved message or reversible preparation completed and the next owner. If a request touches money, published terms or multiple systems, follow the merchant's approved route before applying the change."
           ]
+        },
+        {
+          "heading": "Reconcile a stock count to the movement window",
+          "paragraphs": [
+            "A warehouse count changes while fulfillment remains active. Record the count time and identify the orders, receipts and transfers between the two timestamps.",
+            "Give the inventory owner a variance report tied to the source movements. Label any unexplained balance and confirm the owner’s disposition."
+          ]
         }
       ],
       "questions": [
@@ -1099,6 +1260,13 @@
           "paragraphs": [
             "A draft update changes the parent title but leaves variant names inconsistent. Flag affected items and ask merchandising to confirm the approved naming.",
             "Leave enough context that a teammate can act at the next shift without rechecking the entire history. Note the last reliable event, approved message or reversible preparation completed and the next owner. If a request touches money, published terms or multiple systems, follow the merchant's approved route before applying the change."
+          ]
+        },
+        {
+          "heading": "Separate a catalog-wide field change from a product exception",
+          "paragraphs": [
+            "A brand updates a common attribute that applies across most products but has exceptions in one collection. Identify approved affected fields and products before preparing edits.",
+            "Give the catalog owner the proposed updates, exceptions and sample previews. Verify the accepted list against the store after the changes are published."
           ]
         }
       ],
@@ -1146,6 +1314,13 @@
             "The 3PL reports correct shipment count but one line is short. Record the line details and route the difference to the appropriate warehouse owner.",
             "Leave enough context that a teammate can act at the next shift without rechecking the entire history. Note the last reliable event, approved message or reversible preparation completed and the next owner. If a request touches money, published terms or multiple systems, follow the merchant's approved route before applying the change."
           ]
+        },
+        {
+          "heading": "Verify that the warehouse accepted the requested work",
+          "paragraphs": [
+            "A warehouse acknowledges receipt of a transfer request but has not confirmed processing. Compare the inventory system and the warehouse’s reference before reporting progress.",
+            "Give the logistics owner the request date, warehouse status and next follow-up checkpoint. Record any variance when the receiving inventory is confirmed."
+          ]
         }
       ],
       "questions": [
@@ -1192,6 +1367,13 @@
             "The purchase date in one system conflicts with an uploaded receipt. Attach both sources and ask the assigned owner to determine the valid date.",
             "Leave enough context that a teammate can act at the next shift without rechecking the entire history. Note the last reliable event, approved message or reversible preparation completed and the next owner. If a request touches money, published terms or multiple systems, follow the merchant's approved route before applying the change."
           ]
+        },
+        {
+          "heading": "Keep a warranty case connected to the original purchase",
+          "paragraphs": [
+            "A customer submits a new support message for an existing warranty request. Confirm the approved order and product references and capture the additional evidence under the same case.",
+            "Return the current status, outstanding document and assigned reviewer. The authorized merchant or supplier determines eligibility and the remedy."
+          ]
         }
       ],
       "questions": [
@@ -1237,6 +1419,13 @@
           "paragraphs": [
             "A product matches the SKU family but its lot is unclear. Keep the case marked uncertain and route identification to the designated recall team.",
             "Leave enough context that a teammate can act at the next shift without rechecking the entire history. Note the last reliable event, approved message or reversible preparation completed and the next owner. If a request touches money, published terms or multiple systems, follow the merchant's approved route before applying the change."
+          ]
+        },
+        {
+          "heading": "Match approved recall instructions to the affected order set",
+          "paragraphs": [
+            "The authorized owner provides a set of products or lots and a customer notice. Compare the source attributes with the permitted order records and flag uncertain matches for review.",
+            "Return a dated outreach tracker with approved notices, acknowledgments and unresolved items. The responsible owner determines scope, instructions and public communications."
           ]
         }
       ],
@@ -1285,6 +1474,13 @@
             "The customer cancels after a renewal has begun processing. Record the confirmed timing and ask the policy owner to review any requested adjustment.",
             "Leave enough context that a teammate can act at the next shift without rechecking the entire history. Note the last reliable event, approved message or reversible preparation completed and the next owner. If a request touches money, published terms or multiple systems, follow the merchant's approved route before applying the change."
           ]
+        },
+        {
+          "heading": "Capture the request time alongside the billing cutoff",
+          "paragraphs": [
+            "A customer asks to stop renewal shortly before the billing date. Compare the approved subscription state and requested effective date before routing any exception.",
+            "Record the current status and confirmed outcome with the approved customer reply. The subscription owner decides policy exceptions or related credits."
+          ]
         }
       ],
       "questions": [
@@ -1330,6 +1526,13 @@
           "paragraphs": [
             "A change appears published in one marketplace but pending in another. Track the two states separately and check the second channel's review feedback.",
             "Leave enough context that a teammate can act at the next shift without rechecking the entire history. Note the last reliable event, approved message or reversible preparation completed and the next owner. If a request touches money, published terms or multiple systems, follow the merchant's approved route before applying the change."
+          ]
+        },
+        {
+          "heading": "Keep channel-specific choices visible during a catalog update",
+          "paragraphs": [
+            "A merchant updates a core product description while one marketplace needs its own required attribute. Compare the approved source with the channel’s controlled fields before preparing the change.",
+            "Give the owner draft previews and exceptions by channel. Once approved, sample the published content and record any remaining review status."
           ]
         }
       ],
