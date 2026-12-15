@@ -40,6 +40,12 @@
 .rg-menu a { padding:12px 0; color:var(--deep); font-size:.87rem; font-weight:650; text-decoration:none; white-space:nowrap; }
 .rg-menu a:hover,.rg-menu a:focus-visible {color:var(--accent); text-decoration:underline;}
 .role-guide section[id] {scroll-margin-top:calc(var(--menu-offset,72px) + 65px);}
+.rg-legacy-anchor {
+  display: block;
+  height: 0;
+  scroll-margin-top: calc(var(--menu-offset, 72px) + 65px);
+}
+.role-guide #owner-handoff h3 + p { margin-top: 9px; }
 .rg-band {padding-block:clamp(30px,4vw,54px); border-bottom:1px solid var(--line);}
 .rg-lead {display:grid; grid-template-columns:minmax(0,.72fr) minmax(0,1.28fr); gap:clamp(18px,4vw,62px); align-items:start;}
 .rg-lead p+p {margin-top:12px;}
