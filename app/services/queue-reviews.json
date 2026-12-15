@@ -1,0 +1,247 @@
+{
+  "3pl-warehouse-coordination-va": {
+    "heading": "Reconcile a partial warehouse acknowledgment",
+    "check": "Use a fulfillment request with two lines where the warehouse accepts one and places the other on hold. Compare the order, item quantities, and the 3PL acknowledgment before updating the store queue. Record the time each line was checked and any reason the warehouse shared for the hold.",
+    "handoff": "Give the warehouse contact and store lead one reference with the accepted quantity, outstanding quantity, and next check time. Keep the customer update tied to the last confirmed shipment event and assign any split-shipment decision to the operations owner.",
+    "question": "What should the handoff show when only part of an order is accepted?",
+    "answer": "Show each line’s warehouse reference and disposition. Identify who will check the outstanding line and when the storefront can receive a confirmed update."
+  },
+  "backorder-customer-notification-virtual-assistant": {
+    "heading": "Review a notice after the expected date changes",
+    "check": "Use a backorder with an initial supplier estimate and a later change. Confirm what the inventory owner approved for communication, which order lines are affected, and whether a prior message already gave the customer a date. Record the source and time of both estimates.",
+    "handoff": "Hand the support owner the prior notice, current approved wording, and the next inventory check. If the approved options include waiting, cancellation, or an alternative, record which option the customer chose and route any exception to the store owner.",
+    "question": "What goes into an updated backorder notice?",
+    "answer": "Use the current approved estimate and next update window. Check the affected products and prior promise before sending anything under the store’s templates."
+  },
+  "bigcommerce-product-listing": {
+    "heading": "Check a BigCommerce listing with variant-specific data",
+    "check": "Prepare a draft for one product with multiple variants, distinct images, and an unavailable option. Compare each SKU, image, and availability value with the approved product record. Preview the product page and search listing on desktop and mobile before marking the draft ready.",
+    "handoff": "Give the catalog owner the draft reference, source version, variants checked, and any fields that need a decision. Keep approval of prices and availability with the store owner and record the published page reference once the owner authorizes release.",
+    "question": "Which fields should be checked at variant level?",
+    "answer": "Check the approved SKU, option labels, availability and the corresponding image. Flag variant fields that are missing or still awaiting a commercial decision."
+  },
+  "catalog-management-services": {
+    "heading": "Find a product where the source changed after a draft edit",
+    "check": "Sample one catalog entry with a new source asset and a prior listing version. Compare the product and variant IDs, asset version, and required attributes before preparing the change. Keep the source and proposed edits separate where a category, price, or policy field still needs review.",
+    "handoff": "Give the catalog lead a dated change list with the items checked, revised fields, and pending approvals. After the owner releases the change, compare a published sample with the approved source so the team can trace the next correction.",
+    "question": "How do we review catalog updates in batches?",
+    "answer": "Start with an agreed set of fields and a representative group of products. Keep the revision, exception list and approver associated with each batch."
+  },
+  "chargeback-evidence-preparation": {
+    "heading": "Check the evidence before an authorized submission",
+    "check": "Use the processor case, order record, and approved fulfillment and message evidence. Confirm the case reference, the deadline shown by the processor, and which records support the timeline. Flag missing material and retain links in the designated system without copying payment credentials into the case notes.",
+    "handoff": "Give the authorized payments owner the packet version, evidence still missing, and confirmation once a response is submitted. Keep preparation, approval, submission, and final processor disposition as separate statuses for later review.",
+    "question": "What makes a chargeback packet ready for review?",
+    "answer": "It should identify the disputed transaction, show the dated events and supporting sources, and flag any missing evidence before the authorized owner decides what to submit."
+  },
+  "cross-channel-order-synchronization-virtual-assistant": {
+    "heading": "Trace an order status that differs between sales channels",
+    "check": "Use an order shown as fulfilled in one system and still open in another. Confirm the order and item IDs, last update times, and which system is authoritative for the affected field. Separate timing differences from unconfirmed mismatches and retain both source references.",
+    "handoff": "Return a dated discrepancy record, the affected channel or integration, and who owns the next review. After an approved correction, check the order state in the source and the receiving channel before closing the case.",
+    "question": "What should the team document when two systems disagree?",
+    "answer": "Record the values and timestamps from both systems, the approved source of truth for the field, and the owner who decides whether a correction is needed."
+  },
+  "customer-support": {
+    "heading": "Leave a ticket another shift can continue",
+    "check": "Use a case where the customer asks for both a shipment update and an exception to store policy. Check the storefront and fulfillment evidence, then record which part the approved template can address. Keep the policy decision open with the designated reviewer and note what the customer has already been told.",
+    "handoff": "At handoff, include the ticket ID, latest confirmed status, any pending promise, and the next contact window. Confirm the next agent can find the evidence and see which action still requires an owner.",
+    "question": "What should a support agent do with a mixed request?",
+    "answer": "Handle the routine portion under the approved script and route the policy decision separately. Link both actions to the original ticket so the customer receives a consistent answer."
+  },
+  "ebay-inventory-management": {
+    "heading": "Review an eBay quantity before changing availability",
+    "check": "Select a listing with stock in another channel and units already reserved for open orders. Compare the eBay SKU, available quantity, and source refresh times with the approved inventory record. Flag any difference that remains after reservations and pending updates are accounted for.",
+    "handoff": "Give the inventory owner the physical or system balance, listed availability, and any pending adjustment as separate values. Check the published quantity against the approved direction after the account owner authorizes the change.",
+    "question": "Which eBay inventory values should be compared?",
+    "answer": "Compare the listed quantity with the approved available balance for the same SKU and refresh time. Keep reservations and unconfirmed warehouse adjustments separate in the review."
+  },
+  "ebay-listing-creation": {
+    "heading": "Review a listing draft with a condition exception",
+    "check": "Use a draft for an item whose approved condition notes and photos need to be visible to the buyer. Check the item specifics, approved condition wording, media order, and listing template against the source record. Keep unsupported attributes open for the account owner.",
+    "handoff": "Hand over the preview, source record, and decisions still needed on condition or commercial terms. After publication, check the live record against the approved draft and attach its listing reference to the working queue.",
+    "question": "What should the listing reviewer confirm before publishing?",
+    "answer": "Check that the draft matches approved condition notes, item specifics, and photos. Route any uncertainty about description, price, or guarantees to the listing owner."
+  },
+  "ebay-order-processing": {
+    "heading": "Separate a ready order from one with a pending change",
+    "check": "Use two eBay orders in the same working queue, one ready to move and one waiting on an authorized buyer or fulfillment update. Compare the order lines, current status, and documented instructions. Keep the pending order out of the ready work until an approved action is recorded.",
+    "handoff": "Give the fulfillment owner the ready order references and a separate list of held orders with reasons, owners, and next check times. Record the actual fulfillment acknowledgment rather than counting a prepared handoff as dispatch.",
+    "question": "How should an order waiting on clarification appear in the queue?",
+    "answer": "Show the order reference, reason for the hold, and who can approve the next action. Keep it distinct from orders ready for fulfillment."
+  },
+  "ebay-order-tracking": {
+    "heading": "Match tracking to the correct eBay package",
+    "check": "Use an order with multiple packages and a tracking reference supplied after the first one shipped. Confirm the carrier, order line or package association, and the latest status available from the approved source. Check that the marketplace upload refers to the right record.",
+    "handoff": "Hand off the accepted tracking entry, any package still missing a reference, and the time of the next carrier check. Link a corrected number to the previous entry so the support owner can explain the change if the buyer asks.",
+    "question": "How should tracking work for a split eBay shipment?",
+    "answer": "Record the carrier and tracking reference per package, with the order lines each package covers. Leave unconfirmed packages assigned to the fulfillment owner."
+  },
+  "ecommerce-product-recall-coordination-virtual-assistant": {
+    "heading": "Reconcile outreach against the approved affected-product list",
+    "check": "Use a fictional review batch containing an affected SKU, an unaffected variant, and one order with unclear lot information. Compare each record with the scope supplied by the authorized recall owner. Keep uncertain matches pending with their source references before outreach or status changes.",
+    "handoff": "Give the designated lead the approved list version, outreach and acknowledgment status, and the owner of each unresolved record. Communications, remedies, and decisions about expanding the affected scope stay with the authorized team.",
+    "question": "Who approves a change to the affected order list?",
+    "answer": "The designated recall owner confirms the scope and approved communication. The coordination queue records the supporting evidence and routes uncertain orders for that decision."
+  },
+  "ecommerce-subscription-cancellation-processing": {
+    "heading": "Check a cancellation near the next renewal date",
+    "check": "Use a request received close to a scheduled renewal. Compare the request time, the approved subscription state, and the time shown for the next cycle. Record which action the subscription instructions allow and send any unresolved entitlement or refund question to the designated owner.",
+    "handoff": "Return the initial request reference, confirmed cancellation state, and any separate issue still waiting for review. Check the approved customer confirmation against the actual effective date after the authorized action is recorded.",
+    "question": "What should the team check when a renewal is close?",
+    "answer": "Verify the request timestamp and current renewal state in the approved system. Escalate discrepancies before sending a confirmation that commits to a date or charge outcome."
+  },
+  "etsy-shop-virtual-assistant": {
+    "heading": "Hand off a buyer question about a custom order",
+    "check": "Take a shop message about a variation or personalization request. Compare the listing options, order note, and approved production instructions. Capture the buyer’s wording and question without committing to a change the shop owner has not approved.",
+    "handoff": "Give the shop owner the order and message references, the requested change, and the latest approved production state. Record the authorized reply and any future follow-up so a different operator can pick up the conversation.",
+    "question": "What should happen when a buyer requests a custom change?",
+    "answer": "Record the exact request and the stage the order has reached. Route any change to production, price, or delivery timing to the shop owner for approval."
+  },
+  "inventory-admin": {
+    "heading": "Compare available inventory after a reservation adjustment",
+    "check": "Use a SKU held in two locations with reserved units and an updated warehouse count. Compare the approved records at the same refresh time and explain which quantity is physical, reserved, or available for sale. Treat an unclear discrepancy as a review item.",
+    "handoff": "Give the inventory lead the variant and location IDs, timestamps, calculated difference, and decision still needed. Once an adjustment has been approved, check the storefront and source records so the next shift can trace the update.",
+    "question": "How do we distinguish availability from warehouse count?",
+    "answer": "Keep physical count, reservations, and approved available quantity in separate fields. Use the store’s rules and source timestamps when explaining any difference."
+  },
+  "marketplace-account-health-monitoring": {
+    "heading": "Give the account owner a dated view of a platform alert",
+    "check": "Review an alert that appears alongside a separate change in a marketplace metric. Record the dashboard source, date, scope, and any response window the platform shows. Keep the alert and measurement separate unless the account owner confirms a link with supporting evidence.",
+    "handoff": "Hand over the alert reference, current queue status, and the specific decision or documentation the account owner needs. Preserve the date of the latest check so reviewers can tell whether the platform has added a response or changed the issue status.",
+    "question": "What should an account health alert record contain?",
+    "answer": "Capture the platform reference, affected listing or process, observed status, and any action date shown. Assign someone to check the next update."
+  },
+  "marketplace-listing-management": {
+    "heading": "Track a correction across two marketplace listings",
+    "check": "Choose a product whose approved description or image changes while it is listed on two platforms. Compare the storefront versions and any fields each platform requires. Mark edits that are only prepared or submitted separately from the listing version actually visible to buyers.",
+    "handoff": "Return the listing references, source change, current status by channel, and any review needed for exceptions. Give the channel owner the date and evidence of the published check for each platform.",
+    "question": "How do we confirm a listing change reached buyers?",
+    "answer": "Review each public listing against the approved draft and record the time checked. Keep draft, submitted, and publicly visible statuses distinct."
+  },
+  "marketplace-order-metrics-va": {
+    "heading": "Reproduce a marketplace order metric from source records",
+    "check": "Choose one reported measure and match its included order states and dates to the approved definition. Compare the platform’s local time window and filters with the team’s report. Check an exception that moved after the cutoff and explain which period recognizes it.",
+    "handoff": "Give the reporting owner the definition, source refresh time, and the values affected by any differences in filters. Preserve the previous extract if a late platform update changes a report already used in a review.",
+    "question": "What makes a marketplace report comparable month to month?",
+    "answer": "Record the platform, reporting window, included order statuses, and source refresh. Note any definition change before interpreting a difference between periods."
+  },
+  "marketplace-support": {
+    "heading": "Keep a platform inquiry tied to its support case",
+    "check": "Use an open marketplace case that asks for order evidence and a separate customer-facing update. Check the official case status and the approved record before preparing either response. Keep the message to the buyer separate from the platform’s requested action.",
+    "handoff": "Return the marketplace case ID, store record, and latest response deadline or next check shown in the platform. Assign the submission or approval decision to the account owner and record any approved buyer communication.",
+    "question": "What should a case handoff show when the platform asks for documents?",
+    "answer": "Show the requested documents, source links, case history, and due date in the approved tracker. Name the person who can approve or submit the response."
+  },
+  "order-exception-handling-va": {
+    "heading": "Keep separate reasons on an order with two exceptions",
+    "check": "Pick an order held for an address question and an inventory issue. Check the source for each status and document the reason for both. Keep the inventory decision and any address approval separately owned so resolving one issue does not clear the entire order.",
+    "handoff": "Give the next shift the order ID, evidence for each hold, current owner, and next check. After an authorized action, verify which hold was actually resolved and what the customer was told.",
+    "question": "Can an order with several issues have more than one owner?",
+    "answer": "Yes. Track decisions by reason or line and link them to the same order. Assign the next customer update to one owner so messages stay consistent."
+  },
+  "order-management": {
+    "heading": "Review each parcel before updating a split order",
+    "check": "Use a split order with one parcel delivered and a second still waiting on dispatch. Compare the store order, warehouse scan, and carrier event at the line or package level. Keep the last verified time with each status so the next person can distinguish a new event from an old update.",
+    "handoff": "Hand the store lead the affected lines, what the customer has already been told, and the next check time. If the warehouse cannot confirm dispatch, leave the decision and follow-up pending with the assigned owner rather than marking the whole order complete.",
+    "question": "What should a shift handoff show for a split order?",
+    "answer": "Show which lines belong to each package, the most recent verified event, and who owns the next action or message for any parcel still open."
+  },
+  "order-queue-management-virtual-assistant": {
+    "heading": "Reconcile an order queue at the end of a shift",
+    "check": "Compare the starting queue with orders received, advanced, and still held during the assigned window. Check a representative item from each state against the approved source. Keep reopened orders linked to their first case so the incoming shift can see why they returned.",
+    "handoff": "Give the queue owner the cutoff time, open items by state, and the unresolved decisions and owners. Include items awaiting another system’s confirmation separately from ready work so the next operator can prioritize without rebuilding the queue.",
+    "question": "What should remain visible when work moves to the next shift?",
+    "answer": "Show open items, current owners, the last check, and expected next action. Preserve the reason an order was held or reopened."
+  },
+  "order-tracking-upload-va": {
+    "heading": "Review an upload with a carrier or format mismatch",
+    "check": "Use an approved test batch with ordinary tracking entries and one record that needs a carrier correction. Compare the order IDs, carrier labels, and tracking values before preparing the upload. Check how accepted and rejected records appear in the platform result.",
+    "handoff": "Return the batch reference, counts of accepted and rejected entries, and the source needed to correct any exception. After an approved retry, verify the resulting tracking association rather than treating a second upload as proof of acceptance.",
+    "question": "How can the store check a tracking batch quickly?",
+    "answer": "Compare a few accepted rows with their source, then review all rejected records and the cause reported by the platform. Keep the original batch ID on any retry."
+  },
+  "outsourced-inventory-count-reconciliation-services-for-online-retailers": {
+    "heading": "Check a count variance while stock is moving",
+    "check": "Start with a dated count and compare it against the inventory system at the same recorded time. Review examples involving receipts, sales, and transfers that occurred around the cutoff. Leave any difference the evidence does not explain in the variance list for approval.",
+    "handoff": "Hand off the counted and system quantities by SKU and location, the movement records used, and a named reviewer. Confirm the resulting balance only after an authorized adjustment or disposition appears in the approved system.",
+    "question": "What should happen when a count and system balance disagree?",
+    "answer": "Record both values and align their cutoff before deciding whether a variance remains. Route any proposed adjustment to the inventory owner with the supporting records."
+  },
+  "product-data-entry-services": {
+    "heading": "Review a bulk update field by field",
+    "check": "Use an approved product file with a missing required field and a change to an existing variant. Check identifiers and approved values against the current catalog before preparing the import. Keep fields that lack a source in the exception list rather than copying another product’s value.",
+    "handoff": "Give the catalog owner the source version, prepared rows, and the list of rejected or uncertain fields. After the authorized update, check a published sample against the approved file and retain the resulting product or variant references.",
+    "question": "What should we do with missing source data?",
+    "answer": "Keep the affected field open and identify who can provide or approve the value. Document which products can proceed and which depend on the missing information."
+  },
+  "product-listing-support": {
+    "heading": "Preview a listing with missing variant evidence",
+    "check": "Use a draft for a product with two options where one image or attribute has not been approved. Compare the approved product source, draft fields, and the customer-facing preview. Keep the ready fields visible and tag the incomplete option for the catalog owner.",
+    "handoff": "Hand over the draft link, affected variants, approved assets, and the exact decision still pending. Check the published version only after the owner approves the change so the release history reflects what the shopper can see.",
+    "question": "What goes into a listing draft handoff?",
+    "answer": "Include the draft and product source references, variants checked, and any unapproved fields. Give the listing owner the next decision before publication."
+  },
+  "product-warranty-tracking-virtual-assistant": {
+    "heading": "Trace a warranty request to the item and purchase record",
+    "check": "Use a claim involving a bundle or prior replacement. Match the requested item to the order line, recorded purchase date, and the warranty record supplied by the store. Leave any decision about eligibility or coverage for the authorized warranty owner.",
+    "handoff": "Return the claim reference, supporting purchase record, current outcome, and evidence still missing. Keep the original and replacement item references linked so a later reviewer can trace what each prior decision covered.",
+    "question": "How should a warranty item with a missing serial or order reference be handled?",
+    "answer": "Record the missing field against the claim and request it through the approved channel. Leave eligibility pending with the assigned warranty reviewer."
+  },
+  "refund-and-exchange-processing": {
+    "heading": "Separate the return receipt from the refund decision",
+    "check": "Review a request that includes both a refund on one line and an exchange on another. Compare the approved order, return receipt, and current policy instructions. Record each line’s status and separate a prepared action from an adjustment the authorized owner has approved.",
+    "handoff": "Give the reviewer the original payment or order reference, line amounts, and the evidence associated with each proposed action. After approval, check the recorded outcome and customer update so returns and finance can reconcile the case together.",
+    "question": "What should the assistant record before a refund or exchange proceeds?",
+    "answer": "Record the affected order lines, supporting return evidence, the proposed outcome, and the authorized reviewer. Keep money movement and policy exceptions with the assigned owner."
+  },
+  "return-rate-reporting-by-sku": {
+    "heading": "Check a return-rate movement against the reporting basis",
+    "check": "Pick a SKU where the reported return rate changed and trace counts to the order and return exports. Check whether the period counts requests, accepted receipts, or resolved returns, and use the same basis for the comparison. Keep variant merges or changed SKU labels visible.",
+    "handoff": "Give the reporting owner the numerator and denominator, the source cutoff, and the reasons for excluded records. Keep explanations for a change marked as observations until the merchandise or operations owner reviews the evidence.",
+    "question": "Which return records belong in a SKU comparison?",
+    "answer": "Use the return state and sales population your reporting owner approved. Apply the same cutoff and variant mapping in both periods and document any definition change."
+  },
+  "return-receiving-and-inspection-records": {
+    "heading": "Compare the received parcel with its return authorization",
+    "check": "Use an authorized return with two lines where the receiving record shows only one item arrived. Match the parcel reference, item and quantity, and dated inspection notes. Keep damage or missing-item observations separate from any refund or disposition decision.",
+    "handoff": "Give the warehouse and returns owners the authorization, item-level observations, and unconfirmed lines. Record the approved disposition once the designated reviewer decides how to address the missing or affected item.",
+    "question": "What should an inspection record contain?",
+    "answer": "Document the parcel and authorization references, items received, observed condition, and time of inspection. Leave any refund, restock, or exception decision with the authorized owner."
+  },
+  "returns-logistics-coordination": {
+    "heading": "Trace a return parcel that reached the wrong location",
+    "check": "Use a return with a recorded label destination and a delivery scan at another location. Check the approved carrier event and warehouse acknowledgement. Keep delivered, located, and inspected as separate statuses until the receiving team confirms the physical parcel.",
+    "handoff": "Hand the returns owner the label reference, last confirmed event, and who is checking the parcel’s location. Preserve the previous customer promise and next update time so the next shift can follow up consistently.",
+    "question": "What should the team do when a return scan and warehouse receipt disagree?",
+    "answer": "Record both statuses and timestamps. Route the location check to the warehouse or carrier owner and avoid marking inspection complete from a delivery scan alone."
+  },
+  "returns-support": {
+    "heading": "Keep the order, return request, and warehouse event linked",
+    "check": "Use a return with a shipping deadline and a parcel received after the estimated date. Compare the authorization, latest carrier event, and the warehouse intake record. Keep delivery, inspection, and eligibility separate so the returns owner can confirm the correct next action.",
+    "handoff": "Give the next reviewer the affected item, authorization history, open evidence, and time of the next customer update. If a refund or replacement depends on inspection, leave it pending with its assigned owner.",
+    "question": "How can a reviewer tell where a return is waiting?",
+    "answer": "Show whether it is awaiting shipment, carrier delivery, warehouse inspection, or a store decision. Include the source and named owner for whichever state is still open."
+  },
+  "rma-return-processing": {
+    "heading": "Close a return authorization only after its outcome is recorded",
+    "check": "Review an RMA where the authorized item has arrived but another line or serial number is unclear. Compare the original request, parcel and warehouse record, and the approved disposition. Keep any unconfirmed item attached to its existing authorization so the case can be followed without starting over.",
+    "handoff": "Return the RMA ID, checked evidence, and remaining action by line. After Finance or operations confirms the resolution, check that the return record links to the customer update and the final authorized action.",
+    "question": "When should an RMA stay open?",
+    "answer": "Keep it open while evidence, inspection, or an authorized disposition is pending. Record the reviewer and next check for each item still waiting."
+  },
+  "shopify-inventory-management": {
+    "heading": "Reconcile Shopify inventory between two locations",
+    "check": "Choose a variant stocked at two locations while a transfer is in transit. Compare the quantities, committed units, and transfer or fulfillment records in the approved sources. Record which location still needs to confirm receipt before proposing any storefront quantity change.",
+    "handoff": "Hand off the variant and location references, the last source refresh time, and the mismatch requiring a reviewer. Check the storefront availability and location balance after the inventory owner confirms the adjustment.",
+    "question": "What should be checked before changing a Shopify quantity?",
+    "answer": "Check the approved balance by variant and location, committed quantities, and any transfer still underway. Assign unclear discrepancies to the inventory owner."
+  },
+  "warranty-claim-files": {
+    "heading": "Prepare a claim file when replacement evidence is incomplete",
+    "check": "Use an approved claim with proof of purchase, a product reference, and photos or notes describing the reported issue. Check that each record belongs to the correct item and claim. Note missing evidence by source without treating an incomplete packet as an eligibility decision.",
+    "handoff": "Give the warranty owner a file index, confirmed receipt dates, and a list of items still needed. Record the disposition separately once the authorized reviewer completes the case, and link any replacement reference to the original claim.",
+    "question": "What should a warranty claim file include for review?",
+    "answer": "Include the claim and product references, proof of purchase, relevant evidence, and a record of what is still missing. Leave the coverage or remedy decision with the warranty owner."
+  }
+}

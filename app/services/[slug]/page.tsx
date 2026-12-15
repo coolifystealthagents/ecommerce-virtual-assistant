@@ -1,6 +1,7 @@
 import { OperatingNotes } from "../OperatingNotes";
 import { confirmedOfferings, type Offering } from '../confirmed-offerings';
 import queueDetails from '../queue-details.json';
+import queueReviews from '../queue-reviews.json';
 import ScopeExample from '../ScopeExample';
 import Image from 'next/image';
 import { ownerHandoffs } from '../owner-handoffs';
@@ -12,6 +13,14 @@ import { notFound } from 'next/navigation';
 import { ServicePhoto } from '@/components/ServicePhoto';
 import { detailedServiceBySlug, serviceContent, type ServiceContent } from '@/lib/service-content';
 import { site } from '@/lib/site';
+
+const reviews: Readonly<Record<string, {
+  heading: string;
+  check: string;
+  handoff: string;
+  question: string;
+  answer: string;
+}>> = queueReviews;
 
 export function generateStaticParams() { return [...serviceContent.map(({ slug }) => slug), ...Object.keys(confirmedOfferings)].map((slug) => ({ slug })); }
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
@@ -65,6 +74,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
   const service = offering ? specialistContent(slug, offering) : detailedServiceBySlug(slug);
   if (!service) notFound();
   const details = queueDetails[slug as keyof typeof queueDetails];
+  const review = reviews[slug];
   const handoff = offering ? ['The handoff your team can review', offering.owner] : ownerHandoffs[slug];
   const related = offering
     ? Object.entries(confirmedOfferings)
@@ -87,7 +97,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
     {!offering && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />}
     <div className="rg-top">
       <header className="rg-wrap rg-intro">
-        <div className="service-layout-title" data-service-masthead="image-first">
+        <div className="service-layout-title" data-service-masthead="image-first" data-long-title={service.name.length > 48 ? "" : undefined}>
           <p className="rg-cap">Ecommerce operations</p>
           <h1>{service.name}</h1>
         </div>
@@ -110,7 +120,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
       </dl>
     </div>
     <nav aria-label="Service sections" className="rg-menu"><div className="rg-wrap">
-      <a href="#overview">Overview</a><a href="#scope">Scope</a><a href="#workflow">Workflow</a><a href="#controls">Controls</a>{handoff && <a href="#owner-handoff">Owner handoff</a>}{example && <a href="#example">Example handoff</a>}<a href="#working-example">Worked example</a><a href="#faq">Questions</a><a href="#related">Related</a>
+      <a href="#overview">Overview</a><a href="#scope">Scope</a><a href="#workflow">Workflow</a><a href="#controls">Controls</a><a href="#owner-handoff">Owner handoff</a><a href="#review-checklist">Review checklist</a>{example && <a href="#example">Example handoff</a>}<a href="#working-example">Worked example</a><a href="#faq">Questions</a><a href="#related">Related</a>
     </div></nav>
     <section id="overview" className="rg-wrap rg-band rg-lead">
       <div className="rg-head"><p className="rg-cap">Role fit</p><h2>Where the store needs support</h2></div><div><p><strong>{service.audience}</strong></p>{service.problem.map(item => <p key={item}>{item}</p>)}</div>
@@ -144,12 +154,10 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
           <article className="rg-panel">
             <h3>What the assistant does</h3>
             <p>{example.action}</p>
-            {!handoff && <p data-queue-scenario="">{details.scenario}</p>}
           </article>
           <article className="rg-panel">
             <h3>What your team receives</h3>
             <p>{example.handoff}</p>
-            {!handoff && <p data-queue-handoff="">{details.handoff}</p>}
           </article>
         </div>
       </section>
@@ -161,7 +169,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
         </div>
       </section>
     </>}
-    {handoff && <section id="owner-handoff" className="rg-wrap rg-band rg-lead">
+    <section id="owner-handoff" className="rg-wrap rg-band rg-lead">
       <div className="rg-head">
         {offering && <span id="offering-handoff" className="rg-legacy-anchor" />}
         <h2>{handoff[0]}</h2>
@@ -171,8 +179,13 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
         <p>{handoff[1]}</p>
         {!offering && <p data-queue-scenario="">{details.scenario}</p>}
         <p data-queue-handoff="">{details.handoff}</p>
+        <aside className="rg-queue-review" id="review-checklist" aria-labelledby="queue-review-heading" data-eva-review="">
+          <h3 id="queue-review-heading">{review.heading}</h3>
+          <p>{review.check}</p>
+          <p>{review.handoff}</p>
+        </aside>
       </div>
-    </section>}
+    </section>
     {offering ? (
       <section id="working-example" className="rg-wrap rg-band">
         <ScopeExample id={service.name} />
@@ -186,6 +199,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
       <div className="rg-questions">
         {service.faqs.map(item => <details key={item.q}><summary>{item.q}</summary><p>{item.a}</p></details>)}
         <details data-queue-faq=""><summary>{details.question}</summary><p>{details.answer}</p></details>
+        <details data-eva-review-faq=""><summary>{review.question}</summary><p>{review.answer}</p></details>
       </div>
     </section>
     <section id="related" className="rg-wrap rg-band ">
