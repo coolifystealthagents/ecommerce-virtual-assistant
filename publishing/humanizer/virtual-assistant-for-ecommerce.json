@@ -1,0 +1,32 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/virtual-assistant-for-ecommerce.before.md",
+  "before_sha256": "6285122a7b09b8bfdc59f95284a7f34a378a3aea165802f1c726d37554ad0493",
+  "audit_path": "publishing/humanizer/virtual-assistant-for-ecommerce.audit.md",
+  "final_sha256": "dd4732f6705a590ae2c579f4c8cc6b1ddc8dece2568b3e38f710969c0b8202e0",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Virtual Assistant for Ecommerce",
+    "Introduction to Ecommerce Virtual Assistants",
+    "Common Tasks Handled by Virtual Assistants",
+    "Benefits of Hiring a Virtual Assistant for Ecommerce",
+    "How to Choose the Right Virtual Assistant",
+    "Integrating Virtual Assistants into Ecommerce Workflows",
+    "Tips for Managing and Communicating with Virtual Assistants",
+    "FAQ: Typical tasks and benefits of ecommerce virtual assistants",
+    "What tasks can an ecommerce virtual assistant do?",
+    "What is the main benefit of hiring one?",
+    "How many hours a week do I need?",
+    "Do I need to sign a contract?",
+    "How do I keep customer data safe?",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
