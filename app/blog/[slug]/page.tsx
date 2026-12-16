@@ -20,6 +20,13 @@ function renderInline(text: string): ReactNode[] {
   });
 }
 
+function ArticleTable({ table }: { table: { headers: string[]; rows: string[][] } }) {
+  return <div className="table-wrap"><table>
+    <thead><tr>{table.headers.map((header) => <th key={header} scope="col">{renderInline(header)}</th>)}</tr></thead>
+    <tbody>{table.rows.map((row, rowIndex) => <tr key={`row-${rowIndex}`}>{row.map((cell, cellIndex) => <td key={`cell-${rowIndex}-${cellIndex}`}>{renderInline(cell)}</td>)}</tr>)}</tbody>
+  </table></div>;
+}
+
 function ArticleBanner({ eyebrow, heading }: { eyebrow: string; heading: string }) {
   return <aside className="article-banner owner-sheet-banner" data-article-banner data-owner-banner aria-label="Consultation">
     <div className="article-banner-copy">
@@ -50,7 +57,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
       <ArticleBanner eyebrow="Start with one clear handoff" heading="Turn one store task into a role you can hand off." />
       {p.intro?.length ? <div className="article-intro">{p.intro.map((paragraph, index) => <p key={`intro-${index}`}>{renderInline(paragraph)}</p>)}</div> : null}
       {p.sections.map((section, index) => <div className="article-section-wrap" key={section.heading}>
-        <section><h2 id={idFor(section.heading)}>{section.heading}</h2>{section.paragraphs.map((paragraph, paragraphIndex) => <p key={`${section.heading}-${paragraphIndex}`}>{renderInline(paragraph)}</p>)}</section>
+        <section><h2 id={idFor(section.heading)}>{section.heading}</h2>{section.paragraphs.map((paragraph, paragraphIndex) => <p key={`${section.heading}-${paragraphIndex}`}>{renderInline(paragraph)}</p>)}{section.table ? <ArticleTable table={section.table} /> : null}{section.subsections?.map((sub) => <div className="article-subsection" key={sub.heading}><h3 id={idFor(sub.heading)}>{sub.heading}</h3>{sub.table ? <ArticleTable table={sub.table} /> : null}{sub.paragraphs.map((paragraph, paragraphIndex) => <p key={`${sub.heading}-${paragraphIndex}`}>{renderInline(paragraph)}</p>)}</div>)}</section>
         {index === 2 ? <ArticleBanner eyebrow="A practical next step" heading="Ready to plan your first helper tasks?" /> : null}
       </div>)}
       <section><h2 id={idFor(faqHeading)}>{faqHeading}</h2>{p.faq.map((item) => <div key={item.q}><h3>{item.q}</h3><p>{renderInline(item.a)}</p></div>)}</section>

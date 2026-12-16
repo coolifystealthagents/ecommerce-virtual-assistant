@@ -184,6 +184,17 @@ html:has(.article-page) { scroll-behavior: auto; }
   .owner-sheet-banner-button { width: 100%; white-space: normal; text-align: center; }
 }
 
+/* 2026-12-16 article table support: wrap within article width on desktop and mobile. */
+.prose .table-wrap { width: 100%; max-width: 100%; margin: 1.5rem 0 2rem; overflow-x: auto; }
+.prose table { width: 100%; max-width: 100%; border-collapse: collapse; table-layout: fixed; font-size: .9rem; line-height: 1.5; }
+.prose th, .prose td { border: 1px solid var(--line); padding: .65rem .6rem; text-align: left; vertical-align: top; overflow-wrap: anywhere; }
+.prose th { background: var(--mist); color: var(--navy); font-weight: 800; }
+.prose .article-subsection h3 { margin-top: 2rem; scroll-margin-top: 120px; }
+@media (max-width: 700px) {
+  .prose table { font-size: .8rem; }
+  .prose th, .prose td { padding: .5rem .4rem; }
+}
+
 @media(min-width:960px){
 html:root:has(link[rel="canonical"]:is([href$="ecommercevirtualassistant.com/privacy"],[href$="ecommercevirtualassistant.com/privacy"],[href$="ecommercevirtualassistant.com/privacy/"])) body main .content-wrap > .prose:only-child{margin-inline:auto!important}
 html:root:has(link[rel="canonical"]:is([href$="ecommercevirtualassistant.com/"],[href$="ecommercevirtualassistant.com"],[href$="ecommercevirtualassistant.com/"])) body main DIV.editorial-grid:has(> :first-child:nth-last-child(1)){grid-template-columns:minmax(0,1fr)!important;max-width:46rem!important;margin-inline:auto!important;}
