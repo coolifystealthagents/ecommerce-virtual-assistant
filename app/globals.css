@@ -183,3 +183,9 @@ html:has(.article-page) { scroll-behavior: auto; }
   .prose a.owner-sheet-banner-button,
   .owner-sheet-banner-button { width: 100%; white-space: normal; text-align: center; }
 }
+
+@media(min-width:960px){
+html:root:has(link[rel="canonical"]:is([href$="ecommercevirtualassistant.com/privacy"],[href$="ecommercevirtualassistant.com/privacy"],[href$="ecommercevirtualassistant.com/privacy/"])) body main .content-wrap > .prose:only-child{margin-inline:auto!important}
+html:root:has(link[rel="canonical"]:is([href$="ecommercevirtualassistant.com/"],[href$="ecommercevirtualassistant.com"],[href$="ecommercevirtualassistant.com/"])) body main DIV.editorial-grid:has(> :first-child:nth-last-child(1)){grid-template-columns:minmax(0,1fr)!important;max-width:46rem!important;margin-inline:auto!important;}
+}
+
