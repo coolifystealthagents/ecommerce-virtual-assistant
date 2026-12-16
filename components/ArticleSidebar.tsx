@@ -19,8 +19,10 @@ export function ArticleSidebar({ items, related }: { items: Item[]; related: Rel
   }, [items]);
 
   return <aside className="sidebar article-sidebar" aria-label="Article navigation">
-    <nav className="sidebar-toc"><p className="eyebrow">On this page</p>{items.map((item) => { const id = item.href.slice(1); return <a key={item.href} href={item.href} aria-current={active === id ? 'location' : undefined}>{item.label}</a>; })}</nav>
-    <div className="sidebar-related"><p className="eyebrow">Related reading</p>{related.map((item) => <Link key={item.href} href={item.href}>{item.title}</Link>)}</div>
+    <div className="sidebar-card">
+      <nav className="sidebar-toc" aria-label="On this page"><p className="eyebrow">On this page</p>{items.map((item) => { const id = item.href.slice(1); return <a key={item.href} href={item.href} aria-current={active === id ? 'location' : undefined}>{item.label}</a>; })}</nav>
+      <div className="sidebar-related"><p className="eyebrow">Related reading</p>{related.map((item) => <Link key={item.href} href={item.href}>{item.title}</Link>)}</div>
+    </div>
     <div className="sidebar-cta"><p className="eyebrow">A practical next step</p><h2>Turn one workflow into a clear role brief.</h2><Link className="button primary" href="/contact-us">Book a free call</Link></div>
   </aside>;
 }

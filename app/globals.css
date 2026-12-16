@@ -109,6 +109,8 @@ main { overflow-x: clip; }
 .article-layout { grid-template-columns: minmax(0, 820px) minmax(260px, 320px); gap: clamp(2.5rem, 5vw, 5rem); }
 .article-sidebar { top: 108px; max-height: calc(100dvh - 124px); }
 .prose section { scroll-margin-top: 120px; }
+.prose section h2, .prose section h3 { scroll-margin-top: 120px; }
+html:has(.article-page) { scroll-behavior: auto; }
 
 @media (max-width: 1100px) {
   .editorial-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -141,4 +143,43 @@ main { overflow-x: clip; }
 
 @media (prefers-reduced-motion: reduce) {
   .commerce-ribbon-track { animation: none; transform: none; }
+}
+
+/* 2026-12-15 owner article layout: compact split hero, sheet banners, full-height rail. */
+.article-banner,
+.owner-sheet-banner { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; background: var(--navy); color: #fff; padding: 1.5rem 1.75rem; border-radius: 14px; margin: 2.5rem 0; }
+.article-banner-copy { min-width: 0; }
+.prose .article-banner-eyebrow,
+.article-banner-eyebrow { color: var(--yellow); text-transform: uppercase; letter-spacing: .17em; font-size: .72rem; font-weight: 850; margin: 0 0 .45rem; }
+.prose .article-banner h2,
+.article-banner h2 { color: #fff; margin: 0; font-size: clamp(1.5rem, 2.4vw, 2.05rem); line-height: 1.15; letter-spacing: -.025em; }
+.prose a.owner-sheet-banner-button,
+.owner-sheet-banner-button { display: inline-flex; align-items: center; justify-content: center; flex: 0 0 auto; min-height: 48px; min-width: 44px; padding: .85rem 1.35rem; border: 1px solid var(--yellow); border-radius: 999px; background: var(--yellow); color: var(--navy); font-weight: 850; font-size: .9rem; line-height: 1.2; white-space: nowrap; text-decoration: none; }
+.prose a.owner-sheet-banner-button:hover,
+.owner-sheet-banner-button:hover { background: #fff; border-color: #fff; }
+.article-banner-cta:hover { box-shadow: 0 0 0 4px rgba(255, 216, 77, .3); }
+.prose .article-references { margin-top: 3rem; border-top: 1px solid var(--line); }
+.prose .article-references ul { padding-left: 1.25rem; }
+.sidebar-card { padding: 1.25rem 1.35rem; border: 1px solid var(--line); border-top: 4px solid var(--yellow); border-radius: 14px; background: #fff; margin-bottom: 1.3rem; }
+.sidebar-card .sidebar-toc,
+.sidebar-card .sidebar-related { padding: 0; border: 0; border-radius: 0; background: transparent; margin: 0; }
+.sidebar-card .sidebar-related { border-top: 1px solid var(--line); margin-top: 1rem; padding-top: 1rem; }
+.sidebar-cta { border-radius: 14px; }
+.sidebar-cta .button { width: 100%; }
+
+@media (min-width: 1101px) {
+  .article-page .article-header { grid-template-columns: minmax(0, 1fr) minmax(360px, 40%); gap: clamp(2rem, 4vw, 4rem); }
+  .article-page .article-sidebar { top: 100px; max-height: calc(100dvh - 112px); min-height: calc(100dvh - 112px); }
+}
+
+@media (max-width: 1100px) {
+  .article-page .article-header { grid-template-columns: 1fr; gap: 2rem; }
+  .article-page .article-sidebar { position: static; top: auto; max-height: none; min-height: 0; height: auto; overflow: visible; }
+}
+
+@media (max-width: 700px) {
+  .article-banner,
+  .owner-sheet-banner { flex-direction: column; align-items: flex-start; padding: 1.25rem; }
+  .prose a.owner-sheet-banner-button,
+  .owner-sheet-banner-button { width: 100%; white-space: normal; text-align: center; }
 }
