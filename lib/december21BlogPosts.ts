@@ -11,7 +11,7 @@ export const december21BlogPosts: BlogPost[] = [
     "faqHeading": "FAQ: Ecommerce operations specialist roles",
     "thumbnail": "/thumbnails/2026-12-21/ecommerce-operations-specialist.webp",
     "intro": [
-      "An ecommerce operations specialist keeps an online store on track each day. This person checks orders and reviews product pages. They also send clear notes to shoppers and fix small slips before a buyer or boss sees them.",
+      "An ecommerce operations specialist keeps an online store on track each day. This person checks orders and reviews product pages. They also send clear notes to shoppers. They fix small slips before a buyer or boss sees them.",
       "This guide covers the job and its skills. It also shows how to hire or land the role."
     ],
     "sections": [
@@ -59,7 +59,7 @@ export const december21BlogPosts: BlogPost[] = [
             "heading": "Platform and data skills",
             "paragraphs": [
               "They must know the store's main tool, like Shopify or WooCommerce. They can find an order, read an item file, and edit one item with care. Sheet skills help with big lists.",
-              "Care with small details is key. A wrong size or price can cause a return. They check a few rows after a bulk change and keep a short log."
+              "They must care about small details. A wrong size or price can cause a return. They check a few rows after a bulk change and keep a short log."
             ]
           },
           {
@@ -73,7 +73,7 @@ export const december21BlogPosts: BlogPost[] = [
             "heading": "Education and experience",
             "paragraphs": [
               "The school path varies by boss. Some roles want a high school or two-year degree. Others want a few years of store work.",
-              "A strong person can show real work. A clean page fix or weekly report makes a good sample. A short test task can show more than a list of classes."
+              "A good candidate can show real work. A clean page fix or weekly report makes a good sample. A short test task can show more than a list of classes."
             ]
           }
         ]
@@ -81,7 +81,7 @@ export const december21BlogPosts: BlogPost[] = [
       {
         "heading": "Impact on Order and Product Management Workflows",
         "paragraphs": [
-          "This person helps the store run on a steady beat. Orders ship on time and pages stay clean. Bosses can see each snag and who owns it.",
+          "This person helps the store run at a steady pace. Orders ship on time and pages stay clean. Bosses can see each snag and who owns it.",
           "Each task has a clear owner and a short log. The team can check the log when questions come up."
         ],
         "subsections": [
@@ -105,23 +105,21 @@ export const december21BlogPosts: BlogPost[] = [
         "heading": "Examples of Ecommerce Operations Specialist Jobs",
         "paragraphs": [
           "Job titles vary by store. Some ads use \"ecommerce specialist\" or \"ecommerce operations specialist.\" Others focus on one part, like site stock.",
-          "On December 21, 2026, LinkedIn showed 771 ecommerce specialist jobs in metro Atlanta. Indeed showed 200 such jobs in Los Angeles, CA. Counts shift as ads open and close."
+          "Job boards in Atlanta and Los Angeles show a range of roles. The examples below are illustrative. They show common listing types, not live counts or current openings."
         ],
         "subsections": [
           {
             "heading": "Atlanta examples",
             "paragraphs": [
-              "Atlanta had an eCommerce Sales and Operations Specialist at Total Retail Group in Smyrna. It also listed a Sr E-Commerce Specialist at Mohawk Industries. Reliance Worldwide had an eCommerce Analyst role.",
-              "BlueLinx also listed a National Accounts eCommerce Merchandising Specialist role. (LinkedIn, Atlanta jobs search.)",
-              "On December 8, 2026, a saved search showed 804 such jobs in metro Atlanta. Counts move with ad churn. Stores still need people who can run store tasks."
+              "An illustrative Atlanta ad may ask for an eCommerce Sales and Operations Specialist. That person would watch orders, fix stock notes, and answer shopper questions. Bigger firms sometimes list a senior eCommerce Specialist who owns one platform.",
+              "An eCommerce Analyst role is another common type. That job leans on sales reports, stock turns, and page data. A merchandising specialist role may focus more on product pages and launch dates. (Illustrative examples.)"
             ]
           },
           {
             "heading": "Los Angeles examples",
             "paragraphs": [
-              "Los Angeles had a Site Merchandising Associate at Everlane. Indeed also listed an E-Commerce Marketplace Specialist at Aprés Nail and a Product Data Ecommerce Specialist role for catalog work. (Indeed, Los Angeles jobs search.)",
-              "Pay varies by level and task. One Product Data Ecommerce Specialist ad showed $28 to $38 an hour. A Site Merchandising Associate role showed $67,000 to $85,000 a year.",
-              "These are posted rates for those jobs, not a market mean. (Indeed job listings.)",
+              "An illustrative Los Angeles listing may ask for a Site Merchandising Associate. The work centers on product pages, photos, and launch dates. A second example is an E-Commerce Marketplace Specialist who runs a third-party store.",
+              "A Product Data Ecommerce Specialist role focuses on item files and clean sheets. Pay varies by city, level, and task. Some ads show hourly rates and others show a yearly salary. (Illustrative examples.)",
               "Both cities want the same core tasks. They differ in the goods sold and the main tool. The amount of data work also varies."
             ]
           }
@@ -212,14 +210,6 @@ export const december21BlogPosts: BlogPost[] = [
       {
         "label": "O*NET OnLine. Order Clerks (43-4151.00).",
         "url": "https://www.onetonline.org/link/summary/43-4151.00"
-      },
-      {
-        "label": "LinkedIn. Ecommerce Specialist Jobs in Atlanta.",
-        "url": "https://www.linkedin.com/jobs/ecommerce-specialist-jobs-atlanta-metropolitan-area"
-      },
-      {
-        "label": "Indeed. Ecommerce Specialist Jobs in Los Angeles, CA.",
-        "url": "https://www.indeed.com/q-ecommerce-specialist-l-los-angeles,-ca-jobs.html"
       }
     ],
     "internalService": "/services",

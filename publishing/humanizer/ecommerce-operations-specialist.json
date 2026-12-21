@@ -2,9 +2,9 @@
   "policy": "plain-language-humanizer-2026-12-08",
   "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
   "before_path": "publishing/humanizer/ecommerce-operations-specialist.before.md",
-  "before_sha256": "4e9b7ee094bd5933c664c6df86525d9c9f4fd4080e8e351b52acdd2e7e148dd5",
+  "before_sha256": "823258f6316c113e3546429b35db797029850ebdb4d891ea4c9f42129def675c",
   "audit_path": "publishing/humanizer/ecommerce-operations-specialist.audit.md",
-  "final_sha256": "6ce1a71f79eb079524661e400bddd4d1a7f07f4ce971a3f8e3486f7c79f41e84",
+  "final_sha256": "4cc4b69796abc7a2f8cb85c9cb78486f5888f6212a66de92af09b2590cf01959",
   "passes": [
     "humanize",
     "audit",
