@@ -7,6 +7,8 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { ArrowIcon } from '@/components/Icons';
 import { serviceContent } from '@/lib/service-content';
+import TeamFilm from "../TeamFilm";
+
 
 export const metadata: Metadata = { title: 'Ecommerce virtual assistant services', description: 'Explore focused support roles for catalog, orders, returns, marketplaces, customer care, and inventory.', alternates: { canonical: '/services' } };
 
@@ -38,7 +40,7 @@ const commerceGroups = [
 ] as const;
 
 export default function ServicesPage() {
-  return <div className="services-index">
+  return <><div className="services-index">
     <header className="split-hero">
       <div>
         <p className="eyebrow">Commerce operations services</p>
@@ -87,5 +89,6 @@ export default function ServicesPage() {
     </section>
 
     <section className="closing services-closing"><p className="eyebrow">Start with the queue you can review</p><h2>Turn recurring work into a focused, controlled role.</h2><p>Bring the workflow, current owner, systems, and known exceptions. We will help frame the first practical handoff.</p><Link className="button light" href="/contact-us">Book a free consultation <ArrowIcon /></Link></section>
-  </div>;
+  </div>
+<TeamFilm page="services" /></>;
 }

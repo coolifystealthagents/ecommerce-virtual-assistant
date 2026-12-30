@@ -9,12 +9,14 @@ import { serviceContent } from '@/lib/service-content';
 import { site } from '@/lib/site';
 import './contact.css';
 import './contact-optimization.css';
+import TeamFilm from "../TeamFilm";
+
 
 export const metadata: Metadata = { title: 'Contact Us | Free Ecommerce Staffing Consultation', description: 'Book a free consultation about remote ecommerce operations support. Tell us about your workflow, systems, and hiring priorities.', alternates: { canonical: '/contact-us' } };
 
 export default function ContactPage() {
   const schema = { '@context': 'https://schema.org', '@type': 'ContactPage', name: `Contact ${site.name}`, url: `https://${site.domain}/contact-us`, description: 'Free ecommerce operations staffing consultation.', breadcrumb: { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: `https://${site.domain}` }, { '@type': 'ListItem', position: 2, name: 'Contact Us', item: `https://${site.domain}/contact-us` }] } };
-  return <div className="contact-page">
+  return <><div className="contact-page">
     <section className="contact-first-fold">
       <div className="contact-intro">
         <p className="eyebrow">Free ecommerce staffing consultation</p>
@@ -41,5 +43,6 @@ export default function ContactPage() {
     <section className="contact-section"><div className="contact-container"><div className="section-heading"><p className="eyebrow">Common starting points</p><h2>Explore a focused support role.</h2></div><div className="service-grid">{serviceContent.map((service) => <Link className="service-card" href={`/services/${service.slug}`} key={service.slug}><h3>{service.name}</h3><p>{service.short}</p><span className="text-link">Review the workflow <ArrowIcon /></span></Link>)}</div></div></section>
     <section className="contact-section faq-section"><div className="faq-container"><div className="faq-heading"><p className="eyebrow">Before you reach out</p><h2>Frequently asked questions</h2></div><div className="faq-grid"><details><summary>What can an ecommerce virtual assistant support?</summary><p>An assistant can prepare catalog records, maintain order and return queues, coordinate routine marketplace work, answer from approved guidance, and organize inventory reports. Exact scope depends on your systems and decision boundaries.</p></details><details><summary>Can an assistant change prices or approve refunds?</summary><p>Not by default. Pricing, material refunds, policy exceptions, payment decisions, inventory commitments, and other commercial authority remain with designated owners unless your written control explicitly permits a narrow action.</p></details><details><summary>Can we begin with one workflow?</summary><p>Yes. A bounded first queue makes access, evidence, coaching, and exception handling easier to test before the role expands.</p></details><details><summary>What happens after a successful form submission?</summary><p>You will continue to a confirmation page where you can choose a consultation time. We only show that step after the lead request has been accepted by a configured delivery path.</p></details></div></div></section>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
-  </div>;
+  </div>
+<TeamFilm page="contact" /></>;
 }
